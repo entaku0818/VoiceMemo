@@ -89,6 +89,13 @@ launchpad android upload
    - iOS: `launchpad ios build && launchpad ios upload && launchpad ios metadata && launchpad ios screenshots --overwrite && launchpad ios submit`
    - Android: `launchpad android build && launchpad android upload` (from android/simpleRecord/)
 
+#### iOSリリースのGitHub反映
+
+- 着手時に対象OSと完了条件を明示する。iOSの一連のリリースには、提出するソースのコミットを `origin/main` とリリースタグに反映する工程を含む。依頼で工程や反映先が指定されている場合は、その指定を優先する。
+- `origin` のリポジトリとリモートの `main` の最新SHAを確認し、差分が対象リリースのコミットだけであることを確認する。fast-forward できる場合は、提出ソースのSHAを `release_commit` として `git push origin "${release_commit}:refs/heads/main"` で反映する。
+- 承認申請には、依頼で許可された範囲、リポジトリ、push先、対象SHAを記載する。自動承認で拒否された場合は、対象操作とツール結果に表示された拒否理由をその時点で報告する。許可されたリリース用ブランチやタグで継続した場合は、保存先と `main` の反映状況を伝える。直接pushの再申請は、その操作への明示の許可を得てから行う。
+- push後は `git ls-remote origin refs/heads/main` で対象SHAとの一致を確認し、そのSHAで起動した `main` のCIの状態と結果を報告する。
+
 ### Package Management
 ```bash
 # Update Swift packages
