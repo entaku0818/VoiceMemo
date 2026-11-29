@@ -1,2 +1,2 @@
-1.17.5
-Ücretsiz sürümü kullananlar için kayıt ayrıntıları ekranına bir banner reklam eklendi. Reklam gizliliği ayarları ve Premium durumunun güncellenme biçimi iyileştirildi.
+1.17.6
+Uygulama simgesi seçenekleri 14’e çıkarıldı. Premium ile istediğiniz HEX renginde PNG simgesi dışa aktarabilir ve Kestirmeler ile Ana Ekrana elle ekleyebilirsiniz.

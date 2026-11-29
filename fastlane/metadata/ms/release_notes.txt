@@ -1,2 +1,2 @@
-1.17.5
-Menambahkan iklan sepanduk pada skrin butiran rakaman untuk pengguna versi percuma. Menambah baik tetapan privasi iklan dan cara status Premium dikemas kini.
+1.17.6
+Pilihan ikon aplikasi ditambah kepada 14. Pengguna Premium kini boleh mengeksport ikon PNG dalam sebarang warna HEX untuk ditambah secara manual ke Skrin Utama menggunakan Pintasan.

@@ -1,2 +1,2 @@
-1.17.5
-Za uporabnike brezplačne različice smo v podrobnosti posnetka dodali oglasno pasico. Izboljšali smo nastavitve zasebnosti za oglase in posodabljanje stanja Premium.
+1.17.6
+Izbiro ikon aplikacije smo razširili na 14. S Premium lahko izvozite ikono PNG v poljubni barvi HEX in jo ročno dodate na domači zaslon z aplikacijo Bližnjice.

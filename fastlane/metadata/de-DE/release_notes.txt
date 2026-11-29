@@ -1,2 +1,2 @@
-1.17.5
-Für Nutzer der kostenlosen Version gibt es jetzt ein Werbebanner in der Detailansicht von Aufnahmen. Die Datenschutzeinstellungen für Werbung und die Aktualisierung des Premium-Status wurden verbessert.
+1.17.6
+Die Auswahl umfasst jetzt 14 App-Symbole. Mit Premium können Sie ein Symbol als PNG in einer beliebigen HEX-Farbe exportieren und mit Kurzbefehle manuell zum Home-Bildschirm hinzufügen.

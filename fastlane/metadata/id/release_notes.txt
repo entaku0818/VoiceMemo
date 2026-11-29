@@ -1,2 +1,2 @@
-1.17.5
-Menambahkan iklan banner di layar detail rekaman untuk pengguna versi gratis. Menyempurnakan pengaturan privasi iklan dan pembaruan status Premium.
+1.17.6
+Pilihan ikon aplikasi kini menjadi 14. Dengan Premium, Anda dapat mengekspor ikon PNG dalam warna HEX apa pun untuk ditambahkan secara manual ke Layar Utama menggunakan Pintasan.

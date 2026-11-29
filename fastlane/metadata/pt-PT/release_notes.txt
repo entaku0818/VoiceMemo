@@ -1,2 +1,2 @@
-1.17.5
-Adicionámos um banner publicitário aos detalhes das gravações para quem utiliza a versão gratuita. Melhorámos os controlos de privacidade dos anúncios e a atualização do estado Premium.
+1.17.6
+Agora pode escolher entre 14 ícones da app. Com Premium, exporte um ícone PNG em qualquer cor HEX para adicionar manualmente ao ecrã principal com Atalhos.

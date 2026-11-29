@@ -1,2 +1,2 @@
-1.17.5
-Vi har lagt til et annonsebanner i opptaksdetaljene for brukere av gratisversjonen. Vi har forbedret personverninnstillingene for annonser og oppdateringen av Premium-status.
+1.17.6
+Nå kan du velge mellom 14 appikoner. Med Premium kan du eksportere et PNG-ikon i en valgfri HEX-farge og legge det til manuelt på Hjem-skjermen med Snarveier.

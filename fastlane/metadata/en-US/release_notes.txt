@@ -1,2 +1,2 @@
-1.17.5
-Added a banner to recording details for free users. Improved ad privacy controls and Premium status updates.
+1.17.6
+Expanded app icons to 14 choices. Premium users can now export an icon PNG in any HEX color for manual use with Shortcuts on the Home Screen.

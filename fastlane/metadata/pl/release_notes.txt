@@ -1,2 +1,2 @@
-1.17.5
-Dodaliśmy baner reklamowy w szczegółach nagrań dla użytkowników wersji bezpłatnej. Ulepszyliśmy ustawienia prywatności reklam i aktualizowanie statusu Premium.
+1.17.6
+Rozszerzyliśmy wybór ikon aplikacji do 14. Użytkownicy Premium mogą eksportować ikonę PNG w dowolnym kolorze HEX i ręcznie dodawać ją do ekranu początkowego za pomocą Skrótów.

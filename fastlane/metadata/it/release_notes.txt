@@ -1,2 +1,2 @@
-1.17.5
-Abbiamo aggiunto un banner pubblicitario nei dettagli delle registrazioni per chi usa la versione gratuita. Abbiamo migliorato i controlli sulla privacy degli annunci e l’aggiornamento dello stato Premium.
+1.17.6
+Ora puoi scegliere tra 14 icone dell’app. Con Premium puoi esportare un’icona PNG in qualsiasi colore HEX da aggiungere manualmente alla schermata Home con Comandi Rapidi.

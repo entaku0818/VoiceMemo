@@ -1,2 +1,2 @@
-1.17.5
-Tallenteen tietonäkymään on lisätty mainosbanneri maksuttoman version käyttäjille. Mainosten tietosuoja-asetuksia ja Premium-tilan päivittymistä on parannettu.
+1.17.6
+Sovelluskuvakkeita on nyt 14. Premiumilla voit viedä PNG-kuvakkeen missä tahansa HEX-värissä ja lisätä sen käsin Koti-valikkoon Pikakomentojen avulla.

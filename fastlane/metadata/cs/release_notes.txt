@@ -1,2 +1,2 @@
-1.17.5
-Pro uživatele bezplatné verze jsme na obrazovku s podrobnostmi o nahrávce přidali reklamní banner. Vylepšili jsme nastavení soukromí u reklam a aktualizaci stavu Premium.
+1.17.6
+Výběr ikon aplikace jsme rozšířili na 14. S Premium můžete exportovat ikonu PNG v libovolné barvě HEX a ručně ji přidat na plochu pomocí Zkratek.

@@ -1,2 +1,2 @@
-1.17.5
-A felvételek részleteinél mostantól hirdetési banner jelenik meg az ingyenes verzió felhasználóinak. Javítottuk a hirdetések adatvédelmi beállításait és a Premium-állapot frissítését.
+1.17.6
+Az alkalmazásikonok választékát 14-re bővítettük. A Premium segítségével bármilyen HEX-színű PNG-ikont exportálhat, és a Parancsokkal kézzel hozzáadhatja a Főképernyőhöz.

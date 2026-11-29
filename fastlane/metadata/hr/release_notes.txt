@@ -1,2 +1,2 @@
-1.17.5
-Korisnicima besplatne verzije dodali smo oglasni banner na zaslon s detaljima snimke. Poboljšali smo postavke privatnosti za oglase i ažuriranje statusa Premium.
+1.17.6
+Izbor ikona aplikacije proširen je na 14. Uz Premium možete izvesti PNG ikonu u bilo kojoj HEX boji i ručno je dodati na početni zaslon putem Prečaca.

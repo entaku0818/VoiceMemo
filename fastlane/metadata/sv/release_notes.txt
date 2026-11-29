@@ -1,2 +1,2 @@
-1.17.5
-Vi har lagt till en annonsbanner i inspelningsdetaljerna för användare av gratisversionen. Vi har förbättrat sekretessinställningarna för annonser och uppdateringen av Premium-status.
+1.17.6
+Nu finns 14 appikoner att välja mellan. Med Premium kan du exportera en PNG-ikon i valfri HEX-färg och manuellt lägga till den på hemskärmen med Genvägar.

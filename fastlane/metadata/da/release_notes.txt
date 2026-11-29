@@ -1,2 +1,2 @@
-1.17.5
-Vi har tilføjet et annoncebanner i optagelsesdetaljerne for brugere af den gratis version. Vi har forbedret privatlivsindstillingerne for annoncer og opdateringen af Premium-status.
+1.17.6
+Der er nu 14 appikoner at vælge imellem. Med Premium kan du eksportere et PNG-ikon i en valgfri HEX-farve og manuelt føje det til hjemmeskærmen med Genveje.

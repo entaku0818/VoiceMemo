@@ -1,2 +1,2 @@
-1.17.5
-Am adăugat un banner publicitar în detaliile înregistrărilor pentru utilizatorii versiunii gratuite. Am îmbunătățit setările de confidențialitate pentru reclame și actualizarea stării Premium.
+1.17.6
+Am extins selecția la 14 pictograme ale aplicației. Cu Premium puteți exporta o pictogramă PNG în orice culoare HEX pentru a o adăuga manual pe ecranul principal folosind Scurtături.
