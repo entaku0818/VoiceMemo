@@ -1,0 +1,20 @@
+{
+  "experiment_id": "b667ee9c-d787-42f3-8f06-b3af020b86f4",
+  "treatment_id": "cee95982-30d0-43f8-993b-3ef5bb2e4468",
+  "localization_id": "81395a6d-941f-4f00-8ea7-8be2df30c238",
+  "state": "PREPARE_FOR_SUBMISSION",
+  "uploaded": false,
+  "started": false,
+  "control_version_required": "1.17.6",
+  "locale": "ja",
+  "display_type": "APP_IPHONE_67",
+  "traffic_proportion": 50,
+  "baseline_md5": "3ec5ac1e5cefa783820279b6a7f45493",
+  "candidate_sha256": "a3f32f71eaaeb93980fe069d919f65378d8364c0de00348e5dab8a8065fbf1de",
+  "pixel_difference_bounds": [
+    124,
+    213,
+    1199,
+    510
+  ]
+}
