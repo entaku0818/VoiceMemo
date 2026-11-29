@@ -34,6 +34,8 @@ struct AppIconSettingView: View {
                 .padding(.vertical, 12)
             }
 
+            AppIconExportView(store: store.scope(state: \.exportFeature, action: \.exportFeature))
+
             if !store.hasPurchasedPremium {
                 Section {
                     NavigationLink(destination: PaywallView(purchaseManager: purchaseManager, source: PaywallSource.appIcon.rawValue)) {
@@ -66,6 +68,11 @@ struct AppIconSettingView: View {
         .navigationTitle(String(localized: "アイコンカスタマイズ"))
         .listStyle(.grouped)
         .onAppear { store.send(.onAppear) }
+        .sheet(item: Binding(get: { store.exportFeature.shareItem }, set: { item in
+            if item == nil { store.send(.exportFeature(.shareDismissed)) }
+        })) { item in
+            ShareSheet(items: [item.url])
+        }
         .overlay {
             if store.isLoading {
                 ProgressView()
@@ -173,11 +180,32 @@ struct AppIconSettingView: View {
 /// Opens the real icon settings and OS icon client without purchases or network services.
 enum AppIconUITestFixture {
     static var isEnabled: Bool {
-        ProcessInfo.processInfo.arguments.contains("--app-icon-ui-test")
+        ProcessInfo.processInfo.arguments.contains("--app-icon-ui-test") ||
+        ProcessInfo.processInfo.arguments.contains("--app-icon-export-ui-test")
     }
 
     @MainActor
+    @ViewBuilder
     static func makeView() -> some View {
+        if ProcessInfo.processInfo.arguments.contains("--app-icon-export-ui-test") {
+            withDependencies {
+                $0.userDefaults.hasPurchasedProduct = { true }
+                $0.purchaseManager = MockPurchaseManager()
+            } operation: {
+                NavigationStack {
+                    SettingView(store: Store(initialState: SettingReducer.State(
+                        selectedFileFormat: "WAV", samplingFrequency: 44100, quantizationBitDepth: 16,
+                        numberOfChannels: 2, microphonesVolume: 75, developerSupported: false,
+                        hasPurchasedPremium: true
+                    )) { SettingReducer() }, admobUnitId: "")
+                }
+            }
+        } else {
+            directIconView
+        }
+    }
+
+    @MainActor private static var directIconView: some View {
         NavigationStack {
             AppIconSettingView(store: Store(initialState: AppIconFeature.State(hasPurchasedPremium: true)) {
                 AppIconFeature()

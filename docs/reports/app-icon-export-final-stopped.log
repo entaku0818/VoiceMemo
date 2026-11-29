@@ -1,0 +1,4 @@
+Test Suite 'Selected tests' started at 2026-11-29 15:32:53.185.
+Test Suite 'VoiLogUITests.xctest' started at 2026-11-29 15:32:53.186.
+Test Suite 'AppIconExportUITests' started at 2026-11-29 15:32:53.186.
+Test Case '-[VoiLogUITests.AppIconExportUITests testSettingsToCustomCodePreviewShareAndRestore]' started.

@@ -119,6 +119,7 @@ struct AppIconFeature {
 
     @ObservableState
     struct State: Equatable {
+        var exportFeature = AppIconExportFeature.State()
         var selectedIcon: AppIcon = .default
         var hasPurchasedPremium: Bool
         var isLoading = false
@@ -129,12 +130,14 @@ struct AppIconFeature {
             return userDefaults.hasPurchasedProduct()
         }()) {
             self.hasPurchasedPremium = hasPurchasedPremium
+            self.exportFeature.hasPurchasedPremium = hasPurchasedPremium
         }
     }
 
     // MARK: - Action
 
     enum Action: Equatable {
+        case exportFeature(AppIconExportFeature.Action)
         case onAppear
         case selectIcon(AppIcon)
         case iconChangeCompleted(AppIcon)
@@ -149,17 +152,21 @@ struct AppIconFeature {
     // MARK: - Body
 
     var body: some ReducerOf<Self> {
+        Scope(state: \.exportFeature, action: \.exportFeature) { AppIconExportFeature() }
         Reduce { state, action in
             switch action {
+            case .exportFeature:
+                return .none
             case .onAppear:
                 state.hasPurchasedPremium = userDefaults.hasPurchasedProduct()
+                state.exportFeature.hasPurchasedPremium = state.hasPurchasedPremium
                 let currentIconName = iconClient.currentAlternateIconName()
                 if let iconName = currentIconName, let icon = AppIcon(rawValue: iconName) {
                     state.selectedIcon = icon
                 } else {
                     state.selectedIcon = .default
                 }
-                return .none
+                return .send(.exportFeature(.onAppear))
 
             case let .selectIcon(icon):
                 guard !state.isLoading, !icon.isPremium || state.hasPurchasedPremium else { return .none }

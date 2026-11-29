@@ -1,0 +1,59 @@
+} (error = Error Domain=FBSOpenApplicationServiceErrorDomain Code=1 "Simulator device failed to launch com.entaku.VoiLogDevelop." UserInfo={NSLocalizedDescription=Simulator device failed to launch com.entaku.VoiLogDevelop., NSUnderlyingError=0x7489e40630 {Error Domain=FBSOpenApplicationServiceErrorDomain Code=1 "The request to open "com.entaku.VoiLogDevelop" failed." UserInfo={BSErrorCodeDescription=RequestDenied, NSLocalizedDescription=The request to open "com.entaku.VoiLogDevelop" failed., NSUnderlyingError=0x7489e42130 {Error Domain=FBSOpenApplicationErrorDomain Code=6 "Application failed preflight checks" UserInfo={BSErrorCodeDescription=Busy, NSLocalizedFailureReason=Application failed preflight checks}}, FBSOpenApplicationRequestID=0x983f, NSLocalizedFailureReason=The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").}}, NSLocalizedFailureReason=The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks")., FBSOpenApplicationRequestID=0x983f, SimCallingSelector=launchApplicationWithID:options:pid:error:, BSErrorCodeDescription=RequestDenied})
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+The operation couldn’t be completed. Application failed preflight checks
+Domain: FBSOpenApplicationErrorDomain
+Code: 6
+Failure Reason: Application failed preflight checks
+    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+The operation couldn’t be completed. Application failed preflight checks
+Domain: FBSOpenApplicationErrorDomain
+Code: 6
+Failure Reason: Application failed preflight checks
+    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
+Test Suite 'Selected tests' started at 2026-11-29 15:30:49.304.
+Test Suite 'VoiLogUITests.xctest' started at 2026-11-29 15:30:49.304.
+Test Suite 'AppIconExportUITests' started at 2026-11-29 15:30:49.304.
+Test Case '-[VoiLogUITests.AppIconExportUITests testSettingsToCustomCodePreviewShareAndRestore]' started.
+} (error = Error Domain=FBSOpenApplicationServiceErrorDomain Code=1 "Simulator device failed to launch com.entaku.VoiLogDevelop." UserInfo={NSLocalizedDescription=Simulator device failed to launch com.entaku.VoiLogDevelop., NSUnderlyingError=0x748644ecd0 {Error Domain=FBSOpenApplicationServiceErrorDomain Code=1 "The request to open "com.entaku.VoiLogDevelop" failed." UserInfo={BSErrorCodeDescription=RequestDenied, NSLocalizedDescription=The request to open "com.entaku.VoiLogDevelop" failed., NSUnderlyingError=0x748644ced0 {Error Domain=FBSOpenApplicationErrorDomain Code=6 "Application failed preflight checks" UserInfo={BSErrorCodeDescription=Busy, NSLocalizedFailureReason=Application failed preflight checks}}, FBSOpenApplicationRequestID=0xa16a, NSLocalizedFailureReason=The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").}}, NSLocalizedFailureReason=The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks")., FBSOpenApplicationRequestID=0xa16a, SimCallingSelector=launchApplicationWithID:options:pid:error:, BSErrorCodeDescription=RequestDenied})
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+The operation couldn’t be completed. Application failed preflight checks
+Domain: FBSOpenApplicationErrorDomain
+Code: 6
+Failure Reason: Application failed preflight checks
+    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+Domain: FBSOpenApplicationServiceErrorDomain
+Code: 1
+Failure Reason: The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks").
+The operation couldn’t be completed. Application failed preflight checks
+Domain: FBSOpenApplicationErrorDomain
+Code: 6
+Failure Reason: Application failed preflight checks
+    "operation_errorDomain" = FBSOpenApplicationServiceErrorDomain;
+/Users/entaku/repository/VoiceMemo/ios/VoiLogUITests/AppIconExportUITests.swift:8: error: -[VoiLogUITests.AppIconExportUITests testSettingsToCustomCodePreviewShareAndRestore] : Failed to get launch progress for <XCUIApplicationImpl: 0x1058e5840 com.entaku.VoiLogDevelop at /private/tmp/voilog-icon-build/Build/Products/Debug-iphonesimulator/VoiLog.app>: Simulator device failed to launch com.entaku.VoiLogDevelop. The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks"). (Underlying Error: The request to open "com.entaku.VoiLogDevelop" failed. The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks"). (Underlying Error: 操作を完了できませんでした。Application failed preflight checks))
+Test Case '-[VoiLogUITests.AppIconExportUITests testSettingsToCustomCodePreviewShareAndRestore]' failed (11.156 seconds).
+Test Suite 'AppIconExportUITests' failed at 2026-11-29 15:31:00.461.
+Test Suite 'VoiLogUITests.xctest' failed at 2026-11-29 15:31:00.461.
+Test Suite 'Selected tests' failed at 2026-11-29 15:31:00.462.
+2026-11-29 15:31:10.815 xcodebuild[64650:7980271] [MT] IDETestOperationsObserverDebug: 44.741 elapsed -- Testing started completed.
+Test session results, code coverage, and logs:
+	VoiLog encountered an error (Failed to install or launch the test runner. (Underlying Error: Simulator device failed to launch com.entaku.VoiLogDevelop. The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks"). (Underlying Error: The request to open "com.entaku.VoiLogDevelop" failed. The request was denied by service delegate (SBMainWorkspace) for reason: Busy ("Application failed preflight checks"). (Underlying Error: The operation couldn’t be completed. Application failed preflight checks))))
+** TEST EXECUTE FAILED **

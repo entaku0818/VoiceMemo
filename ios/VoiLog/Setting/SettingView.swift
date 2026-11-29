@@ -559,6 +559,8 @@ struct SettingView: View {
                 }
             }
 
+            .accessibilityIdentifier("settingsAppIcon")
+
             Button {
                 store.send(.showFeedbackForm)
             } label: {

@@ -1,0 +1,9 @@
+2026-11-29 15:20:32.021 xcodebuild[57282:7924560] [MT] IDETestOperationsObserverDebug: 40.071 elapsed -- Testing started completed.
+Test session results, code coverage, and logs:
+** TEST SUCCEEDED **
+Test case 'AppIconExportTests.testRendererExactSRGBPixelsAndMicrophone()' passed on 'Clone 1 of CI-VoiceMemo-26 - VoiLog (59853)' (0.448 seconds)
+Test case 'AppIconExportTests.testRGBParserBoundariesAndNormalization()' passed on 'Clone 1 of CI-VoiceMemo-26 - VoiLog (59853)' (0.001 seconds)
+Test case 'AppIconExportTests.testSnapshotIsUniqueImmutableAndPrunesOnlyExpiredOwnedPNGs()' passed on 'Clone 1 of CI-VoiceMemo-26 - VoiLog (59853)' (0.004 seconds)
+Test case 'AppIconExportTests.testSnapshotShareFailureRetryAndLockedAccess()' passed on 'Clone 1 of CI-VoiceMemo-26 - VoiLog (59853)' (0.082 seconds)
+Test case 'AppIconExportTests.testStalePreviewAndInvalidSavedValueCannotEnableShare()' passed on 'Clone 1 of CI-VoiceMemo-26 - VoiLog (59853)' (0.037 seconds)
+Test case 'AppIconExportTests.testValidInputSavesNormalizedAndFreshStateRestoresIt()' passed on 'Clone 1 of CI-VoiceMemo-26 - VoiLog (59853)' (0.023 seconds)

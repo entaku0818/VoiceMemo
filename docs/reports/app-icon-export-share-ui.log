@@ -1,0 +1,13 @@
+Test Suite 'Selected tests' started at 2026-11-29 15:25:54.256.
+Test Suite 'VoiLogUITests.xctest' started at 2026-11-29 15:25:54.256.
+Test Suite 'AppIconExportUITests' started at 2026-11-29 15:25:54.256.
+Test Case '-[VoiLogUITests.AppIconExportUITests testSettingsToCustomCodePreviewShareAndRestore]' started.
+/Users/entaku/repository/VoiceMemo/ios/VoiLogUITests/AppIconExportUITests.swift:37: error: -[VoiLogUITests.AppIconExportUITests testSettingsToCustomCodePreviewShareAndRestore] : XCTAssertTrue failed - Attributes: Application, 0x109eb7700, pid: 63354, label: 'Voice Recorder'
+                                        Other, 0x109f08280, {{107.0, 113.0}, {220.0, 18.0}}, identifier: 'LP.CaptionBar.TopCaption', label: 'VoiLog-Icon-123ABC-CFA0B558-07E8-45CE-B0B3-298C2773B98C'
+Test Case '-[VoiLogUITests.AppIconExportUITests testSettingsToCustomCodePreviewShareAndRestore]' failed (36.715 seconds).
+Test Suite 'AppIconExportUITests' failed at 2026-11-29 15:26:30.972.
+Test Suite 'VoiLogUITests.xctest' failed at 2026-11-29 15:26:30.973.
+Test Suite 'Selected tests' failed at 2026-11-29 15:26:30.973.
+2026-11-29 15:26:48.675 xcodebuild[62445:7961689] [MT] IDETestOperationsObserverDebug: 71.446 elapsed -- Testing started completed.
+Test session results, code coverage, and logs:
+** TEST FAILED **

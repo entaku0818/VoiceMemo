@@ -40869,6 +40869,766 @@
         }
       }
     }
+  },
+  "カスタムカラー画像": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "カスタムカラー画像"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Custom color image"
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Bild in eigener Farbe"
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Imagen de color personalizado"
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Image de couleur personnalisée"
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Immagine con colore personalizzato"
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Imagem de cor personalizada"
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Изображение своего цвета"
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Özel renkli görüntü"
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Ảnh màu tùy chỉnh"
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "自定义颜色图片"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "自訂顏色圖片"
+        }
+      }
+    }
+  },
+  "ショートカットでホーム画面に追加する画像を作成します。アプリ本体のアイコンは変更されません。": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "ショートカットでホーム画面に追加する画像を作成します。アプリ本体のアイコンは変更されません。"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Create an image to add to your Home Screen using Shortcuts. This does not change the app’s own icon."
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Erstelle mit Kurzbefehle ein Bild für den Home-Bildschirm. Das Symbol der App selbst wird nicht geändert."
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Crea una imagen para añadir a la pantalla de inicio con Atajos. No cambia el icono de la propia app."
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Créez une image à ajouter à l’écran d’accueil avec Raccourcis. L’icône de l’app elle-même ne change pas."
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Crea un’immagine da aggiungere alla schermata Home con Comandi Rapidi. L’icona dell’app stessa non cambia."
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Crie uma imagem para adicionar ao ecrã principal com Atalhos. O ícone da própria app não é alterado."
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Создайте изображение для экрана «Домой» через «Команды». Значок самого приложения не изменится."
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Kestirmeler ile Ana Ekrana eklenecek bir görüntü oluşturun. Uygulamanın kendi simgesi değişmez."
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Tạo ảnh để thêm vào Màn hình chính bằng Phím tắt. Biểu tượng của ứng dụng không thay đổi."
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "创建通过快捷指令添加到主屏幕的图片。不会更改应用本身的图标。"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "建立透過捷徑加入主畫面的圖片。不會更改App本身的圖示。"
+        }
+      }
+    }
+  },
+  "カラーコード": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "カラーコード"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Color code"
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Farbcode"
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Código de color"
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Code couleur"
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Codice colore"
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Código de cor"
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Код цвета"
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Renk kodu"
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Mã màu"
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "颜色代码"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "顏色代碼"
+        }
+      }
+    }
+  },
+  "RGBを3桁または6桁で入力してください（例：#123ABC）。": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "RGBを3桁または6桁で入力してください（例：#123ABC）。"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Enter 3 or 6 RGB hex digits (for example, #123ABC)."
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "3 oder 6 RGB-Hexziffern eingeben (z. B. #123ABC)."
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Introduce 3 o 6 dígitos RGB hexadecimales (p. ej., #123ABC)."
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Saisissez 3 ou 6 chiffres RGB hexadécimaux (ex. : #123ABC)."
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Inserisci 3 o 6 cifre RGB esadecimali (es. #123ABC)."
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Introduza 3 ou 6 dígitos RGB hexadecimais (ex.: #123ABC)."
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Введите 3 или 6 шестнадцатеричных цифр RGB (например, #123ABC)."
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "3 veya 6 RGB onaltılık basamak girin (ör. #123ABC)."
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Nhập 3 hoặc 6 chữ số RGB hệ thập lục phân (ví dụ: #123ABC)."
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "请输入3位或6位RGB十六进制代码（例如#123ABC）。"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "請輸入3位或6位RGB十六進位代碼（例如#123ABC）。"
+        }
+      }
+    }
+  },
+  "無効なカラーコードです。0〜9、A〜Fの3桁または6桁を入力してください。": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "無効なカラーコードです。0〜9、A〜Fの3桁または6桁を入力してください。"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Invalid color code. Enter 3 or 6 digits using 0–9 and A–F."
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Ungültiger Farbcode. 3 oder 6 Ziffern aus 0–9 und A–F eingeben."
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Código no válido. Introduce 3 o 6 dígitos con 0–9 y A–F."
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Code non valide. Saisissez 3 ou 6 chiffres avec 0–9 et A–F."
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Codice non valido. Inserisci 3 o 6 cifre usando 0–9 e A–F."
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Código inválido. Introduza 3 ou 6 dígitos com 0–9 e A–F."
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Неверный код цвета. Введите 3 или 6 символов 0–9 и A–F."
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Geçersiz renk kodu. 0–9 ve A–F ile 3 veya 6 basamak girin."
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Mã màu không hợp lệ. Nhập 3 hoặc 6 ký tự 0–9 và A–F."
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "颜色代码无效。请输入由0–9和A–F组成的3位或6位代码。"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "顏色代碼無效。請輸入由0–9和A–F組成的3位或6位代碼。"
+        }
+      }
+    }
+  },
+  "アイコン画像プレビュー": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "アイコン画像プレビュー"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Icon image preview"
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Symbolvorschau"
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Vista previa del icono"
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Aperçu de l’icône"
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Anteprima dell’icona"
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Pré-visualização do ícone"
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Предпросмотр значка"
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Simge önizlemesi"
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Xem trước biểu tượng"
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "图标图片预览"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "圖示圖片預覽"
+        }
+      }
+    }
+  },
+  "PNG画像を共有": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG画像を共有"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Share PNG image"
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG-Bild teilen"
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Compartir imagen PNG"
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Partager l’image PNG"
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Condividi immagine PNG"
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Partilhar imagem PNG"
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Поделиться PNG"
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG görüntüsünü paylaş"
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Chia sẻ ảnh PNG"
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "分享PNG图片"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "分享PNG圖片"
+        }
+      }
+    }
+  },
+  "1024×1024 PNG・不透明な単色背景。保存した画像はショートカットの「ホーム画面に追加」で選べます。": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "1024×1024 PNG・不透明な単色背景。保存した画像はショートカットの「ホーム画面に追加」で選べます。"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "1024×1024 PNG with an opaque, flat background. Select the saved image in Shortcuts’ Add to Home Screen."
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "1024×1024-PNG mit deckendem, einfarbigem Hintergrund. Das gespeicherte Bild in Kurzbefehle unter „Zum Home-Bildschirm“ wählen."
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG de 1024×1024 con fondo opaco y uniforme. Elige la imagen guardada en Añadir a pantalla de inicio de Atajos."
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG de 1024×1024 avec fond opaque et uni. Choisissez l’image enregistrée dans Sur l’écran d’accueil de Raccourcis."
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG 1024×1024 con sfondo opaco e uniforme. Scegli l’immagine salvata in Aggiungi alla schermata Home di Comandi Rapidi."
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG de 1024×1024 com fundo opaco e uniforme. Escolha a imagem guardada em Adicionar ao ecrã principal nos Atalhos."
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG 1024×1024 с непрозрачным однотонным фоном. Выберите сохранённое изображение в «На экран Домой» приложения «Команды»."
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Opak, düz arka planlı 1024×1024 PNG. Kaydedilen görüntüyü Kestirmeler’de Ana Ekrana Ekle seçeneğinde seçin."
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "PNG 1024×1024 có nền đơn sắc không trong suốt. Chọn ảnh đã lưu trong Thêm vào Màn hình chính của Phím tắt."
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "1024×1024 PNG，不透明纯色背景。在快捷指令的“添加到主屏幕”中选择已保存的图片。"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "1024×1024 PNG，不透明純色背景。在捷徑的「加入主畫面」中選擇已儲存的圖片。"
+        }
+      }
+    }
+  },
+  "アイコン画像を作成できませんでした。もう一度お試しください。": {
+    "localizations": {
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "アイコン画像を作成できませんでした。もう一度お試しください。"
+        }
+      },
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Could not create the icon image. Please try again."
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Das Symbolbild konnte nicht erstellt werden. Bitte erneut versuchen."
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "No se pudo crear la imagen. Inténtalo de nuevo."
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Impossible de créer l’image. Réessayez."
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Impossibile creare l’immagine. Riprova."
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Não foi possível criar a imagem. Tente novamente."
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Не удалось создать изображение. Повторите попытку."
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Simge görüntüsü oluşturulamadı. Tekrar deneyin."
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Không thể tạo ảnh biểu tượng. Vui lòng thử lại."
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "无法创建图标图片，请重试。"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "無法建立圖示圖片，請重試。"
+        }
+      }
+    }
+  },
+  "再試行": {
+    "localizations": {
+      "en": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Retry"
+        }
+      },
+      "ja": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "再試行"
+        }
+      },
+      "de": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Erneut versuchen"
+        }
+      },
+      "es": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Reintentar"
+        }
+      },
+      "fr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Réessayer"
+        }
+      },
+      "it": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Riprova"
+        }
+      },
+      "pt-PT": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Tentar novamente"
+        }
+      },
+      "ru": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Повторить"
+        }
+      },
+      "tr": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Tekrar dene"
+        }
+      },
+      "vi": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "Thử lại"
+        }
+      },
+      "zh-Hans": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "重试"
+        }
+      },
+      "zh-Hant": {
+        "stringUnit": {
+          "state": "translated",
+          "value": "重試"
+        }
+      }
+    }
   }
   },
   "version" : "1.1"

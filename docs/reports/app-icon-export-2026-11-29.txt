@@ -1,0 +1,85 @@
+VoiLog iOS arbitrary RGB icon PNG export — hub handoff (2026-11-29)
+
+Scope: Settings > Icon customization > Custom color image.
+The existing 14 OS icon presets and their IDs/purchase access are unchanged.
+Custom image export uses the same premium access requirement as colored presets.
+No store distribution, PR, shortcut creation or automatic Home Screen replacement.
+
+Behavior:
+- ASCII #RRGGBB or #RGB, optional #, surrounding whitespace accepted.
+- Canonical uppercase #RRGGBB is saved using UserDefaultsClient/CustomAppIconHex.
+- Three-digit expansion happens on submit/focus loss, allowing six-digit typing.
+  The normalized value is shown during editing; each complete valid value is saved.
+- Incomplete/invalid input clears preview, disables export and retains the last valid
+  saved choice. Relaunch restores that valid choice. Alpha/8-digit hex is rejected.
+- TCA child reducer owns input, async PNG preview, error/retry and share snapshot.
+  Cancelled/stale preview results cannot replace the current color.
+- Uses the existing black-and-white AppIconPreview image as microphone coverage;
+  output is 1024x1024, opaque, 8-bit sRGB with exact flat background RGB.
+  White microphone and antialiasing are preserved; no palette quantization.
+- The preview PNG bytes are also the bytes written for sharing (no second render).
+- Existing ShareSheet shares an immutable URL named
+  VoiLog-Icon-RRGGBB-<unique UUID>.png in the private VoiLogIconExports temp directory.
+  A new export only prunes owned PNGs older than 24 hours; recent files survive
+  share dismissal/cancellation so consumers can finish reading. OS may clear temp.
+- New copy/retry/validation/accessibility labels translated for the existing 12
+  supported locales. Other locales use normal fallback. No Photos permission needed.
+
+Validation:
+- xcodebuild test -scheme VoiLogTests -configuration Debug
+  -only-testing:VoiLogTests/AppIconExportTests on iOS 26.5 simulator: 6/6 passed.
+- Includes parser limits/non-ASCII/invalid/normalization, PNG signature/dimensions/
+  sRGB/representative exact RGB/white microphone/all alpha bytes, unique immutable
+  files, safe expiry, save/restore, stale results, premium lock and share failure retry.
+- Existing full preset UI combination tests were not repeated for this additive work.
+- Real UI-generated VoiLog-Icon-123ABC-<UUID>.png inspected on disk:
+  1024x1024, corner RGB (18,58,188), microphone center (255,255,255).
+- Share sheet/image/file name visually reviewed; presentation is attached to the
+  screen List (a modifier attached to Section did not reliably present).
+  Screenshot: docs/reports/app-icon-export-share-iphone.png.
+- New Swift source/test files: SwiftLint 0 violations / 0 serious (5 files).
+- Parent AppIconFeatureTests: 20/20 passed in the combined run on iOS 26.5.
+- Whole end-to-end UI automation is NOT confirmed passed. In particular the
+  relaunch/restored-field automatic assertion remains unverified; do not count it
+  as a successful UI restoration test. Save/restore reducer assertions did pass.
+- An initial keyboard introduction blocked UI automation; it was dismissed by
+  the test. The share presentation issue was fixed and the actual sheet, image
+  and unique filename were visually confirmed. An OS caption element is Other,
+  rather than StaticText; the selector was updated accordingly.
+- Subsequent runner/app launch was denied by FBSOpenApplicationServiceErrorDomain
+  Code 1 (SBMainWorkspace Busy / Application failed preflight checks).
+  Multi-destination execution also stalled between devices. These are recorded
+  as environment limitations, not passing application assertions.
+- The supervisor explicitly stopped further UI/build retries. The owned final
+  iOS 27 UI process was stopped while running, without claiming a pass.
+- No completed iPad export UI pass is claimed. No new preset-combination UI run.
+- Final edited-file lint: 0 serious violations; new 5 Swift files had 0 violations.
+  Existing-file style warnings remain (last aggregate 17 before a formatting-only
+  cleanup of one newly added attribute warning). No additional checks were run
+  after the stop directive beyond diff/status inspection.
+- Unrelated build-time formatter edits in VoiceMemoDetailView.swift restored.
+- Existing logs preserved alongside this report (see filenames below).
+
+Evidence logs:
+  app-icon-export-unit.log: clean 6-test run.
+  app-icon-export-combined.log: parent reducer passes, destination-switch stall.
+  app-icon-export-runner-refusal.log: FBS launch refusal and incomplete UI run.
+  app-icon-export-share-ui.log: sheet presentation/filename element evidence.
+  app-icon-export-final-stopped.log: final run stopped on supervisor directive.
+  app-icon-export-sample-123ABC.png: actual generated share snapshot.
+
+CI: not yet available at this report's commit time. The final handoff records
+  the pushed SHA, CI URLs and observed status; no remote CI pass is inferred.
+
+Concrete limits:
+- This exports an image for the user's manual Shortcuts > Add to Home Screen flow;
+  it does not change the real app icon or create/configure a shortcut.
+- The microphone stays white, so white/near-white backgrounds reduce its contrast.
+- No transparency, gradients, arbitrary foreground color or automatic photo save.
+- Temp expiry is lazy at the next export, not a scheduled deletion at exactly 24h.
+- Physical device, screen reader speech and actual manual shortcut installation
+  are not verified by the automated checks.
+
+Repository: main; existing untracked scripts/__pycache__/ left untouched.
+The original preserved stash from the preceding task remains untouched.
+Commit SHA, remote SHA match and CI URLs/status are provided in the final handoff.

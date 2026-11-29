@@ -43,6 +43,9 @@ struct UserDefaultsClient {
     var date: @Sendable (String) -> Date?
     var setDate: @Sendable (Date?, String) -> Void
 
+    var customAppIconHex: @Sendable () -> String? = { nil }
+    var setCustomAppIconHex: @Sendable (String) -> Void = { _ in }
+
     // 広告視聴による文字起こし無料アンロック回数の上限（lifetime）。issue #207
     static let freeAdBasedTranscriptionLimit = 3
     /// UserDefaults に残すエラーログの上限件数
@@ -185,7 +188,9 @@ extension UserDefaultsClient: DependencyKey {
         },
         setDate: { value, key in
             UserDefaults.standard.set(value, forKey: key)
-        }
+        },
+        customAppIconHex: { UserDefaults.standard.string(forKey: "CustomAppIconHex") },
+        setCustomAppIconHex: { UserDefaults.standard.set($0, forKey: "CustomAppIconHex") }
     )
 
     static let testValue = Self(
