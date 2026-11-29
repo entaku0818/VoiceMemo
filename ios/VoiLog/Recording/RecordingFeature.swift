@@ -123,6 +123,7 @@ struct RecordingFeature {
           .merge(with: .cancel(id: CancelID.recording))
 
         case .saveWithTitle:
+          guard state.recordingState == .encoding else { return .none }
           state.showTitleDialog = false
           // 録音開始時に保存した設定を使用
           let fileFormat = state.recordingFileFormat
@@ -156,7 +157,7 @@ struct RecordingFeature {
             numberOfChannels: state.recordingChannels,
             url: recordingUrl
           )
-          MainActor.assumeIsolated { voiceMemoRepository.insert(recordingVoice) }
+          let didSaveRecording = MainActor.assumeIsolated { voiceMemoRepository.insert(recordingVoice) }
 
           let result = RecordingResult(
             url: recordingUrl,
@@ -167,7 +168,10 @@ struct RecordingFeature {
           state = State() // Reset state
           return .merge(
             .send(.delegate(.recordingCompleted(result))),
-            .run { _ in await longRecordingAudioClient.markRecordingSaved(recordingUrl) },
+            .run { _ in
+              guard didSaveRecording else { return }
+              await longRecordingAudioClient.markRecordingSaved(recordingUrl)
+            },
             .run { [timestampedText] send in
               guard timestampedText == nil else { return }
               guard userDefaults.isTranscriptionEnabled() else { return }
@@ -179,6 +183,7 @@ struct RecordingFeature {
           )
 
         case .skipTitle:
+          guard state.recordingState == .encoding else { return .none }
           state.showTitleDialog = false
           // 録音開始時に保存した設定を使用
           let fileFormat = state.recordingFileFormat
@@ -212,7 +217,7 @@ struct RecordingFeature {
             numberOfChannels: state.recordingChannels,
             url: recordingUrl
           )
-          MainActor.assumeIsolated { voiceMemoRepository.insert(recordingVoice) }
+          let didSaveRecording = MainActor.assumeIsolated { voiceMemoRepository.insert(recordingVoice) }
 
           let result = RecordingResult(
             url: recordingUrl,
@@ -223,7 +228,10 @@ struct RecordingFeature {
           state = State() // Reset state
           return .merge(
             .send(.delegate(.recordingCompleted(result))),
-            .run { _ in await longRecordingAudioClient.markRecordingSaved(recordingUrl) },
+            .run { _ in
+              guard didSaveRecording else { return }
+              await longRecordingAudioClient.markRecordingSaved(recordingUrl)
+            },
             .run { [timestampedText] send in
               guard timestampedText == nil else { return }
               guard userDefaults.isTranscriptionEnabled() else { return }
