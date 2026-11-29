@@ -86,6 +86,9 @@ struct AppIconSettingView: View {
         } label: {
             iconCellContent(icon: icon, isSelected: isSelected, isLocked: isLocked)
         }
+        .accessibilityIdentifier(icon.rawValue)
+        .accessibilityLabel(icon.displayName)
+        .accessibilityAddTraits(isSelected ? .isSelected : [])
         .buttonStyle(.plain)
         .disabled(store.isLoading || isLocked)
     }
@@ -165,3 +168,24 @@ struct AppIconSettingView: View {
         )
     }
 }
+
+#if DEBUG
+/// Opens the real icon settings and OS icon client without purchases or network services.
+enum AppIconUITestFixture {
+    static var isEnabled: Bool {
+        ProcessInfo.processInfo.arguments.contains("--app-icon-ui-test")
+    }
+
+    @MainActor
+    static func makeView() -> some View {
+        NavigationStack {
+            AppIconSettingView(store: Store(initialState: AppIconFeature.State(hasPurchasedPremium: true)) {
+                AppIconFeature()
+            } withDependencies: {
+                $0.userDefaults.hasPurchasedProduct = { true }
+                $0.purchaseManager = MockPurchaseManager()
+            })
+        }
+    }
+}
+#endif

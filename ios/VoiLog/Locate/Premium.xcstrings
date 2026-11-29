@@ -823,60 +823,60 @@
         }
       }
     },
-    "6色のカラーバリエーションからお気に入りのアイコンに変更できます！" : {
+    "13色のカラーバリエーションからお気に入りのアイコンに変更できます！" : {
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اختر أيقونتك المفضلة من 6 ألوان مختلفة!"
+            "value" : "اختر أيقونتك المفضلة من 13 ألوان مختلفة!"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "৬টি রঙের ভ্যারিয়েশন থেকে আপনার পছন্দের আইকন বেছে নিন!"
+            "value" : "১৩টি রঙের ভ্যারিয়েশন থেকে আপনার পছন্দের আইকন বেছে নিন!"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tria la teva icona preferida entre 6 colors!"
+            "value" : "Tria la teva icona preferida entre 13 colors!"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyberte si oblíbenou ikonu ze 6 barevných variant!"
+            "value" : "Vyberte si oblíbenou ikonu ze 13 barevných variant!"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vælg dit yndlingsikon blandt 6 farvevarianter!"
+            "value" : "Vælg dit yndlingsikon blandt 13 farvevarianter!"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wählen Sie Ihr Lieblingssymbol aus 6 Farbvarianten!"
+            "value" : "Wählen Sie Ihr Lieblingssymbol aus 13 Farbvarianten!"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Επιλέξτε το αγαπημένο σας εικονίδιο ανάμεσα σε 6 χρώματα!"
+            "value" : "Επιλέξτε το αγαπημένο σας εικονίδιο ανάμεσα σε 13 χρώματα!"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose your favorite icon from 6 color variations!"
+            "value" : "Choose your favorite icon from 13 color variations!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "¡Elige tu icono favorito entre 6 variaciones de color!"
+            "value" : "¡Elige tu icono favorito entre 13 variaciones de color!"
           }
         },
         "fi" : {
@@ -888,211 +888,211 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez votre icône préférée parmi 6 variantes de couleur !"
+            "value" : "Choisissez votre icône préférée parmi 13 variantes de couleur !"
           }
         },
         "gu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 રંગ વિકલ્પોમાંથી તમારો મનપસંદ આઇકન પસંદ કરો!"
+            "value" : "13 રંગ વિકલ્પોમાંથી તમારો મનપસંદ આઇકન પસંદ કરો!"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "אפשר לבחור צלמית אהובה מתוך 6 וריאציות צבע!"
+            "value" : "אפשר לבחור צלמית אהובה מתוך 13 וריאציות צבע!"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 रंग विविधताओं में से अपना पसंदीदा आइकन चुनें!"
+            "value" : "13 रंग विविधताओं में से अपना पसंदीदा आइकन चुनें!"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odaberite omiljenu ikonu između 6 varijanti boja!"
+            "value" : "Odaberite omiljenu ikonu između 13 varijanti boja!"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Válaszd ki kedvenc ikonodat 6 színváltozatból!"
+            "value" : "Válaszd ki kedvenc ikonodat 13 színváltozatból!"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pilih ikon favorit Anda dari 6 variasi warna!"
+            "value" : "Pilih ikon favorit Anda dari 13 variasi warna!"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scegli la tua icona preferita tra 6 varianti di colore!"
+            "value" : "Scegli la tua icona preferita tra 13 varianti di colore!"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6色のカラーバリエーションからお気に入りのアイコンに変更できます！"
+            "value" : "13色のカラーバリエーションからお気に入りのアイコンに変更できます！"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 ಬಣ್ಣದ ಆಯ್ಕೆಗಳಿಂದ ನಿಮ್ಮ ನೆಚ್ಚಿನ ಐಕಾನ್ ಆರಿಸಿ!"
+            "value" : "13 ಬಣ್ಣದ ಆಯ್ಕೆಗಳಿಂದ ನಿಮ್ಮ ನೆಚ್ಚಿನ ಐಕಾನ್ ಆರಿಸಿ!"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6가지 색상 변형 중에서 좋아하는 아이콘을 선택하세요!"
+            "value" : "13가지 색상 변형 중에서 좋아하는 아이콘을 선택하세요!"
           }
         },
         "ml" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 നിറ വകഭേദങ്ങളിൽ നിന്ന് നിങ്ങളുടെ ഇഷ്ട ഐക്കൺ തിരഞ്ഞെടുക്കൂ!"
+            "value" : "13 നിറ വകഭേദങ്ങളിൽ നിന്ന് നിങ്ങളുടെ ഇഷ്ട ഐക്കൺ തിരഞ്ഞെടുക്കൂ!"
           }
         },
         "mr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "६ रंग पर्यायांमधून तुमचा आवडता आयकॉन निवडा!"
+            "value" : "१३ रंग पर्यायांमधून तुमचा आवडता आयकॉन निवडा!"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pilih ikon kegemaran anda daripada 6 variasi warna!"
+            "value" : "Pilih ikon kegemaran anda daripada 13 variasi warna!"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Velg favorittikonet ditt blant 6 fargevarianter!"
+            "value" : "Velg favorittikonet ditt blant 13 fargevarianter!"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kies je favoriete pictogram uit 6 kleurvarianten!"
+            "value" : "Kies je favoriete pictogram uit 13 kleurvarianten!"
           }
         },
         "or" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6ଟି ରଙ୍ଗ ବିକଳ୍ପରୁ ଆପଣଙ୍କ ପସନ୍ଦର ଆଇକନ୍ ବାଛନ୍ତୁ!"
+            "value" : "13ଟି ରଙ୍ଗ ବିକଳ୍ପରୁ ଆପଣଙ୍କ ପସନ୍ଦର ଆଇକନ୍ ବାଛନ୍ତୁ!"
           }
         },
         "pa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 ਰੰਗ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਆਪਣਾ ਮਨਪਸੰਦ ਆਈਕਨ ਚੁਣੋ!"
+            "value" : "13 ਰੰਗ ਵਿਕਲਪਾਂ ਵਿੱਚੋਂ ਆਪਣਾ ਮਨਪਸੰਦ ਆਈਕਨ ਚੁਣੋ!"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wybierz ulubioną ikonę spośród 6 wariantów kolorystycznych!"
+            "value" : "Wybierz ulubioną ikonę spośród 13 wariantów kolorystycznych!"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escolha seu ícone favorito entre 6 cores!"
+            "value" : "Escolha seu ícone favorito entre 13 cores!"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escolha o seu ícone favorito entre 6 variações de cor!"
+            "value" : "Escolha o seu ícone favorito entre 13 variações de cor!"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alegeți pictograma preferată dintre 6 variante de culoare!"
+            "value" : "Alegeți pictograma preferată dintre 13 variante de culoare!"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите любимый значок из 6 цветовых вариантов!"
+            "value" : "Выберите любимый значок из 13 цветовых вариантов!"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyberte si obľúbenú ikonu zo 6 farebných variantov!"
+            "value" : "Vyberte si obľúbenú ikonu zo 13 farebných variantov!"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Izberite priljubljeno ikono med 6 barvnimi različicami!"
+            "value" : "Izberite priljubljeno ikono med 13 barvnimi različicami!"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Välj din favoritikon bland 6 färgvarianter!"
+            "value" : "Välj din favoritikon bland 13 färgvarianter!"
           }
         },
         "ta" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 வண்ண வகைகளிலிருந்து உங்களுக்குப் பிடித்த ஐகானைத் தேர்ந்தெடுங்கள்!"
+            "value" : "13 வண்ண வகைகளிலிருந்து உங்களுக்குப் பிடித்த ஐகானைத் தேர்ந்தெடுங்கள்!"
           }
         },
         "te" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 రంగుల వేరియేషన్‌ల నుండి మీకు నచ్చిన ఐకాన్‌ను ఎంచుకోండి!"
+            "value" : "13 రంగుల వేరియేషన్‌ల నుండి మీకు నచ్చిన ఐకాన్‌ను ఎంచుకోండి!"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เลือกไอคอนที่ชื่นชอบจาก 6 สีสันให้เลือก!"
+            "value" : "เลือกไอคอนที่ชื่นชอบจาก 13 สีสันให้เลือก!"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 renk varyasyonundan en sevdiğiniz simgeyi seçin!"
+            "value" : "13 renk varyasyonundan en sevdiğiniz simgeyi seçin!"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Виберіть улюблену іконку з 6 кольорових варіантів!"
+            "value" : "Виберіть улюблену іконку з 13 кольорових варіантів!"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "6 رنگوں میں سے اپنا پسندیدہ آئیکن چنیں!"
+            "value" : "13 رنگوں میں سے اپنا پسندیدہ آئیکن چنیں!"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chọn biểu tượng yêu thích từ 6 biến thể màu sắc!"
+            "value" : "Chọn biểu tượng yêu thích từ 13 biến thể màu sắc!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "从6种颜色中选择您喜欢的图标！"
+            "value" : "从13种颜色中选择您喜欢的图标！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "從6種顏色中選擇您喜歡的圖示！"
+            "value" : "從13種顏色中選擇您喜歡的圖示！"
           }
         }
       }

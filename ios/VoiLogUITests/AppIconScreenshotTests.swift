@@ -1,61 +1,70 @@
-//
-//  AppIconScreenshotTests.swift
-//  VoiLogUITests
-//
-//  Created by Claude on 2026.05.25.
-//
-
 import XCTest
 
 final class AppIconScreenshotTests: XCTestCase {
-
-    var app: XCUIApplication!
-
-    override func setUpWithError() throws {
-        continueAfterFailure = false
-        app = XCUIApplication()
-        app.launch()
+    private func dismissIconAlert(in app: XCUIApplication) {
+        let alert = app.alerts.firstMatch
+        if alert.waitForExistence(timeout: 3) {
+            alert.buttons.firstMatch.tap()
+        } else {
+            let systemAlert = XCUIApplication(bundleIdentifier: "com.apple.springboard").alerts.firstMatch
+            if systemAlert.exists { systemAlert.buttons.firstMatch.tap() }
+        }
     }
 
-    func test_captureAppIconSettingView() throws {
-        // Wait for app to load
-        sleep(2)
+    private func waitForSelection(_ button: XCUIElement) {
+        let selected = XCTNSPredicateExpectation(predicate: NSPredicate(format: "selected == true"), object: button)
+        XCTAssertEqual(XCTWaiter.wait(for: [selected], timeout: 10), .completed)
+    }
 
-        // Tap the 設定 tab
-        let settingsTab = app.tabBars.buttons["設定"]
-        if settingsTab.exists {
-            settingsTab.tap()
-        } else {
-            // Try by index (4th tab)
-            app.tabBars.buttons.element(boundBy: 3).tap()
+    func test_selectNewPresetAndRestoreAfterRelaunch() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--app-icon-ui-test", "-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
+        addUIInterruptionMonitor(withDescription: "Icon changed") { alert in
+            alert.buttons.firstMatch.tap()
+            return true
         }
-
-        sleep(1)
-
-        // Take screenshot of settings screen
-        let settingsScreenshot = XCTAttachment(screenshot: app.screenshot())
-        settingsScreenshot.name = "settings_screen"
-        settingsScreenshot.lifetime = .keepAlways
-        add(settingsScreenshot)
-
-        // Scroll down or tap the アイコンカスタマイズ row
-        let iconCustomizeCell = app.cells.containing(.staticText, identifier: "アイコンカスタマイズ").firstMatch
-        if iconCustomizeCell.exists {
-            iconCustomizeCell.tap()
-        } else {
-            // Try finding by text
-            let iconText = app.staticTexts["アイコンカスタマイズ"]
-            if iconText.exists {
-                iconText.tap()
-            }
-        }
-
-        sleep(1)
-
-        // Take screenshot of icon customization view
-        let iconViewScreenshot = XCTAttachment(screenshot: app.screenshot())
-        iconViewScreenshot.name = "app_icon_setting_view"
-        iconViewScreenshot.lifetime = .keepAlways
-        add(iconViewScreenshot)
+        app.launch()
+        let teal = app.buttons["AppIcon_Teal"]
+        XCTAssertTrue(teal.waitForExistence(timeout: 15))
+        if !teal.isHittable { app.swipeUp() }
+        teal.tap()
+        dismissIconAlert(in: app)
+        waitForSelection(teal)
+        let attachment = XCTAttachment(screenshot: app.screenshot())
+        attachment.name = "app-icon-selected-teal"
+        attachment.lifetime = .keepAlways
+        add(attachment)
+        app.terminate()
+        app.launch()
+        XCTAssertTrue(teal.waitForExistence(timeout: 15))
+        waitForSelection(teal)
+        let slate = app.buttons["AppIcon_Slate"]
+        app.swipeUp()
+        XCTAssertTrue(slate.isHittable)
+        slate.tap()
+        dismissIconAlert(in: app)
+        waitForSelection(slate)
+        app.terminate()
+        app.launch()
+        XCTAssertTrue(app.buttons["AppIcon"].waitForExistence(timeout: 15))
+        waitForSelection(slate)
+        XCUIDevice.shared.press(.home)
+        let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+        XCTAssertTrue(springboard.wait(for: .runningForeground, timeout: 5))
+        let homeIcon = springboard.icons.matching(
+            NSPredicate(format: "label == %@ OR label == %@", "シンプル録音", "Voice Recorder")
+        ).firstMatch
+        XCTAssertTrue(homeIcon.waitForExistence(timeout: 5))
+        XCTAssertTrue(homeIcon.isHittable)
+        let home = XCTAttachment(screenshot: springboard.screenshot())
+        home.name = "home-icon-slate-after-relaunch"
+        home.lifetime = .keepAlways
+        add(home)
+        app.activate()
+        app.swipeDown()
+        let original = app.buttons["AppIcon"]
+        original.tap()
+        dismissIconAlert(in: app)
+        waitForSelection(original)
     }
 }

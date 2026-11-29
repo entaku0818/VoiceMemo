@@ -1,0 +1,59 @@
+VoiLog iOS home screen icon presets — hub handoff (2026-11-29)
+
+Scope: Settings > Icon customization; 14 icons total (default + 13 premium colors).
+Added: Teal, Cyan, Navy, Lime, Gold, Brown, Slate. No distribution or store submission.
+Existing raw IDs, ordering, primary icon and purchase policy retained.
+Selected icon remains owned/persisted by iOS; onAppear reads alternateIconName.
+No HEX approximation, export, shortcut, recording item color or recording logic changes.
+
+Implementation:
+- Reused ios/generate_alt_icons.py; now also produces previews and complete iPad slots.
+- Debug/Release alternate icon lists expanded together; generated Info.plist has
+  13 matching entries under both CFBundleIcons and CFBundleIcons~ipad.
+- Minimum OS remains iOS 18.0. No new persistence key or migration.
+- New labels localized for en/ja/de/es/fr/it/pt-PT/ru/tr/vi/zh-Hans/zh-Hant.
+  Other locales use normal English fallback for new names.
+- Selected accessibility trait and stable identifiers added to icon buttons.
+- Reducer enforces premium lock as well as existing UI lock.
+- Selection changes only after the OS operation succeeds; errors retain the old icon.
+- Debug-only UI test entry uses the real production view/reducer/OS icon client,
+  with purchase status stubbed; external startup services are bypassed in that entry.
+
+Validation completed:
+- 14 generated icons visually reviewed: docs/reports/app-icon-presets-preview.png.
+- python3 -B ios/tests/test_app_icon_assets.py: 4/4 passed.
+  Checks ID/build-setting agreement, image sizes/opacity/preview match, unchanged
+  white microphone, distinct colors and 12-language coverage.
+- xcodebuild test, VoiLogTests, Debug, iOS 26.5 simulator,
+  only-testing:VoiLogTests/AppIconFeatureTests: 20/20 passed.
+  Includes every icon request and fresh state restoration, failure/retry,
+  retained previous selection, lock, unknown ID and existing IDs.
+- Compiled Info.plist: iPhone/iPad each contain all 13 alternate icon names.
+
+Repository integration:
+- Started on main with 3 existing local commits and 5 remote commits; merged
+  origin/main using normal merge history (no rebase or force push).
+- Existing VoiceMemoRepositoryClient.swift dirty delta was stashed before merge.
+  Its saved-event behavior already exists in incoming main's insertRecording;
+  resolved the stash conflict to that implementation without duplicating events.
+  Stash "icon-presets-preserve-existing" remains available with the original delta.
+- Existing untracked scripts/__pycache__/ was left untouched.
+
+Additional validation:
+- iPhone iOS 26.5 real OS-client UI test: 1/1 passed; Teal/Slate selection,
+  relaunch restoration and return to primary icon verified.
+- Settings screenshot reviewed: docs/reports/app-icon-settings-iphone.png.
+- SwiftLint (6 changed Swift files): 15 warnings, 0 serious violations.
+  Warnings are existing style issues; build-time formatter changes outside scope
+  were restored. git diff --check passed.
+- UI test runner requires simulator ad hoc signing:
+  CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- CODE_SIGNING_REQUIRED=NO.
+
+- iPad Air M3, iOS 27.0 real OS-client UI test: 1/1 passed.
+  Settings, selection indicators, relaunch restoration, home icon hit target and
+  return to default verified. Settings/home screenshots reviewed and saved as
+  docs/reports/app-icon-settings-ipad.png and app-icon-home-ipad.png.
+
+This change is committed on main; the handoff response supplies the commit SHA
+and remote push status. No PR or distribution was requested.
+Physical device, VoiceOver speech and store distribution are not verified.

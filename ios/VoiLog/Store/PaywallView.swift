@@ -172,7 +172,7 @@ struct PaywallView: View {
                     featureRow(
                         systemName: "app.badge",
                         title: String(localized: "アイコンカスタマイズ", table: "Premium"),
-                        description: String(localized: "6色のカラーバリエーションからお気に入りのアイコンに変更できます！", table: "Premium"),
+                        description: String(localized: "13色のカラーバリエーションからお気に入りのアイコンに変更できます！", table: "Premium"),
                         systemImage: true
                     )
 

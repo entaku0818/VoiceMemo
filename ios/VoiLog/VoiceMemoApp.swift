@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         #if DEBUG
-        if AIConsentUITestFixture.isEnabled { return true }
+        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled { return true }
         #endif
         // アプリ起動回数をインクリメント
         let appUsageCount = UserDefaults.standard.integer(forKey: "appUsageCount") + 1
@@ -99,7 +99,7 @@ struct VoiceMemoApp: App {
         self.playListAdmobUnitId = environmentConfig.playListAdmobKey
 
         #if DEBUG
-        if AIConsentUITestFixture.isEnabled { return }
+        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled { return }
         #endif
         // 画面から Purchases.shared が参照される前に初期化を完了させる。
         // 遅延すると起動直後のプラン・トライアル取得が SDK のアサーションで落ちる。
@@ -114,6 +114,20 @@ struct VoiceMemoApp: App {
         configure: (String) -> Void = { Purchases.configure(withAPIKey: $0) }
     ) {
         configure(apiKey)
+    }
+
+    private var isAppIconUITest: Bool {
+        #if DEBUG
+        AppIconUITestFixture.isEnabled
+        #else
+        false
+        #endif
+    }
+
+    @ViewBuilder private var appIconUITestView: some View {
+        #if DEBUG
+        AppIconUITestFixture.makeView()
+        #endif
     }
 
     private var isConsentUITest: Bool {
@@ -133,7 +147,9 @@ struct VoiceMemoApp: App {
 
     var body: some Scene {
         WindowGroup {
-            if isConsentUITest {
+            if isAppIconUITest {
+                appIconUITestView
+            } else if isConsentUITest {
                 consentUITestView
             } else if isRunningUnitTests {
                 // ユニットテスト時はアプリ UI を描画しない（#147 のフレーク対策）

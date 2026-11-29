@@ -232,6 +232,66 @@ final class AppIconFeatureTests: XCTestCase {
         XCTAssertEqual(capturedIconName, "AppIcon_Green")
     }
 
+    func test_everyPresetSelectionAndRestoration() async {
+        for icon in AppIconFeature.AppIcon.allCases {
+            let store = TestStore(initialState: AppIconFeature.State(hasPurchasedPremium: true)) {
+                AppIconFeature()
+            } withDependencies: {
+                $0.uiApplicationIconClient = .init(
+                    setAlternateIconName: { name in XCTAssertEqual(name, icon.alternateIconName) },
+                    currentAlternateIconName: { icon.alternateIconName }
+                )
+            }
+            await store.send(.selectIcon(icon)) { $0.isLoading = true }
+            await store.receive(.iconChangeCompleted(icon)) {
+                $0.isLoading = false
+                $0.selectedIcon = icon
+            }
+            // A fresh feature reads the OS selection after relaunch; no extra defaults key.
+            let restored = TestStore(initialState: AppIconFeature.State(hasPurchasedPremium: true)) {
+                AppIconFeature()
+            } withDependencies: {
+                $0.uiApplicationIconClient.currentAlternateIconName = { icon.alternateIconName }
+            }
+            restored.exhaustivity = .off
+            await restored.send(.onAppear)
+            XCTAssertEqual(restored.state.selectedIcon, icon)
+        }
+    }
+
+    func test_failedChangeRetainsPreviousIconAndCanRetry() async {
+        var state = AppIconFeature.State(hasPurchasedPremium: true)
+        state.selectedIcon = .teal
+        let store = TestStore(initialState: state) { AppIconFeature() } withDependencies: {
+            $0.uiApplicationIconClient.setAlternateIconName = { _ in throw NSError(domain: "icon", code: 1) }
+        }
+        await store.send(.selectIcon(.gold)) { $0.isLoading = true }
+        let message = NSError(domain: "icon", code: 1).localizedDescription
+        await store.receive(.iconChangeFailed(message)) {
+            $0.isLoading = false
+            $0.errorMessage = message
+        }
+        XCTAssertEqual(store.state.selectedIcon, .teal)
+        store.dependencies.uiApplicationIconClient.setAlternateIconName = { _ in }
+        await store.send(.selectIcon(.gold)) {
+            $0.isLoading = true
+            $0.errorMessage = nil
+        }
+        await store.receive(.iconChangeCompleted(.gold)) {
+            $0.isLoading = false
+            $0.selectedIcon = .gold
+        }
+    }
+
+    func test_unpurchasedPremiumSelectionIsIgnored() async {
+        let store = TestStore(initialState: AppIconFeature.State(hasPurchasedPremium: false)) {
+            AppIconFeature()
+        } withDependencies: {
+            $0.uiApplicationIconClient.setAlternateIconName = { _ in XCTFail("Locked icon") }
+        }
+        await store.send(.selectIcon(.teal))
+    }
+
     // MARK: - PurchaseManager Dependency Tests
 
     /// Issue #144: AppIconSettingView が `PurchaseManager.shared` を直接参照する代わりに
@@ -267,7 +327,7 @@ final class AppIconFeatureTests: XCTestCase {
     }
 
     func test_appIcon_isPremiumReturnsTrueForColoredIcons() {
-        let premiumIcons: [AppIconFeature.AppIcon] = [.blue, .red, .green, .purple, .orange, .pink]
+        let premiumIcons = AppIconFeature.AppIcon.allCases.filter { $0 != .default }
         for icon in premiumIcons {
             XCTAssertTrue(icon.isPremium, "\(icon.rawValue) はプレミアムアイコンのはず")
         }
@@ -286,8 +346,8 @@ final class AppIconFeatureTests: XCTestCase {
         XCTAssertEqual(AppIconFeature.AppIcon.pink.alternateIconName, "AppIcon_Pink")
     }
 
-    func test_appIcon_totalCountIs7() {
-        XCTAssertEqual(AppIconFeature.AppIcon.allCases.count, 7)
+    func test_appIcon_totalCountIs14() {
+        XCTAssertEqual(AppIconFeature.AppIcon.allCases.count, 14)
     }
 
     func test_appIcon_defaultIsFirstCase() {
