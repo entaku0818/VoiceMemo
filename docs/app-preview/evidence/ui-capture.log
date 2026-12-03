@@ -1,0 +1,344 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /tmp/voilog-icon-build/Build/Products/Preview.xctestrun -destination "platform=iOS Simulator,id=01E26842-E3FE-4883-93EF-E3C6CD5C1A30" -parallel-testing-enabled NO "-only-testing:VoiLogUITests/AppPreviewCaptureUITests" -resultBundlePath /tmp/voilog-app-preview-capture-final/capture.xcresult
+
+Writing result bundle at path:
+	/tmp/voilog-app-preview-capture-final/capture.xcresult
+
+2026-12-03 14:01:05.483 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:01:07.433941+0900 VoiLogUITests-Runner[90890:15051031] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-03 14:01:10.524.
+Test Suite 'VoiLogUITests.xctest' started at 2026-12-03 14:01:10.525.
+Test Suite 'AppPreviewCaptureUITests' started at 2026-12-03 14:01:10.525.
+Test Case '-[VoiLogUITests.AppPreviewCaptureUITests testCapture]' started.
+    t =     0.00s Start Test at 2026-12-03 14:01:10.527
+    t =     0.02s Set Up
+    t =     0.02s Open com.entaku.VoiLogDevelop
+    t =     0.02s     Launch com.entaku.VoiLogDevelop
+2026-12-03 14:01:10.617 xcodebuild[90878:15050794] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2026-12-03 14:01:10.617 xcodebuild[90878:15050794] [MT] IDELaunchParametersSnapshot: no debugger version
+2026-12-03 14:01:10.646 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+objc[90890]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.gWmLcb/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x10640c398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.gWmLcb/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x106544310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     2.14s         Setting up automation session
+    t =     5.26s         Wait for com.entaku.VoiLogDevelop to idle
+    t =    14.87s Checking existence of `Button (First Match)`
+    t =    14.90s Checking existence of `"許可" Button`
+    t =    15.93s Checking existence of `Button (First Match)`
+    t =    15.97s Checking existence of `"許可" Button`
+    t =    17.00s Checking existence of `Button (First Match)`
+    t =    17.03s Checking existence of `"許可" Button`
+    t =    18.05s Waiting 10.0s for "録音準備完了" StaticText to exist
+    t =    19.10s     Checking `Expect predicate `existsNoRetry == 1` for object "録音準備完了" StaticText`
+    t =    19.10s         Checking existence of `"録音準備完了" StaticText`
+PREVIEW_READY 2026-12-03 05:01:29 +0000
+    t =    34.21s Find the Target Application 'com.entaku.VoiLogDevelop'
+    t =    34.37s Added attachment named '01-ready'
+PREVIEW_RECORD_TAP 2026-12-03 05:01:44 +0000
+    t =    34.37s Tap Button (First Match)
+    t =    34.37s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    34.37s     Find the Button (First Match)
+    t =    34.42s     Check for interrupting elements affecting Button
+    t =    34.45s     Synthesize event
+    t =    34.76s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    34.94s Waiting 10.0s for "録音中" StaticText to exist
+    t =    35.98s     Checking `Expect predicate `existsNoRetry == 1` for object "録音中" StaticText`
+    t =    35.98s         Checking existence of `"録音中" StaticText`
+    t =    43.03s Find the Target Application 'com.entaku.VoiLogDevelop'
+    t =    43.16s Added attachment named '02-recording'
+PREVIEW_STOP_TAP 2026-12-03 05:01:53 +0000
+    t =    43.16s Tap Button (First Match)
+    t =    43.16s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    43.16s     Find the Button (First Match)
+    t =    43.21s     Check for interrupting elements affecting Button
+    t =    43.24s     Synthesize event
+    t =    43.54s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    44.09s Waiting 10.0s for TextField (First Match) to exist
+    t =    45.13s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    45.13s         Checking existence of `TextField (First Match)`
+    t =    45.19s Tap TextField (First Match)
+    t =    45.19s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    45.19s     Find the TextField (First Match)
+    t =    45.24s     Check for interrupting elements affecting "タイトル" TextField
+    t =    45.30s     Synthesize event
+    t =    45.60s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    46.32s Type '声のメモ' into "タイトル" TextField
+    t =    46.32s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    46.33s     Find the "タイトル" TextField
+    t =    46.38s     Check for interrupting elements affecting "タイトル" TextField
+    t =    46.44s     Synthesize event
+    t =    46.72s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    47.05s Find the Target Application 'com.entaku.VoiLogDevelop'
+    t =    47.21s Added attachment named '03-save-title'
+PREVIEW_SAVE_TAP 2026-12-03 05:01:59 +0000
+    t =    49.21s Tap "保存" Button
+    t =    49.22s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    49.22s     Find the "保存" Button
+    t =    49.29s     Check for interrupting elements affecting "保存" Button
+    t =    49.35s     Synthesize event
+    t =    49.64s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    51.19s Waiting 10.0s for "声のメモ" StaticText to exist
+    t =    52.26s     Checking `Expect predicate `existsNoRetry == 1` for object "声のメモ" StaticText`
+    t =    52.26s         Checking existence of `"声のメモ" StaticText`
+    t =    54.33s Find the Target Application 'com.entaku.VoiLogDevelop'
+    t =    54.49s Added attachment named '04-saved-list'
+    t =    54.49s Requesting snapshot of accessibility hierarchy for app with pid 90945
+    t =    54.67s Requesting snapshot of accessibility hierarchy for app with pid 90945
+PLAYBACK_TREE
+Attributes: Application, 0x102e770c0, pid: 90945, label: 'シンプル録音'
+Element subtree:
+ →Application, 0x102e770c0, pid: 90945, label: 'シンプル録音'
+    Window (Main), 0x102e77340, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102e775c0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x102e77840, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x102e77480, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x102e74780, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x102e74f00, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x105c04000, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x105c04f00, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x105c06a80, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x105c06940, {{0.0, 0.0}, {440.0, 956.0}}
+                      Other, 0x105c06d00, {{0.0, 0.0}, {440.0, 956.0}}
+                        Other, 0x105c06bc0, {{0.0, 0.0}, {440.0, 956.0}}
+                          Other, 0x105c070c0, {{0.0, 0.0}, {440.0, 956.0}}
+                            NavigationBar, 0x105c07200, {{0.0, 62.0}, {440.0, 106.0}}, identifier: '録音ファイル'
+                              Other, 0x105c07480, {{355.7, 66.0}, {60.3, 36.0}}
+                                Other, 0x105c075c0, {{355.7, 66.0}, {60.3, 36.0}}
+                                  Button, 0x105c06e40, {{355.7, 66.0}, {60.3, 36.0}}, label: '同期'
+                                    Image, 0x105c07340, {{363.0, 75.3}, {19.0, 17.7}}, identifier: 'icloud.and.arrow.up', label: 'Icloudアップロード'
+                                    StaticText, 0x105c07700, {{387.3, 76.8}, {22.7, 14.3}}, label: '同期'
+                              StaticText, 0x105c07840, {{20.0, 119.7}, {191.0, 40.7}}, label: '録音ファイル'
+                            Other, 0x105c07ac0, {{0.0, 0.0}, {440.0, 956.0}}
+                              Other, 0x105c07c00, {{0.0, 0.0}, {440.0, 956.0}}
+                                Other, 0x105c07d40, {{0.0, 0.0}, {440.0, 956.0}}
+                                  Other, 0x105c07980, {{0.0, 0.0}, {440.0, 956.0}}
+                                    TextField, 0x10624c000, {{44.3, 176.0}, {345.7, 34.0}}, placeholderValue: '録音を検索...'
+                                    Image, 0x10624c140, {{18.0, 184.7}, {16.3, 16.7}}, identifier: 'magnifyingglass', label: '検索'
+                                    Button, 0x10624c280, {{398.0, 180.0}, {26.0, 26.0}}, identifier: 'line.3.horizontal.decrease.circle', label: 'フィルタ'
+                                    CollectionView, 0x10624c3c0, {{0.0, 210.0}, {440.0, 746.0}}
+                                      Other, 0x10624c500, {{0.0, -1282.0}, {440.0, 3096.3}}
+                                      Cell, 0x10624c640, {{0.0, 210.0}, {440.0, 112.3}}
+                                        Other, 0x10624c780, {{0.0, 210.0}, {440.0, 112.3}}
+                                          Other, 0x10624c8c0, {{0.0, 210.0}, {440.0, 112.3}}
+                                        Other, 0x10624ca00, {{0.0, 210.0}, {440.0, 112.3}}
+                                          Other, 0x10624cb40, {{0.0, 210.0}, {440.0, 112.3}}
+                                            Other, 0x10624cc80, {{0.0, 210.0}, {440.0, 112.3}}
+                                              StaticText, 0x10624cdc0, {{62.0, 231.0}, {63.7, 20.3}}, label: '声のメモ'
+                                              Button, 0x10624cf00, {{131.0, 236.3}, {9.7, 9.7}}, identifier: 'pencil', label: '編集'
+                                              StaticText, 0x10624d040, {{388.0, 232.2}, {32.0, 18.0}}, label: '0:08'
+                                              Button, 0x10624d180, {{24.0, 255.3}, {22.0, 22.0}}, identifier: 'play.circle', label: '再生'
+                                              Button, 0x10624d2c0, {{376.0, 257.3}, {44.0, 44.0}}, label: 'さらに表示'
+                                                Button, 0x10624d400, {{376.0, 257.3}, {44.0, 44.0}}
+                                                  Image, 0x10624d540, {{376.0, 257.3}, {44.0, 44.0}}, identifier: 'ellipsis.circle', label: 'さらに表示'
+                                              StaticText, 0x10624d680, {{62.0, 272.2}, {100.0, 14.3}}, label: '2026/12/03 14:02'
+                                      Other, 0x10624d7c0, {{0.0, 210.0}, {440.0, 746.0}}
+                                        Other, 0x10624d900, {{0.0, 823.0}, {440.0, 133.0}}
+                                      Other, 0x10624da40, {{0.0, 210.0}, {440.0, 746.0}}
+                                      Other, 0x10624db80, {{62.0, 321.3}, {358.0, 1.0}}
+                                      Other, 0x10624dcc0, {{407.0, 210.0}, {30.0, 663.0}}, label: '垂直スクロールバー, 1ページ', value: 0%
+                                        Other, 0x10624de00, {{434.0, 863.0}, {3.0, 7.0}}
+                                      Other, 0x10624df40, {{407.0, 210.0}, {30.0, 663.0}}, label: '垂直スクロールバー, 1ページ', value: 0%
+                                        Other, 0x10624e080, {{434.0, 863.0}, {3.0, 7.0}}
+                            Toolbar, 0x10624e1c0, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'Toolbar', label: 'ツールバー'
+                              Other, 0x10624e300, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x10624e440, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x10624e580, {{0.0, 873.0}, {440.0, 83.0}}
+                    Other, 0x10624e6c0, {{0.0, 0.0}, {440.0, 956.0}}
+                      TabBar, 0x10624e800, {{0.0, 873.0}, {440.0, 83.0}}, label: 'タブバー'
+                        Other, 0x10624e940, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x10624ea80, {{21.0, 873.0}, {104.5, 54.0}}
+                          Other, 0x10624ebc0, {{21.0, 873.0}, {398.0, 62.0}}
+                            Button, 0x10624ed00, {{25.0, 877.0}, {104.5, 54.0}}, identifier: 'record.circle', label: '録音'
+                              Image, 0x10624ee40, {{63.7, 883.3}, {27.3, 27.3}}, identifier: 'record.circle.fill', label: '塗りつぶされた円で囲まれた録音ボタン'
+                            Button, 0x10624ef80, {{120.2, 877.0}, {104.5, 54.0}}, identifier: 'play.circle', label: '再生', Selected
+                              Image, 0x10624f0c0, {{158.8, 883.3}, {27.3, 27.3}}, identifier: 'play.circle.fill', label: '再生'
+                            Button, 0x10624f200, {{215.3, 877.0}, {104.5, 54.0}}, identifier: 'list.bullet', label: 'プレイリスト'
+                              Image, 0x10624f340, {{253.0, 886.3}, {29.3, 21.0}}, identifier: 'list.bullet', label: 'リスト'
+                            Button, 0x10624f480, {{310.5, 877.0}, {104.5, 54.0}}, identifier: 'gearshape', label: '設定'
+                              Image, 0x10624f5c0, {{348.8, 883.0}, {28.0, 28.0}}, identifier: 'gearshape.fill', label: '歯車の図形（塗りつぶし）'
+                          Other, 0x10624f700, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x10624f840, {{120.2, 877.0}, {104.5, 54.0}}
+                            Other, 0x10624f980, {{120.2, 877.0}, {104.3, 54.0}}
+                              Other, 0x10624fac0, {{120.2, 877.0}, {104.3, 54.0}}
+                              Other, 0x10624fc00, {{120.2, 877.0}, {104.3, 54.0}}
+                                Other, 0x10624fd40, {{120.2, 877.0}, {104.3, 54.0}}
+                                  Other, 0x10624fe80, {{120.2, 877.0}, {104.3, 54.0}}
+                                    Other, 0x106254000, {{120.2, 877.0}, {104.3, 54.0}}
+                                  Other, 0x106254140, {{120.2, 877.0}, {104.3, 54.0}}
+                                Other, 0x106254280, {{120.2, 877.0}, {104.3, 54.0}}
+                    Other, 0x1062543c0, {{0.0, 873.0}, {440.0, 83.0}}
+                      Other, 0x106254500, {{0.0, 873.0}, {440.0, 83.0}}
+                        Other, 0x106254640, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x106254780, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x1062548c0, {{0.0, 873.0}, {440.0, 83.0}}
+                              Other, 0x106254a00, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x106254b40, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x106254c80, {{0.0, 873.0}, {440.0, 83.0}}
+    Window, 0x106254dc0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x106254f00, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x106255040, {{0.0, 0.0}, {440.0, 956.0}}
+Path to element:
+ →Application, 0x102e770c0, pid: 90945, label: 'シンプル録音'
+Query chain:
+ →Find: Target Application 'com.entaku.VoiLogDevelop'
+  Output: {
+    Application, 0x106255180, pid: 90945, label: 'シンプル録音'
+  }
+
+PREVIEW_PLAY_TAP 2026-12-03 05:02:05 +0000
+    t =    54.71s Tap "声のメモ" StaticText
+    t =    54.71s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    54.71s     Find the "声のメモ" StaticText
+    t =    54.77s     Check for interrupting elements affecting "声のメモ" StaticText
+    t =    54.80s     Synthesize event
+    t =    55.11s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    55.11s Waiting 5.0s for "pause.circle.fill" Button to exist
+    t =    56.15s     Checking `Expect predicate `existsNoRetry == 1` for object "pause.circle.fill" Button`
+    t =    56.15s         Checking existence of `"pause.circle.fill" Button`
+    t =    60.26s Find the Target Application 'com.entaku.VoiLogDevelop'
+    t =    60.41s Added attachment named '05-playing'
+    t =    60.42s Requesting snapshot of accessibility hierarchy for app with pid 90945
+    t =    60.66s Requesting snapshot of accessibility hierarchy for app with pid 90945
+PLAYING_TREE
+Attributes: Application, 0x106254dc0, pid: 90945, label: 'シンプル録音'
+Element subtree:
+ →Application, 0x106254dc0, pid: 90945, label: 'シンプル録音'
+    Window (Main), 0x106254f00, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x106255040, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x1062543c0, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x106254500, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x106254640, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x106254b40, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x106254c80, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x106254780, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x1062548c0, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x106254a00, {{0.0, 0.0}, {440.0, 956.0}}
+                      Other, 0x106254280, {{0.0, 0.0}, {440.0, 956.0}}
+                        Other, 0x106254140, {{0.0, 0.0}, {440.0, 956.0}}
+                          Other, 0x106254000, {{0.0, 0.0}, {440.0, 956.0}}
+                            NavigationBar, 0x1062552c0, {{0.0, 62.0}, {440.0, 106.0}}, identifier: '録音ファイル'
+                              Other, 0x106255540, {{355.7, 66.0}, {60.3, 36.0}}
+                                Other, 0x106255680, {{355.7, 66.0}, {60.3, 36.0}}
+                                  Button, 0x1062557c0, {{355.7, 66.0}, {60.3, 36.0}}, label: '同期'
+                                    Image, 0x106255900, {{363.0, 75.3}, {19.0, 17.7}}, identifier: 'icloud.and.arrow.up', label: 'Icloudアップロード'
+                                    StaticText, 0x106255a40, {{387.3, 76.8}, {22.7, 14.3}}, label: '同期'
+                              StaticText, 0x106255b80, {{20.0, 119.7}, {191.0, 40.7}}, label: '録音ファイル'
+                            Other, 0x106255cc0, {{0.0, 0.0}, {440.0, 956.0}}
+                              Other, 0x106255e00, {{0.0, 0.0}, {440.0, 956.0}}
+                                Other, 0x106255f40, {{0.0, 0.0}, {440.0, 956.0}}
+                                  Other, 0x106256080, {{0.0, 0.0}, {440.0, 956.0}}
+                                    TextField, 0x1062561c0, {{44.3, 176.0}, {345.7, 34.0}}, placeholderValue: '録音を検索...'
+                                    Image, 0x106256bc0, {{18.0, 184.7}, {16.3, 16.7}}, identifier: 'magnifyingglass', label: '検索'
+                                    Button, 0x106256d00, {{398.0, 180.0}, {26.0, 26.0}}, identifier: 'line.3.horizontal.decrease.circle', label: 'フィルタ'
+                                    CollectionView, 0x106256e40, {{0.0, 210.0}, {440.0, 405.3}}
+                                      Other, 0x106256f80, {{0.0, -600.7}, {440.0, 1743.7}}
+                                      Cell, 0x106257480, {{0.0, 210.0}, {440.0, 122.3}}
+                                        Other, 0x106257700, {{0.0, 210.0}, {440.0, 122.3}}
+                                          Other, 0x106257ac0, {{0.0, 210.0}, {440.0, 122.3}}
+                                        Other, 0x106257c00, {{0.0, 210.0}, {440.0, 122.3}}
+                                          Other, 0x106257d40, {{0.0, 210.0}, {440.0, 122.3}}
+                                            Other, 0x106257e80, {{0.0, 210.0}, {440.0, 122.3}}
+                                              StaticText, 0x106257840, {{62.0, 231.0}, {63.7, 20.3}}, label: '声のメモ'
+                                              Button, 0x106257980, {{131.0, 236.3}, {9.7, 9.7}}, identifier: 'pencil', label: '編集'
+                                              StaticText, 0x1062575c0, {{388.0, 232.2}, {32.0, 18.0}}, label: '0:08'
+                                              Button, 0x106257340, {{24.0, 260.3}, {22.0, 22.0}}, identifier: 'pause.circle.fill', label: '一時停止'
+                                              Button, 0x106257200, {{376.0, 257.3}, {44.0, 44.0}}, label: 'さらに表示'
+                                                Button, 0x1062570c0, {{376.0, 257.3}, {44.0, 44.0}}
+                                                  Image, 0x106256300, {{376.0, 257.3}, {44.0, 44.0}}, identifier: 'ellipsis.circle', label: 'さらに表示'
+                                              StaticText, 0x106256a80, {{62.0, 272.2}, {100.0, 14.3}}, label: '2026/12/03 14:02'
+                                              ProgressIndicator, 0x106256440, {{62.0, 307.3}, {358.0, 4.0}}, value: 59%
+                                                ProgressIndicator, 0x106256580, {{62.0, 297.3}, {358.0, 24.0}}, value: 59%
+                                      Other, 0x1062566c0, {{62.0, 331.3}, {358.0, 1.0}}
+                                      Other, 0x106256940, {{407.0, 210.0}, {30.0, 405.3}}, label: '垂直スクロールバー, 1ページ', value: 0%
+                                        Other, 0x106256800, {{434.0, 506.0}, {3.0, 44.3}}
+                                      Other, 0x106255400, {{407.0, 210.0}, {30.0, 405.3}}, label: '垂直スクロールバー, 1ページ', value: 0%
+                                        Other, 0x105c04000, {{434.0, 506.0}, {3.0, 44.3}}
+                                    Button, 0x105c04f00, {{175.0, 627.7}, {90.3, 20.3}}, label: '詳細情報'
+                                      StaticText, 0x105c06a80, {{175.0, 627.7}, {90.3, 20.3}}, label: '詳細情報'
+                                      Image, 0x105c06940, {{177.0, 633.3}, {14.7, 8.3}}, identifier: 'chevron.up', label: '上に移動'
+                                    StaticText, 0x105c06d00, {{16.0, 676.0}, {63.7, 20.3}}, label: '声のメモ'
+                                    Button, 0x105c06bc0, {{398.0, 681.3}, {26.0, 26.0}}, identifier: 'xmark.circle.fill', label: '閉じる'
+                                    StaticText, 0x105c070c0, {{16.0, 698.3}, {100.0, 14.3}}, label: '2026/12/03 14:02'
+                                    Slider, 0x105c07ac0, {{16.0, 720.7}, {408.0, 31.0}}, value: 5.099
+                                    StaticText, 0x105c07c00, {{16.0, 755.7}, {26.3, 14.3}}, label: '0:05'
+                                    StaticText, 0x105c07d40, {{397.7, 755.7}, {26.3, 14.3}}, label: '0:08'
+                                    Button, 0x105c07980, {{298.7, 778.0}, {40.0, 40.0}}, identifier: 'pause.circle.fill', label: '一時停止'
+                                    Button, 0x105c07200, {{101.3, 787.0}, {63.0, 22.3}}, label: '1x (標準)'
+                                    Button, 0x105c07840, {{180.3, 787.0}, {24.3, 22.3}}, label: 'A'
+                                    Button, 0x105c07480, {{220.7, 787.0}, {24.0, 22.3}}, label: 'B'
+                                    Button, 0x105c075c0, {{260.7, 789.3}, {22.0, 17.7}}, identifier: 'repeat', label: '繰り返し1'
+                                    Slider, 0x105c06e40, {{51.7, 826.0}, {289.0, 31.0}}, value: 1
+                                    Image, 0x105c07700, {{33.7, 836.3}, {7.0, 10.7}}, identifier: 'speaker.fill', label: '音量を下げる'
+                                    Image, 0x105c07340, {{350.3, 835.7}, {16.0, 11.7}}, identifier: 'speaker.wave.3.fill', label: '音量を上げる'
+                                    StaticText, 0x102e770c0, {{380.3, 834.8}, {23.3, 13.3}}, label: '1.0x'
+                            Toolbar, 0x102e77340, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'Toolbar', label: 'ツールバー'
+                              Other, 0x102e77840, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x102e77480, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x102e74780, {{0.0, 873.0}, {440.0, 83.0}}
+                    Other, 0x102e74f00, {{0.0, 0.0}, {440.0, 956.0}}
+                      TabBar, 0x102e775c0, {{0.0, 873.0}, {440.0, 83.0}}, label: 'タブバー'
+                        Other, 0x102e77700, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x10624c000, {{21.0, 873.0}, {104.5, 54.0}}
+                          Other, 0x10624c140, {{21.0, 873.0}, {398.0, 62.0}}
+                            Button, 0x10624c280, {{25.0, 877.0}, {104.5, 54.0}}, identifier: 'record.circle', label: '録音'
+                              Image, 0x10624c3c0, {{63.7, 883.3}, {27.3, 27.3}}, identifier: 'record.circle.fill', label: '塗りつぶされた円で囲まれた録音ボタン'
+                            Button, 0x10624c500, {{120.2, 877.0}, {104.5, 54.0}}, identifier: 'play.circle', label: '再生', Selected
+                              Image, 0x10624c640, {{158.8, 883.3}, {27.3, 27.3}}, identifier: 'play.circle.fill', label: '再生'
+                            Button, 0x10624c780, {{215.3, 877.0}, {104.5, 54.0}}, identifier: 'list.bullet', label: 'プレイリスト'
+                              Image, 0x10624c8c0, {{253.0, 886.3}, {29.3, 21.0}}, identifier: 'list.bullet', label: 'リスト'
+                            Button, 0x10624ca00, {{310.5, 877.0}, {104.5, 54.0}}, identifier: 'gearshape', label: '設定'
+                              Image, 0x10624cb40, {{348.8, 883.0}, {28.0, 28.0}}, identifier: 'gearshape.fill', label: '歯車の図形（塗りつぶし）'
+                          Other, 0x10624cc80, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x10624cdc0, {{120.2, 877.0}, {104.5, 54.0}}
+                            Other, 0x10624cf00, {{120.2, 877.0}, {104.3, 54.0}}
+                              Other, 0x10624d040, {{120.2, 877.0}, {104.3, 54.0}}
+                              Other, 0x10624d180, {{120.2, 877.0}, {104.3, 54.0}}
+                                Other, 0x10624d2c0, {{120.2, 877.0}, {104.3, 54.0}}
+                                  Other, 0x10624d400, {{120.2, 877.0}, {104.3, 54.0}}
+                                    Other, 0x10624d540, {{120.2, 877.0}, {104.3, 54.0}}
+                                  Other, 0x10624d680, {{120.2, 877.0}, {104.3, 54.0}}
+                                Other, 0x10624d7c0, {{120.2, 877.0}, {104.3, 54.0}}
+                    Other, 0x10624d900, {{0.0, 873.0}, {440.0, 83.0}}
+                      Other, 0x10624da40, {{0.0, 873.0}, {440.0, 83.0}}
+                        Other, 0x10624db80, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x10624dcc0, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x10624de00, {{0.0, 873.0}, {440.0, 83.0}}
+                              Other, 0x10624df40, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x10624e080, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x10624e1c0, {{0.0, 873.0}, {440.0, 83.0}}
+    Window, 0x10624e300, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x10624e440, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x10624e580, {{0.0, 0.0}, {440.0, 956.0}}
+Path to element:
+ →Application, 0x106254dc0, pid: 90945, label: 'シンプル録音'
+Query chain:
+ →Find: Target Application 'com.entaku.VoiLogDevelop'
+  Output: {
+    Application, 0x10624e6c0, pid: 90945, label: 'シンプル録音'
+  }
+
+PREVIEW_DONE 2026-12-03 05:02:14 +0000
+    t =    63.72s Tear Down
+<unknown>:0: warning: -[VoiLogUITests.AppPreviewCaptureUITests testCapture] : ProgressView initialized with an out-of-bounds progress value. The value will be clamped to the range of `0...total`.
+Test Case '-[VoiLogUITests.AppPreviewCaptureUITests testCapture]' passed (64.135 seconds).
+Test Suite 'AppPreviewCaptureUITests' passed at 2026-12-03 14:02:14.662.
+	 Executed 1 test, with 0 failures (0 unexpected) in 64.135 (64.138) seconds
+Test Suite 'VoiLogUITests.xctest' passed at 2026-12-03 14:02:14.663.
+	 Executed 1 test, with 0 failures (0 unexpected) in 64.135 (64.138) seconds
+Test Suite 'Selected tests' passed at 2026-12-03 14:02:14.663.
+	 Executed 1 test, with 0 failures (0 unexpected) in 64.135 (64.139) seconds
+2026-12-03 14:02:14.751 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:02:14.751 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:02:14.751 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:02:14.781 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:02:14.789 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:02:14.796 xcodebuild[90878:15050794] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:02:38.859 xcodebuild[90878:15050794] [MT] IDETestOperationsObserverDebug: 93.450 elapsed -- Testing started completed.
+2026-12-03 14:02:38.859 xcodebuild[90878:15050794] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-03 14:02:38.859 xcodebuild[90878:15050794] [MT] IDETestOperationsObserverDebug: 93.450 sec, +93.450 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/voilog-app-preview-capture-final/capture.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

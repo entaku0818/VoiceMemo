@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-03",
+  "specification": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications/",
+  "creative_guide": "https://developer.apple.com/app-store/app-previews/",
+  "target": "iPhone with Dynamic Island, large display, portrait",
+  "accepted_resolution": [886, 1920],
+  "duration_seconds": [15, 30],
+  "max_bytes": 500000000,
+  "video": {"codec": "H.264", "container": "mp4", "target_mbps": [10,12], "max_fps":30, "profile":"High", "max_level":"4.0", "scan":"progressive"},
+  "audio": {"codec":"AAC", "encoder_target_kbps":256, "channels":2, "sample_rates":[44100,48000]},
+  "creative": "実アプリ内の録画。無音でも分かる日本語字幕。広告非表示の課金条件を画面内に明記。価格・他アプリ・個人情報なし。"
+}

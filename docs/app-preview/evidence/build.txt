@@ -1,0 +1,4 @@
+build-for-testing: TEST BUILD SUCCEEDED
+Logs: /tmp/voilog-preview-build.log, /tmp/voilog-preview-build2.log, /tmp/voilog-preview-build3.log
+Final capture: /tmp/voilog-app-preview-capture-final/capture.xcresult
+Initial UI assertion used Image instead of Button; corrected and final capture test passed.

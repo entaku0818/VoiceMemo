@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-03",
+  "method": "Chrome native CUA; extension host unavailable",
+  "url": "file:///Users/entaku/repository/VoiceMemo/docs/app-preview/review.html",
+  "start_observed": "0.00 / 20.00 秒",
+  "recording_observed": "8.18 / 20.00 秒",
+  "playback_observed": "15.09 / 20.00 秒",
+  "ended_observed": "20.00 / 20.00 秒 — 全編再生完了",
+  "final_sha256": "ccc1c681d8fdd09c549277076777eff039b9f2efcaa50b621c32d134d45a2a33",
+  "visual_review": "Final 80 frames at 4fps inspected; title/input/save/keyboard and playback controls remain visible; no other apps or home screen."
+}

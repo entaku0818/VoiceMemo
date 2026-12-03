@@ -1,0 +1,5 @@
+assets/part-*.mp4
+assets/caption-*.txt
+assets/concat.txt
+__pycache__/
+assets/qa-frames/

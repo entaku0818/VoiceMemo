@@ -1,0 +1,37 @@
+{
+  "source": "/tmp/voilog-app-preview-capture-final/raw.mov",
+  "note": "入力側シークとfps=start_time=0でSimulator可変フレームレートを正規化。不要な待機とタイトル入力の一部をカット。各カットは1倍速。全体20秒。",
+  "scenes": [
+    {
+      "start": 19,
+      "duration": 2.5,
+      "caption": "残したい声を、すぐ録音",
+      "caption_y": 1100
+    },
+    {
+      "start": 40.5,
+      "duration": 6,
+      "caption": "ワンタップで録音スタート",
+      "caption_y": 1100
+    },
+    {
+      "start": 53,
+      "duration": 3.5,
+      "caption": "名前を付けて、分かりやすく",
+      "caption_y": 108,
+      "caption_height": 138
+    },
+    {
+      "start": 57,
+      "duration": 3,
+      "caption": "保存した録音は一覧へ",
+      "caption_y": 900
+    },
+    {
+      "start": 60.6,
+      "duration": 5,
+      "caption": "一覧から、すぐ聴き返す",
+      "caption_y": 900
+    }
+  ]
+}

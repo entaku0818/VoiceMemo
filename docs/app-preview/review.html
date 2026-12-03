@@ -1,0 +1,7 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>シンプル録音 Appプレビュー確認</title>
+<style>body{margin:20px;background:#eef2f7;color:#14243a;font:16px system-ui}video{height:80vh;display:block;background:white}p{margin:8px 0}button{padding:12px}</style>
+<p>日本語・iPhone Appプレビュー / 完成版レビュー用（公開・提出なし）</p>
+<video id="preview" controls playsinline muted preload="auto" poster="assets/poster-5s.png" src="assets/voilog-app-preview-ja-iphone.mp4"></video>
+<p id="status" role="status">読み込み中</p><button onclick="v.currentTime=0;v.play()">最初から再生</button>
+<script>const v=document.getElementById('preview'),s=document.getElementById('status');v.addEventListener('timeupdate',()=>s.textContent=`${v.currentTime.toFixed(2)} / ${v.duration.toFixed(2)} 秒`);v.addEventListener('ended',()=>s.textContent+=' — 全編再生完了');v.addEventListener('error',()=>s.textContent='再生エラー');</script>
+</html>

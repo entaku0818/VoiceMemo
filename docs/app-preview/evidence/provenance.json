@@ -1,0 +1,13 @@
+{
+  "/tmp/voilog-app-preview-capture-final/raw.mov": {
+    "sha256": "2fb619f4e43c00a6faa609d80da23d11c160bd705b11ac9e4854a43da775b9e8",
+    "bytes": 17288887
+  },
+  "/tmp/voilog-app-preview-capture-final/test.log": {
+    "sha256": "22711fe87fb6695353a64c96b8de9962189dbf818a82bb5883bb285ceaa4227b",
+    "bytes": 29591
+  },
+  "source_commit": "da840c7e267afde69149edf5316c1150efa041b2",
+  "release_commit": "6039324f75fe8ce097543c5f12dbfe0643756eca",
+  "app_source_diff_from_release": ""
+}
