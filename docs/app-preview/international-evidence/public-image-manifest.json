@@ -1,0 +1,100 @@
+[
+  {
+    "locale": "en-US",
+    "index": 0,
+    "asset_id": "81400018-0107-80d9-802e-8f942ceefd86",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/NARU0UGJkTKF1wDBjXnzrA/440x956bb.png",
+    "file": "public-en-US-0.png"
+  },
+  {
+    "locale": "en-US",
+    "index": 1,
+    "asset_id": "4e800018-0107-80d9-803c-98d8229a3b19",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/dqb6dHX-jvCwM_FqMW0QfA/440x956bb.png",
+    "file": "public-en-US-1.png"
+  },
+  {
+    "locale": "en-US",
+    "index": 2,
+    "asset_id": "7d800018-0107-80d9-801f-ec7c558fa7ad",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Qya_fXDLfVSVz7KvhRhWNQ/440x956bb.png",
+    "file": "public-en-US-2.png"
+  },
+  {
+    "locale": "en-US",
+    "index": 3,
+    "asset_id": "5c000018-0107-80d9-8027-0bc691bc211e",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/a9HC1839RlkZz3jJae7OXA/440x956bb.png",
+    "file": "public-en-US-3.png"
+  },
+  {
+    "locale": "en-US",
+    "index": 4,
+    "asset_id": "be400018-0107-80d9-800c-b6af72306b3c",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/3EY3lpbOyagEbIcAvtuqqw/440x956bb.png",
+    "file": "public-en-US-4.png"
+  },
+  {
+    "locale": "en-US",
+    "index": 5,
+    "asset_id": "ea400018-0107-80d9-803a-91bad7bfaf84",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/0BvzLljgqLpxUMo4q9eyIw/440x956bb.png",
+    "file": "public-en-US-5.png"
+  },
+  {
+    "locale": "en-US",
+    "index": 6,
+    "asset_id": "96800018-0107-80d9-8031-2390a950f231",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/-nd-sC5KF7Kgms3EE5xEKg/440x956bb.png",
+    "file": "public-en-US-6.png"
+  },
+  {
+    "locale": "en-US",
+    "index": 7,
+    "asset_id": "f0c00018-0107-80d9-801d-3a79f56be83a",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/EAaUTJ6AY8fpBZG8MTMGcA/440x956bb.png",
+    "file": "public-en-US-7.png"
+  },
+  {
+    "locale": "de-DE",
+    "index": 0,
+    "asset_id": "31c00018-0107-80d9-8021-d62efe560d6d",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/1lCHmfbTJRymHXBMJlJ29A/440x956bb.png",
+    "file": "public-de-DE-0.png"
+  },
+  {
+    "locale": "de-DE",
+    "index": 1,
+    "asset_id": "f9000018-0107-80d9-8029-720272d6ea9b",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/_2wWU5T0qiVRCX39cA5-eg/440x956bb.png",
+    "file": "public-de-DE-1.png"
+  },
+  {
+    "locale": "de-DE",
+    "index": 2,
+    "asset_id": "a6000018-0107-80d9-801e-a26e0dc1b026",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/jjgsi6usXrD5sOQZjuNO6Q/440x956bb.png",
+    "file": "public-de-DE-2.png"
+  },
+  {
+    "locale": "zh-Hans",
+    "index": 0,
+    "asset_id": "99000018-0107-80d9-803b-1ad0d69f89cd",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/zDDc_PxhiotSnhRaOWNxoQ/440x956bb.png",
+    "file": "public-zh-Hans-0.png"
+  },
+  {
+    "locale": "zh-Hans",
+    "index": 1,
+    "asset_id": "de400018-0107-80d9-8016-665db8682fed",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/WTsMnzW5qt29kkVvzpnJJw/440x956bb.png",
+    "file": "public-zh-Hans-1.png"
+  },
+  {
+    "locale": "zh-Hans",
+    "index": 2,
+    "asset_id": "70800018-0107-80d9-803e-fb7ba51ae05e",
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/CuztacV3g9KIDIw4khfwYA/440x956bb.png",
+    "file": "public-zh-Hans-2.png"
+  }
+]

@@ -1,0 +1,101 @@
+[
+  {
+    "country": "us",
+    "index": 0,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/df/b8/64dfb845-6b0f-a00f-d3d1-3cefc52ae54e/0_APP_IPHONE_67_0.png/320x480bb.jpg",
+    "path": "storefront-us-0.jpg",
+    "response_sha256": "7aa56cdbe37deafd2b6a59b3428595e99b58fa22a52f08f0acebcedced88da3b",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "us",
+    "index": 1,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/f9/d3/35f9d339-7f01-810e-4cad-b4bbf9a666c9/1_APP_IPHONE_67_1.png/320x480bb.jpg",
+    "path": "storefront-us-1.jpg",
+    "response_sha256": "626c71cb2354e3d9d276dd8dd6bc8d8fabfe46f0f7067b1b5eae8aceb24bd808",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "us",
+    "index": 2,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/b4/6c/07b46c54-9cc2-33c9-8fba-45318f4b20ef/2_APP_IPHONE_67_2.png/320x480bb.jpg",
+    "path": "storefront-us-2.jpg",
+    "response_sha256": "6fcd107d08d8457b58a66b3add43ca4cedd9743ef3ffda83306360acf5a3c25b",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "de",
+    "index": 0,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/81/42/058142d5-b226-ebf7-d589-9383f74f5c3d/0_APP_IPHONE_67_0.png/320x480bb.jpg",
+    "path": "storefront-de-0.jpg",
+    "response_sha256": "cc47c79e46e8f791584e0049da342b7dddfcc1201795eeab9e42e9766ea9b28e",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "de",
+    "index": 1,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/c9/54/9dc954a4-026a-d48c-136d-19484452ae9c/1_APP_IPHONE_67_1.png/320x480bb.jpg",
+    "path": "storefront-de-1.jpg",
+    "response_sha256": "4429a2ce0a11f2aa38ac05185fbf0631a079d76438cc70f5ed999c6bc676176c",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "de",
+    "index": 2,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/86/b1/bb86b1c5-24a3-eb3b-b222-d50980a50746/2_APP_IPHONE_67_2.png/320x480bb.jpg",
+    "path": "storefront-de-2.jpg",
+    "response_sha256": "022203b93390a22e87e56d6211a751fc67402c886175775e8e1fa26d818ab4fb",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "cn",
+    "index": 0,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/b8/66/70b866d4-1567-8e15-e8a8-5136a24002fb/0_APP_IPHONE_67_0.png/320x480bb.jpg",
+    "path": "storefront-cn-0.jpg",
+    "response_sha256": "6a6fda28a484cb56d2342bc8b898491224cd84318cb508b07b4016c40ef11f1f",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "cn",
+    "index": 1,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/64/73/7b64734f-8c2a-528e-4bc8-bed0939a6622/1_APP_IPHONE_67_1.png/320x480bb.jpg",
+    "path": "storefront-cn-1.jpg",
+    "response_sha256": "4f2260ffde8785f68336ff05be64c6e8d0a83fb70b9d4c8a120b8002448f6aee",
+    "dimensions": [
+      221,
+      480
+    ]
+  },
+  {
+    "country": "cn",
+    "index": 2,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/73/06/017306e4-5375-f0cf-d08d-ec9512cf7c57/2_APP_IPHONE_67_2.png/320x480bb.jpg",
+    "path": "storefront-cn-2.jpg",
+    "response_sha256": "83f45a174f3ab50206dbbaf1afd282cf1ee51090324a7530fec23bad24fa8212",
+    "dimensions": [
+      221,
+      480
+    ]
+  }
+]

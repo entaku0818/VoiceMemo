@@ -1,0 +1,189 @@
+{
+  "saved_at": 1796252834.575958,
+  "fetched_until": "2026-12-01",
+  "source": "/Users/entaku/repository/memo/.analytics_cache.json",
+  "november": {
+    "2026-11-01": {
+      "impressions": 314,
+      "product_views": 16,
+      "units": 14,
+      "sessions": 103
+    },
+    "2026-11-02": {
+      "impressions": 360,
+      "product_views": 17,
+      "units": 8,
+      "sessions": 85
+    },
+    "2026-11-03": {
+      "impressions": 362,
+      "product_views": 19,
+      "units": 10,
+      "sessions": 77
+    },
+    "2026-11-04": {
+      "impressions": 272,
+      "product_views": 15,
+      "units": 7,
+      "sessions": 207
+    },
+    "2026-11-05": {
+      "impressions": 254,
+      "product_views": 13,
+      "units": 4,
+      "sessions": 139
+    },
+    "2026-11-06": {
+      "impressions": 225,
+      "product_views": 12,
+      "units": 10,
+      "sessions": 119
+    },
+    "2026-11-07": {
+      "impressions": 321,
+      "product_views": 16,
+      "units": 8,
+      "sessions": 98
+    },
+    "2026-11-08": {
+      "impressions": 270,
+      "product_views": 19,
+      "units": 9,
+      "sessions": 116
+    },
+    "2026-11-09": {
+      "impressions": 406,
+      "product_views": 19,
+      "units": 8,
+      "sessions": 114
+    },
+    "2026-11-10": {
+      "impressions": 527,
+      "product_views": 22,
+      "units": 6,
+      "sessions": 129
+    },
+    "2026-11-11": {
+      "impressions": 386,
+      "product_views": 13,
+      "units": 10,
+      "sessions": 167
+    },
+    "2026-11-12": {
+      "impressions": 323,
+      "product_views": 20,
+      "units": 11,
+      "sessions": 87
+    },
+    "2026-11-13": {
+      "impressions": 314,
+      "product_views": 22,
+      "units": 13,
+      "sessions": 176
+    },
+    "2026-11-14": {
+      "impressions": 335,
+      "product_views": 24,
+      "units": 22,
+      "sessions": 182
+    },
+    "2026-11-15": {
+      "impressions": 307,
+      "product_views": 19,
+      "units": 8,
+      "sessions": 191
+    },
+    "2026-11-16": {
+      "impressions": 326,
+      "product_views": 24,
+      "units": 20,
+      "sessions": 188
+    },
+    "2026-11-17": {
+      "impressions": 341,
+      "product_views": 37,
+      "units": 18,
+      "sessions": 181
+    },
+    "2026-11-18": {
+      "impressions": 388,
+      "product_views": 26,
+      "units": 17,
+      "sessions": 88
+    },
+    "2026-11-19": {
+      "impressions": 323,
+      "product_views": 28,
+      "units": 15,
+      "sessions": 110
+    },
+    "2026-11-20": {
+      "impressions": 327,
+      "product_views": 15,
+      "units": 13,
+      "sessions": 90
+    },
+    "2026-11-21": {
+      "impressions": 288,
+      "product_views": 17,
+      "units": 10,
+      "sessions": 122
+    },
+    "2026-11-22": {
+      "impressions": 294,
+      "product_views": 17,
+      "units": 12,
+      "sessions": 125
+    },
+    "2026-11-23": {
+      "impressions": 313,
+      "product_views": 19,
+      "units": 16,
+      "sessions": 186
+    },
+    "2026-11-24": {
+      "impressions": 460,
+      "product_views": 21,
+      "units": 13,
+      "sessions": 138
+    },
+    "2026-11-25": {
+      "impressions": 500,
+      "product_views": 45,
+      "units": 18,
+      "sessions": 136
+    },
+    "2026-11-26": {
+      "impressions": 582,
+      "product_views": 26,
+      "units": 15,
+      "sessions": 128
+    },
+    "2026-11-27": {
+      "impressions": 363,
+      "product_views": 18,
+      "units": 13,
+      "sessions": 134
+    },
+    "2026-11-28": {
+      "impressions": 358,
+      "product_views": 15,
+      "units": 11,
+      "sessions": 106
+    },
+    "2026-11-29": {
+      "impressions": 342,
+      "product_views": 9,
+      "units": 15,
+      "sessions": 155
+    },
+    "2026-11-30": {
+      "impressions": 525,
+      "product_views": 29,
+      "units": 25,
+      "sessions": 115
+    }
+  },
+  "units_total": 379,
+  "units_days": 30
+}

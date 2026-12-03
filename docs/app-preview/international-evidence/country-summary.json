@@ -1,0 +1,825 @@
+{
+  "countries": {
+    "AE": {
+      "Auto-update": 10,
+      "Manual update": 1,
+      "Impression": 4
+    },
+    "AG": {
+      "Auto-update": 2
+    },
+    "AL": {
+      "Auto-update": 3,
+      "Impression": 3
+    },
+    "AO": {
+      "Auto-update": 1,
+      "First-time download": 1,
+      "Sessions": 8,
+      "Page view": 3,
+      "Tap": 3
+    },
+    "AR": {
+      "Auto-update": 42,
+      "First-time download": 5,
+      "Redownload": 1,
+      "Restore": 1,
+      "Sessions": 20,
+      "Impression": 66,
+      "Page view": 5,
+      "Tap": 10
+    },
+    "AT": {
+      "Auto-update": 80,
+      "First-time download": 1,
+      "Manual update": 5,
+      "Restore": 2,
+      "Sessions": 7,
+      "Impression": 23,
+      "Page view": 2,
+      "Tap": 2
+    },
+    "AU": {
+      "Auto-update": 68,
+      "First-time download": 2,
+      "Manual update": 2,
+      "Restore": 3,
+      "Sessions": 73,
+      "Impression": 127,
+      "Page view": 2,
+      "Tap": 3
+    },
+    "AZ": {
+      "Auto-update": 28,
+      "Restore": 1,
+      "Impression": 28
+    },
+    "BA": {
+      "Auto-update": 4,
+      "Impression": 1
+    },
+    "BE": {
+      "Auto-update": 46,
+      "First-time download": 1,
+      "Manual update": 5,
+      "Restore": 3,
+      "Sessions": 7,
+      "Impression": 37,
+      "Page view": 1,
+      "Tap": 4
+    },
+    "BF": {
+      "Auto-update": 4,
+      "First-time download": 1,
+      "Impression": 3,
+      "Tap": 2
+    },
+    "BG": {
+      "Auto-update": 16,
+      "Manual update": 2,
+      "Impression": 12
+    },
+    "BN": {
+      "Auto-update": 4
+    },
+    "BO": {
+      "Auto-update": 3,
+      "Impression": 9
+    },
+    "BR": {
+      "Auto-update": 90,
+      "First-time download": 15,
+      "Redownload": 3,
+      "Restore": 1,
+      "Sessions": 113,
+      "Impression": 247,
+      "Page view": 23,
+      "Tap": 29
+    },
+    "BY": {
+      "Auto-update": 4,
+      "Impression": 6
+    },
+    "CA": {
+      "Auto-update": 103,
+      "First-time download": 12,
+      "Restore": 2,
+      "Sessions": 127,
+      "Impression": 240,
+      "Page view": 11,
+      "Tap": 20
+    },
+    "CG": {
+      "Auto-update": 3
+    },
+    "CH": {
+      "Auto-update": 72,
+      "First-time download": 1,
+      "Manual update": 3,
+      "Restore": 1,
+      "Impression": 26,
+      "Page view": 1,
+      "Tap": 2
+    },
+    "CI": {
+      "Auto-update": 2,
+      "First-time download": 1,
+      "Restore": 1,
+      "Page view": 1,
+      "Tap": 2
+    },
+    "CL": {
+      "Auto-update": 35,
+      "First-time download": 2,
+      "Manual update": 1,
+      "Restore": 1,
+      "Sessions": 16,
+      "Impression": 144,
+      "Page view": 2,
+      "Tap": 4
+    },
+    "CN": {
+      "Auto-update": 338,
+      "First-time download": 53,
+      "Manual update": 10,
+      "Redownload": 2,
+      "Restore": 6,
+      "Sessions": 253,
+      "Impression": 832,
+      "Page view": 48,
+      "Tap": 117
+    },
+    "CO": {
+      "Auto-update": 49,
+      "First-time download": 6,
+      "Restore": 1,
+      "Sessions": 9,
+      "Impression": 267,
+      "Page view": 4,
+      "Tap": 9
+    },
+    "CR": {
+      "Auto-update": 5,
+      "First-time download": 4,
+      "Sessions": 15,
+      "Impression": 21,
+      "Page view": 7,
+      "Tap": 7
+    },
+    "CY": {
+      "Auto-update": 5,
+      "Impression": 1
+    },
+    "CZ": {
+      "Auto-update": 25,
+      "First-time download": 6,
+      "Sessions": 15,
+      "Impression": 55,
+      "Page view": 4,
+      "Tap": 10
+    },
+    "DE": {
+      "Auto-update": 777,
+      "First-time download": 26,
+      "Manual update": 29,
+      "Redownload": 1,
+      "Restore": 14,
+      "Sessions": 90,
+      "Impression": 376,
+      "Page view": 29,
+      "Tap": 64
+    },
+    "DK": {
+      "Auto-update": 10,
+      "First-time download": 2,
+      "Manual update": 3,
+      "Impression": 72,
+      "Page view": 4,
+      "Tap": 3
+    },
+    "DO": {
+      "Auto-update": 5,
+      "Impression": 16
+    },
+    "DZ": {
+      "Auto-update": 4,
+      "Impression": 8
+    },
+    "EC": {
+      "Auto-update": 3,
+      "First-time download": 3,
+      "Sessions": 7,
+      "Impression": 26,
+      "Page view": 3,
+      "Tap": 4
+    },
+    "EG": {
+      "Auto-update": 12,
+      "Sessions": 161,
+      "Impression": 9
+    },
+    "ES": {
+      "Auto-update": 110,
+      "First-time download": 13,
+      "Sessions": 14,
+      "Impression": 65,
+      "Page view": 15,
+      "Tap": 25
+    },
+    "FI": {
+      "Auto-update": 11,
+      "First-time download": 1,
+      "Restore": 2,
+      "Impression": 32,
+      "Page view": 3,
+      "Tap": 2
+    },
+    "FJ": {
+      "Auto-update": 3
+    },
+    "FR": {
+      "Auto-update": 146,
+      "First-time download": 13,
+      "Manual update": 7,
+      "Restore": 4,
+      "Sessions": 152,
+      "Impression": 164,
+      "Page view": 23,
+      "Tap": 31
+    },
+    "GA": {
+      "Auto-update": 1,
+      "Impression": 2
+    },
+    "GB": {
+      "Auto-update": 203,
+      "First-time download": 9,
+      "Manual update": 2,
+      "Restore": 7,
+      "Sessions": 28,
+      "Impression": 403,
+      "Page view": 14,
+      "Tap": 15
+    },
+    "GE": {
+      "Auto-update": 2,
+      "First-time download": 1,
+      "Manual update": 2,
+      "Impression": 19,
+      "Tap": 1
+    },
+    "GH": {
+      "Auto-update": 3,
+      "First-time download": 1,
+      "Manual update": 1,
+      "Impression": 278,
+      "Page view": 2,
+      "Tap": 2
+    },
+    "GR": {
+      "Auto-update": 6,
+      "Sessions": 3,
+      "Impression": 11,
+      "Page view": 1
+    },
+    "GT": {
+      "Auto-update": 1,
+      "First-time download": 2,
+      "Redownload": 2,
+      "Impression": 28,
+      "Page view": 6,
+      "Tap": 7
+    },
+    "GW": {
+      "First-time download": 1,
+      "Impression": 3,
+      "Page view": 1,
+      "Tap": 2
+    },
+    "HK": {
+      "Auto-update": 50,
+      "First-time download": 1,
+      "Restore": 1,
+      "Sessions": 14,
+      "Impression": 70,
+      "Tap": 2
+    },
+    "HN": {
+      "First-time download": 1,
+      "Impression": 3,
+      "Page view": 2,
+      "Tap": 2
+    },
+    "HR": {
+      "Auto-update": 7,
+      "First-time download": 1,
+      "Sessions": 20,
+      "Impression": 2,
+      "Page view": 1,
+      "Tap": 2
+    },
+    "HU": {
+      "Auto-update": 2,
+      "Impression": 10
+    },
+    "ID": {
+      "Auto-update": 6,
+      "Impression": 123,
+      "Page view": 1,
+      "Tap": 1
+    },
+    "IE": {
+      "Auto-update": 8,
+      "Impression": 7
+    },
+    "IL": {
+      "Auto-update": 11,
+      "First-time download": 3,
+      "Manual update": 3,
+      "Sessions": 7,
+      "Impression": 62,
+      "Page view": 4,
+      "Tap": 10
+    },
+    "IN": {
+      "Auto-update": 53,
+      "First-time download": 2,
+      "Manual update": 1,
+      "Redownload": 1,
+      "Sessions": 1,
+      "Impression": 354,
+      "Page view": 6,
+      "Tap": 6
+    },
+    "IQ": {
+      "Auto-update": 2,
+      "Impression": 5
+    },
+    "IS": {
+      "Auto-update": 1,
+      "First-time download": 1,
+      "Impression": 2,
+      "Page view": 1,
+      "Tap": 2
+    },
+    "IT": {
+      "Auto-update": 39,
+      "First-time download": 4,
+      "Manual update": 3,
+      "Redownload": 1,
+      "Sessions": 102,
+      "Impression": 120,
+      "Page view": 6,
+      "Tap": 8
+    },
+    "JO": {
+      "First-time download": 1,
+      "Impression": 5,
+      "Page view": 2,
+      "Tap": 1
+    },
+    "JP": {
+      "Auto-update": 8110,
+      "First-time download": 64,
+      "Manual update": 469,
+      "Redownload": 13,
+      "Restore": 151,
+      "Sessions": 2163,
+      "Impression": 3257,
+      "Page view": 190,
+      "Tap": 221
+    },
+    "KG": {
+      "Auto-update": 5,
+      "Sessions": 3
+    },
+    "KH": {
+      "Auto-update": 4,
+      "First-time download": 2,
+      "Sessions": 2,
+      "Impression": 224,
+      "Page view": 9,
+      "Tap": 3
+    },
+    "KN": {
+      "Auto-update": 2
+    },
+    "KR": {
+      "Auto-update": 27,
+      "First-time download": 5,
+      "Redownload": 1,
+      "Sessions": 1,
+      "Impression": 46,
+      "Page view": 7,
+      "Tap": 15
+    },
+    "KW": {
+      "Auto-update": 6,
+      "Impression": 2
+    },
+    "KY": {
+      "Auto-update": 2
+    },
+    "KZ": {
+      "Auto-update": 40,
+      "Impression": 3
+    },
+    "LA": {
+      "Auto-update": 2
+    },
+    "LB": {
+      "Auto-update": 2,
+      "Impression": 2
+    },
+    "LK": {
+      "Auto-update": 4,
+      "Manual update": 2,
+      "Impression": 6,
+      "Tap": 1
+    },
+    "LT": {
+      "Auto-update": 12,
+      "First-time download": 2,
+      "Sessions": 4,
+      "Impression": 6,
+      "Page view": 4,
+      "Tap": 11
+    },
+    "LU": {
+      "Auto-update": 8,
+      "Impression": 3
+    },
+    "LY": {
+      "First-time download": 1,
+      "Impression": 4,
+      "Page view": 1,
+      "Tap": 3
+    },
+    "MA": {
+      "Auto-update": 10,
+      "Restore": 1,
+      "Impression": 9
+    },
+    "MG": {
+      "Auto-update": 2
+    },
+    "ML": {
+      "Auto-update": 7,
+      "Sessions": 28,
+      "Impression": 4
+    },
+    "MN": {
+      "Auto-update": 3,
+      "Impression": 3
+    },
+    "MR": {
+      "Auto-update": 6
+    },
+    "MV": {
+      "Auto-update": 2
+    },
+    "MW": {
+      "Auto-update": 5
+    },
+    "MX": {
+      "Auto-update": 120,
+      "First-time download": 11,
+      "Redownload": 2,
+      "Restore": 2,
+      "Sessions": 37,
+      "Impression": 164,
+      "Page view": 12,
+      "Tap": 22
+    },
+    "MY": {
+      "Auto-update": 4,
+      "Impression": 17,
+      "Page view": 1
+    },
+    "NE": {
+      "Auto-update": 4
+    },
+    "NG": {
+      "Auto-update": 6,
+      "First-time download": 1,
+      "Impression": 35,
+      "Tap": 1
+    },
+    "NI": {
+      "Auto-update": 5,
+      "First-time download": 1,
+      "Sessions": 3,
+      "Impression": 4,
+      "Page view": 2,
+      "Tap": 1
+    },
+    "NL": {
+      "Auto-update": 142,
+      "First-time download": 4,
+      "Manual update": 4,
+      "Restore": 5,
+      "Sessions": 30,
+      "Impression": 77,
+      "Page view": 2,
+      "Tap": 10
+    },
+    "NO": {
+      "Auto-update": 8,
+      "First-time download": 1,
+      "Impression": 48,
+      "Page view": 4,
+      "Tap": 2
+    },
+    "NP": {
+      "Auto-update": 1,
+      "Impression": 6,
+      "Page view": 1
+    },
+    "NZ": {
+      "Auto-update": 8,
+      "Manual update": 2,
+      "Impression": 1
+    },
+    "PA": {
+      "Auto-update": 2,
+      "First-time download": 2,
+      "Impression": 4,
+      "Page view": 3,
+      "Tap": 5
+    },
+    "PE": {
+      "Auto-update": 13,
+      "First-time download": 1,
+      "Sessions": 2,
+      "Impression": 30,
+      "Page view": 2,
+      "Tap": 2
+    },
+    "PH": {
+      "Auto-update": 11,
+      "Redownload": 1,
+      "Sessions": 10,
+      "Impression": 14,
+      "Tap": 2
+    },
+    "PK": {
+      "Auto-update": 6,
+      "First-time download": 1,
+      "Restore": 2,
+      "Sessions": 1,
+      "Impression": 9,
+      "Tap": 2
+    },
+    "PL": {
+      "Auto-update": 26,
+      "First-time download": 9,
+      "Sessions": 13,
+      "Impression": 31,
+      "Page view": 8,
+      "Tap": 17
+    },
+    "PT": {
+      "Auto-update": 23,
+      "First-time download": 1,
+      "Manual update": 1,
+      "Sessions": 4,
+      "Impression": 17,
+      "Page view": 1,
+      "Tap": 3
+    },
+    "PY": {
+      "Auto-update": 2,
+      "Impression": 4
+    },
+    "QA": {
+      "Auto-update": 1,
+      "First-time download": 1,
+      "Impression": 3,
+      "Page view": 1,
+      "Tap": 2
+    },
+    "RO": {
+      "Auto-update": 5,
+      "Impression": 8
+    },
+    "RS": {
+      "Auto-update": 4,
+      "First-time download": 1,
+      "Sessions": 12,
+      "Impression": 7,
+      "Page view": 2,
+      "Tap": 3
+    },
+    "RU": {
+      "Auto-update": 138,
+      "First-time download": 9,
+      "Manual update": 5,
+      "Redownload": 1,
+      "Sessions": 30,
+      "Impression": 347,
+      "Page view": 17,
+      "Tap": 26
+    },
+    "RW": {
+      "Auto-update": 3
+    },
+    "SA": {
+      "Auto-update": 6,
+      "First-time download": 3,
+      "Sessions": 27,
+      "Impression": 58,
+      "Page view": 7,
+      "Tap": 6
+    },
+    "SC": {
+      "Auto-update": 2,
+      "Restore": 1
+    },
+    "SE": {
+      "Auto-update": 20,
+      "First-time download": 2,
+      "Redownload": 14,
+      "Sessions": 78,
+      "Impression": 98,
+      "Page view": 4,
+      "Tap": 4
+    },
+    "SI": {
+      "Auto-update": 3,
+      "First-time download": 2,
+      "Impression": 11,
+      "Page view": 4,
+      "Tap": 4
+    },
+    "SK": {
+      "Auto-update": 6,
+      "Impression": 5,
+      "Page view": 1
+    },
+    "SL": {
+      "Auto-update": 3,
+      "Impression": 2
+    },
+    "SN": {
+      "Auto-update": 2,
+      "Impression": 2
+    },
+    "SV": {
+      "Auto-update": 14,
+      "Impression": 4
+    },
+    "TH": {
+      "Auto-update": 37,
+      "First-time download": 1,
+      "Manual update": 1,
+      "Sessions": 28,
+      "Impression": 46,
+      "Page view": 2,
+      "Tap": 1
+    },
+    "TN": {
+      "Auto-update": 4,
+      "First-time download": 2,
+      "Sessions": 9,
+      "Impression": 7,
+      "Page view": 4,
+      "Tap": 5
+    },
+    "TR": {
+      "Auto-update": 1058,
+      "First-time download": 10,
+      "Manual update": 52,
+      "Redownload": 2,
+      "Restore": 31,
+      "Sessions": 28,
+      "Impression": 352,
+      "Page view": 10,
+      "Tap": 32
+    },
+    "TW": {
+      "Auto-update": 137,
+      "First-time download": 4,
+      "Manual update": 8,
+      "Redownload": 1,
+      "Restore": 1,
+      "Sessions": 47,
+      "Impression": 67,
+      "Page view": 4,
+      "Tap": 8
+    },
+    "TZ": {
+      "Auto-update": 4,
+      "Impression": 4
+    },
+    "UA": {
+      "Auto-update": 16,
+      "Impression": 60,
+      "Page view": 3,
+      "Tap": 1
+    },
+    "US": {
+      "Auto-update": 586,
+      "First-time download": 25,
+      "Manual update": 12,
+      "Redownload": 3,
+      "Restore": 8,
+      "Sessions": 64,
+      "Impression": 394,
+      "Page view": 47,
+      "Tap": 56
+    },
+    "UY": {
+      "Auto-update": 2,
+      "First-time download": 2,
+      "Impression": 9,
+      "Page view": 1,
+      "Tap": 2
+    },
+    "UZ": {
+      "Auto-update": 5,
+      "Impression": 1
+    },
+    "VE": {
+      "Auto-update": 6,
+      "Sessions": 1,
+      "Impression": 10,
+      "Page view": 1
+    },
+    "VN": {
+      "Auto-update": 94,
+      "First-time download": 14,
+      "Manual update": 2,
+      "Redownload": 3,
+      "Restore": 2,
+      "Sessions": 104,
+      "Impression": 708,
+      "Page view": 18,
+      "Tap": 42
+    },
+    "XK": {
+      "Auto-update": 2
+    },
+    "ZA": {
+      "Auto-update": 3,
+      "Restore": 1,
+      "Impression": 8
+    },
+    "AF": {
+      "Impression": 2
+    },
+    "BH": {
+      "Impression": 1
+    },
+    "BJ": {
+      "Impression": 1
+    },
+    "CD": {
+      "Impression": 3
+    },
+    "CM": {
+      "Impression": 2
+    },
+    "GM": {
+      "Impression": 2
+    },
+    "JM": {
+      "Impression": 2
+    },
+    "KE": {
+      "Impression": 3
+    },
+    "LC": {
+      "Impression": 1
+    },
+    "MK": {
+      "Impression": 1
+    },
+    "MM": {
+      "Impression": 1
+    },
+    "MZ": {
+      "Impression": 3
+    },
+    "OM": {
+      "Impression": 2
+    },
+    "SG": {
+      "Impression": 8,
+      "Page view": 1
+    },
+    "SR": {
+      "Impression": 1
+    },
+    "TM": {
+      "Impression": 3
+    },
+    "UG": {
+      "Impression": 1
+    },
+    "YE": {
+      "Impression": 1
+    }
+  },
+  "daily_cache_mismatches": [],
+  "country_count_new_dl": 62
+}

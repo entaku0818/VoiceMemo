@@ -1,0 +1,23 @@
+{
+  "observed_at_jst": "2026-12-03T14:18:55.521657+09:00",
+  "app_id": "6443528409",
+  "period_event_date": [
+    "2026-11-01",
+    "2026-11-30"
+  ],
+  "first_time_world": 379,
+  "first_time_jp": 64,
+  "first_time_overseas": 315,
+  "overseas_share_pct": 83.11,
+  "redownload": 52,
+  "first_plus_redownload": 431,
+  "daily_cache_matches": true,
+  "source_definition": "App Downloads Standard / Counts / Download Type = First-time download",
+  "read_only": true,
+  "app_store_versions_live": [
+    "1.17.6"
+  ],
+  "html_limit": "apps.apple.com direct HTML returned HTTP429; public iTunes Lookup plus returned CDN images used instead",
+  "collection_limit": "latest daily instance processingDate 2026-12-02; Nov30 Discovery (3d) and Nov28-30 Sessions (5d) may still be provisional",
+  "funnel_limit": "Counts events only; no Unique Counts in returned discovery schema; all-download/all-page-views ratios are not cohort conversion rates"
+}
