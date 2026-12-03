@@ -1,0 +1,459 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild test-without-building -xctestrun /tmp/voilog-zh-harness-build/Build/Products/PreviewCapture_iphonesimulator27.1-arm64.xctestrun -destination "platform=iOS Simulator,id=01E26842-E3FE-4883-93EF-E3C6CD5C1A30" -parallel-testing-enabled NO "-only-testing:PreviewCaptureTests/CaptureTests/testCapture" -resultBundlePath /Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/work/capture-2/capture.xcresult
+
+Writing result bundle at path:
+	/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/work/capture-2/capture.xcresult
+
+2026-12-03 14:32:43.746 xcodebuild[24925:15285002] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:32:45.260379+0900 PreviewCaptureTests-Runner[24942:15285319] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-03 14:32:48.234.
+Test Suite 'PreviewCaptureTests.xctest' started at 2026-12-03 14:32:48.235.
+Test Suite 'CaptureTests' started at 2026-12-03 14:32:48.235.
+Test Case '-[PreviewCaptureTests.CaptureTests testCapture]' started.
+    t =     0.00s Start Test at 2026-12-03 14:32:48.238
+    t =     0.02s Set Up
+    t =     0.03s Open com.entaku.VoiLogDevelop
+    t =     0.03s     Launch com.entaku.VoiLogDevelop
+    t =     0.03s         Terminate com.entaku.VoiLogDevelop:24362
+    t =     1.14s         Setting up automation session
+objc[24942]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.gWmLcb/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x108164398) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.gWmLcb/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x10829c310). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =     4.26s         Wait for com.entaku.VoiLogDevelop to idle
+    t =    11.67s Tap "播放" Button
+    t =    11.67s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    11.70s     Find the "播放" Button
+    t =    11.84s     Check for interrupting elements affecting "播放" Button
+    t =    11.89s     Synthesize event
+    t =    12.24s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    14.26s Checking existence of `Cell (First Match)`
+    t =    14.33s Tap "更多" Button
+    t =    14.33s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    14.34s     Find the "更多" Button
+    t =    14.37s     Check for interrupting elements affecting "更多" Button
+    t =    14.41s     Synthesize event
+    t =    14.71s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    14.90s Waiting 5.0s for "删除" Button to exist
+    t =    15.95s     Checking `Expect predicate `existsNoRetry == 1` for object "删除" Button`
+    t =    15.95s         Checking existence of `"删除" Button`
+    t =    15.98s Tap "删除" Button
+    t =    15.98s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    16.16s     Find the "删除" Button
+    t =    16.18s     Check for interrupting elements affecting "trash" Button
+    t =    16.22s     Synthesize event
+    t =    16.52s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    17.94s Checking existence of `"删除" Button`
+    t =    17.99s Tap "删除" Button
+    t =    17.99s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    17.99s     Find the "删除" Button
+    t =    18.03s     Check for interrupting elements affecting "删除" Button
+    t =    18.08s     Synthesize event
+    t =    18.38s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    18.64s Checking existence of `Cell (First Match)`
+    t =    18.67s Tap "录音" Button
+    t =    18.67s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    18.68s     Find the "录音" Button
+    t =    18.70s     Check for interrupting elements affecting "录音" Button
+    t =    18.76s     Synthesize event
+    t =    19.07s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    20.77s Waiting 8.0s for "准备录音" StaticText to exist
+    t =    21.82s     Checking `Expect predicate `existsNoRetry == 1` for object "准备录音" StaticText`
+    t =    21.82s         Checking existence of `"准备录音" StaticText`
+ZH_READY 2026-12-03 05:33:10 +0000
+    t =    21.85s Find the Application 'com.entaku.VoiLogDevelop'
+    t =    22.00s Added attachment named '01-ready'
+ZH_RECORD 2026-12-03 05:33:15 +0000
+    t =    27.01s Tap Button (First Match)
+    t =    27.01s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    27.02s     Find the Button (First Match)
+    t =    27.06s     Check for interrupting elements affecting Button
+    t =    27.09s     Synthesize event
+    t =    27.39s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    27.39s Waiting 8.0s for "录音中..." StaticText to exist
+    t =    28.44s     Checking `Expect predicate `existsNoRetry == 1` for object "录音中..." StaticText`
+    t =    28.44s         Checking existence of `"录音中..." StaticText`
+    t =    40.47s Find the Application 'com.entaku.VoiLogDevelop'
+    t =    40.61s Added attachment named '02-recording'
+ZH_STOP 2026-12-03 05:33:28 +0000
+    t =    40.61s Tap Button (First Match)
+    t =    40.61s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    40.61s     Find the Button (First Match)
+    t =    40.64s     Check for interrupting elements affecting Button
+    t =    40.66s     Synthesize event
+    t =    40.96s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    41.75s Waiting 8.0s for TextField (First Match) to exist
+    t =    42.78s     Checking `Expect predicate `existsNoRetry == 1` for object TextField (First Match)`
+    t =    42.78s         Checking existence of `TextField (First Match)`
+    t =    42.82s Tap TextField (First Match)
+    t =    42.82s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    42.83s     Find the TextField (First Match)
+    t =    42.87s     Check for interrupting elements affecting "标题" TextField
+    t =    43.02s     Synthesize event
+    t =    43.34s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    44.06s Type '课程笔记：重点复习' into "标题" TextField
+    t =    44.06s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    44.08s     Find the "标题" TextField
+    t =    44.15s     Check for interrupting elements affecting "标题" TextField
+    t =    44.26s     Synthesize event
+    t =    44.66s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    44.91s Find the Application 'com.entaku.VoiLogDevelop'
+    t =    45.08s Added attachment named '03-title'
+ZH_TITLE 2026-12-03 05:33:33 +0000
+ZH_SAVE 2026-12-03 05:33:35 +0000
+    t =    47.08s Tap "保存" Button
+    t =    47.08s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    47.09s     Find the "保存" Button
+    t =    47.61s     Check for interrupting elements affecting "保存" Button
+    t =    47.68s     Synthesize event
+    t =    47.99s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    49.37s Waiting 8.0s for "课程笔记：重点复习" StaticText to exist
+    t =    50.40s     Checking `Expect predicate `existsNoRetry == 1` for object "课程笔记：重点复习" StaticText`
+    t =    50.40s         Checking existence of `"课程笔记：重点复习" StaticText`
+    t =    52.46s Find the Application 'com.entaku.VoiLogDevelop'
+    t =    52.64s Added attachment named '04-list'
+ZH_PLAY 2026-12-03 05:33:40 +0000
+    t =    52.64s Tap "课程笔记：重点复习" StaticText
+    t =    52.64s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    52.65s     Find the "课程笔记：重点复习" StaticText
+    t =    52.77s     Check for interrupting elements affecting "课程笔记：重点复习" StaticText
+    t =    52.98s     Synthesize event
+    t =    53.40s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    53.55s Waiting 5.0s for "pause.circle.fill" Button to exist
+    t =    54.59s     Checking `Expect predicate `existsNoRetry == 1` for object "pause.circle.fill" Button`
+    t =    54.59s         Checking existence of `"pause.circle.fill" Button`
+ZH_A 2026-12-03 05:33:44 +0000
+    t =    55.81s Tap "A" Button
+    t =    55.81s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    55.81s     Find the "A" Button
+    t =    55.92s     Check for interrupting elements affecting "A" Button
+    t =    55.99s     Synthesize event
+    t =    56.31s     Wait for com.entaku.VoiLogDevelop to idle
+ZH_B 2026-12-03 05:33:46 +0000
+    t =    58.32s Tap "B" Button
+    t =    58.32s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    58.32s     Find the "B" Button
+    t =    58.42s     Check for interrupting elements affecting "B" Button
+    t =    58.48s     Synthesize event
+    t =    58.78s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    58.78s Checking existence of `Button (First Match)`
+    t =    58.82s Checking existence of `Button (First Match)`
+    t =    58.86s Find the Application 'com.entaku.VoiLogDevelop'
+    t =    59.03s Added attachment named '05-ab-loop'
+    t =    59.03s Requesting snapshot of accessibility hierarchy for app with pid 24976
+    t =    59.57s Requesting snapshot of accessibility hierarchy for app with pid 24976
+ZH_AB_TREE
+Attributes: Application, 0x104fc0a00, pid: 24976, label: '简单录音'
+Element subtree:
+ →Application, 0x104fc0a00, pid: 24976, label: '简单录音'
+    Window (Main), 0x104fc2bc0, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x104fc2580, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x104fc08c0, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x104fc2940, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x104fc2a80, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x104fc30c0, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x104fc2e40, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x104fc3200, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x104fc2f80, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x104fc3340, {{0.0, 0.0}, {440.0, 956.0}}
+                      Other, 0x104fc35c0, {{0.0, 0.0}, {440.0, 956.0}}
+                        Other, 0x104fc3480, {{0.0, 0.0}, {440.0, 956.0}}
+                          Other, 0x104fc3700, {{0.0, 0.0}, {440.0, 956.0}}
+                            NavigationBar, 0x104fc3840, {{0.0, 62.0}, {440.0, 106.0}}, identifier: '录音文件'
+                              Other, 0x104fc3980, {{354.3, 66.0}, {61.7, 36.0}}
+                                Other, 0x104fc3c00, {{354.3, 66.0}, {61.7, 36.0}}
+                                  Button, 0x104e42f80, {{354.3, 66.0}, {61.7, 36.0}}, label: '同步'
+                                    Image, 0x104e43200, {{361.7, 75.3}, {19.0, 17.7}}, identifier: 'icloud.and.arrow.up', label: 'Icloud上传'
+                                    StaticText, 0x104e43340, {{386.0, 76.8}, {24.0, 14.3}}, label: '同步'
+                              StaticText, 0x104e43480, {{20.0, 119.7}, {129.0, 40.7}}, label: '录音文件'
+                            Other, 0x104e43700, {{0.0, 0.0}, {440.0, 956.0}}
+                              Other, 0x104e435c0, {{0.0, 0.0}, {440.0, 956.0}}
+                                Other, 0x104e43840, {{0.0, 0.0}, {440.0, 956.0}}
+                                  Other, 0x104e40780, {{0.0, 0.0}, {440.0, 956.0}}
+                                    TextField, 0x104e40f00, {{44.3, 176.0}, {345.7, 34.0}}, placeholderValue: '搜索录音...'
+                                    Image, 0x10866c000, {{18.0, 184.7}, {16.3, 16.7}}, identifier: 'magnifyingglass', label: '搜索'
+                                    Button, 0x10866c140, {{398.0, 180.0}, {26.0, 26.0}}, identifier: 'line.3.horizontal.decrease.circle', label: '过滤'
+                                    CollectionView, 0x10866c280, {{0.0, 210.0}, {440.0, 337.3}}
+                                      Other, 0x10866c3c0, {{0.0, -464.7}, {440.0, 1471.7}}
+                                      Cell, 0x10866c500, {{0.0, 210.0}, {440.0, 122.3}}
+                                        Other, 0x10866c640, {{0.0, 210.0}, {440.0, 122.3}}
+                                          Other, 0x10866c780, {{0.0, 210.0}, {440.0, 122.3}}
+                                        Other, 0x10866c8c0, {{0.0, 210.0}, {440.0, 122.3}}
+                                          Other, 0x10866ca00, {{0.0, 210.0}, {440.0, 122.3}}
+                                            Other, 0x10866cb40, {{0.0, 210.0}, {440.0, 122.3}}
+                                              StaticText, 0x10866cc80, {{62.0, 231.0}, {152.0, 20.3}}, label: '课程笔记：重点复习'
+                                              Button, 0x10866cdc0, {{219.3, 236.3}, {9.7, 9.7}}, identifier: 'pencil', label: '编辑'
+                                              StaticText, 0x10866cf00, {{388.0, 232.2}, {32.0, 18.0}}, label: '0:13'
+                                              Button, 0x10866d040, {{24.0, 260.3}, {22.0, 22.0}}, identifier: 'pause.circle.fill', label: '暂停'
+                                              Button, 0x10866d180, {{376.0, 257.3}, {44.0, 44.0}}, label: '更多'
+                                                Button, 0x10866d2c0, {{376.0, 257.3}, {44.0, 44.0}}
+                                                  Image, 0x10866d400, {{376.0, 257.3}, {44.0, 44.0}}, identifier: 'ellipsis.circle', label: '更多'
+                                              StaticText, 0x10866d540, {{62.0, 272.2}, {92.7, 14.3}}, label: '2026/12/3 14:33'
+                                              ProgressIndicator, 0x10866d680, {{62.0, 307.3}, {358.0, 4.0}}, value: 20%
+                                                ProgressIndicator, 0x10866d7c0, {{62.0, 297.3}, {358.0, 24.0}}, value: 20%
+                                      Other, 0x10866d900, {{62.0, 331.3}, {358.0, 1.0}}
+                                      Other, 0x10866da40, {{407.0, 210.0}, {30.0, 337.3}}, label: '垂直滚动条, 1页', value: 0%
+                                        Other, 0x10866db80, {{434.0, 695.7}, {3.0, 106.3}}
+                                      Other, 0x10866dcc0, {{407.0, 210.0}, {30.0, 337.3}}, label: '垂直滚动条, 1页', value: 0%
+                                        Other, 0x10866de00, {{434.0, 695.7}, {3.0, 106.3}}
+                                    Button, 0x10866df40, {{173.0, 559.7}, {94.3, 20.3}}, label: '详细信息'
+                                      StaticText, 0x10866e080, {{173.0, 559.7}, {94.3, 20.3}}, label: '详细信息'
+                                      Image, 0x10866e1c0, {{175.0, 565.3}, {14.7, 8.3}}, identifier: 'chevron.up', label: '向上移动'
+                                    StaticText, 0x10866e300, {{16.0, 608.0}, {152.0, 20.3}}, label: '课程笔记：重点复习'
+                                    Button, 0x10866e440, {{398.0, 613.3}, {26.0, 26.0}}, identifier: 'xmark.circle.fill', label: '关闭'
+                                    StaticText, 0x10866e580, {{16.0, 630.3}, {125.7, 14.3}}, label: '2026年12月3日 14:33'
+                                    Slider, 0x10866e6c0, {{16.0, 652.7}, {408.0, 31.0}}, value: 2.726
+                                    StaticText, 0x10866e800, {{16.0, 687.7}, {26.3, 14.3}}, label: '0:02'
+                                    StaticText, 0x10866e940, {{397.7, 687.7}, {26.3, 14.3}}, label: '0:13'
+                                    Button, 0x10866ea80, {{345.0, 710.0}, {40.0, 40.0}}, identifier: 'pause.circle.fill', label: '暂停'
+                                    Button, 0x10866ebc0, {{55.3, 719.0}, {66.0, 22.3}}, label: '1x（正常）'
+                                    Button, 0x10866ed00, {{137.3, 719.0}, {53.7, 22.3}}, label: 'A:0:02'
+                                    Button, 0x10866ee40, {{207.1, 719.0}, {53.9, 22.3}}, label: 'B:0:04'
+                                    Button, 0x10866ef80, {{277.0, 723.0}, {14.0, 14.0}}, identifier: 'repeat.1.circle', label: '圆圈中的单曲循环'
+                                    Button, 0x10866f0c0, {{307.0, 721.3}, {22.0, 17.7}}, identifier: 'repeat', label: '重复播放一首'
+                                    Slider, 0x10866f200, {{51.7, 758.0}, {289.0, 31.0}}, value: 1
+                                    Image, 0x10866f340, {{33.7, 768.3}, {7.0, 10.7}}, identifier: 'speaker.fill', label: '调低音量'
+                                    Image, 0x10866f480, {{350.3, 767.7}, {16.0, 11.7}}, identifier: 'speaker.wave.3.fill', label: '调高音量'
+                                    StaticText, 0x10866f5c0, {{380.3, 766.8}, {23.3, 13.3}}, label: '1.0x'
+                            Toolbar, 0x10866f700, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'Toolbar', label: '工具栏'
+                              Other, 0x10866f840, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x10866f980, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x10866fac0, {{0.0, 873.0}, {440.0, 83.0}}
+                    Other, 0x10866fc00, {{0.0, 0.0}, {440.0, 956.0}}
+                      TabBar, 0x10866fd40, {{0.0, 873.0}, {440.0, 83.0}}, label: '标签页栏'
+                        Other, 0x10866fe80, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x108670000, {{21.0, 873.0}, {107.5, 54.0}}
+                          Other, 0x108670140, {{21.0, 873.0}, {398.0, 62.0}}
+                            Button, 0x108670280, {{25.0, 877.0}, {107.5, 54.0}}, identifier: 'record.circle', label: '录音'
+                              Image, 0x1086703c0, {{65.0, 883.3}, {27.3, 27.3}}, identifier: 'record.circle.fill', label: '实心圆圈中的录制按钮'
+                            Button, 0x108670500, {{119.2, 877.0}, {107.5, 54.0}}, identifier: 'play.circle', label: '播放', Selected
+                              Image, 0x108670640, {{159.2, 883.3}, {27.3, 27.3}}, identifier: 'play.circle.fill', label: '播放'
+                            Button, 0x108670780, {{213.3, 877.0}, {107.5, 54.0}}, identifier: 'list.bullet', label: '播放列表'
+                              Image, 0x1086708c0, {{252.3, 886.3}, {29.3, 21.0}}, identifier: 'list.bullet', label: '列表'
+                            Button, 0x108670a00, {{307.5, 877.0}, {107.5, 54.0}}, identifier: 'gearshape', label: '设置'
+                              Image, 0x108670b40, {{347.2, 883.0}, {28.0, 28.0}}, identifier: 'gearshape.fill', label: '齿轮形状，实心'
+                          Other, 0x108670c80, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x108670dc0, {{119.2, 877.0}, {107.5, 54.0}}
+                            Other, 0x108670f00, {{119.2, 877.0}, {107.3, 54.0}}
+                              Other, 0x108671040, {{119.2, 877.0}, {107.3, 54.0}}
+                              Other, 0x108671180, {{119.2, 877.0}, {107.3, 54.0}}
+                                Other, 0x1086712c0, {{119.2, 877.0}, {107.3, 54.0}}
+                                  Other, 0x108671400, {{119.2, 877.0}, {107.3, 54.0}}
+                                    Other, 0x108671540, {{119.2, 877.0}, {107.3, 54.0}}
+                                  Other, 0x108671680, {{119.2, 877.0}, {107.3, 54.0}}
+                                Other, 0x1086717c0, {{119.2, 877.0}, {107.3, 54.0}}
+                    Other, 0x108671900, {{0.0, 873.0}, {440.0, 83.0}}
+                      Other, 0x108671a40, {{0.0, 873.0}, {440.0, 83.0}}
+                        Other, 0x108671b80, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x108671cc0, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x108671e00, {{0.0, 873.0}, {440.0, 83.0}}
+                              Other, 0x108671f40, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x108672080, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x1086721c0, {{0.0, 873.0}, {440.0, 83.0}}
+    Window, 0x108672300, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x108672440, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x108672580, {{0.0, 0.0}, {440.0, 956.0}}
+Path to element:
+ →Application, 0x104fc0a00, pid: 24976, label: '简单录音'
+Query chain:
+ →Find: Application 'com.entaku.VoiLogDevelop'
+  Output: {
+    Application, 0x1086726c0, pid: 24976, label: '简单录音'
+  }
+
+    t =    62.68s Find the Button (First Match)
+ZH_SPEED 1x（正常） 2026-12-03 05:33:51 +0000
+    t =    63.04s Tap "1x（正常）" Button
+    t =    63.04s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    63.04s     Find the "1x（正常）" Button
+    t =    63.10s     Check for interrupting elements affecting "1x（正常）" Button
+    t =    63.14s     Synthesize event
+    t =    63.45s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    63.45s Find the Button (First Match)
+ZH_SPEED 1.25x 2026-12-03 05:33:51 +0000
+    t =    63.56s Tap "1.25x" Button
+    t =    63.56s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    63.57s     Find the "1.25x" Button
+    t =    63.70s     Check for interrupting elements affecting "1.25x" Button
+    t =    63.76s     Synthesize event
+    t =    64.08s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    64.08s Find the Button (First Match)
+ZH_SPEED 1.5x 2026-12-03 05:33:52 +0000
+    t =    64.41s Tap "1.5x" Button
+    t =    64.41s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    64.41s     Find the "1.5x" Button
+    t =    64.60s     Check for interrupting elements affecting "1.5x" Button
+    t =    64.68s     Synthesize event
+    t =    64.98s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    64.99s Find the Button (First Match)
+ZH_SPEED 1.75x 2026-12-03 05:33:53 +0000
+    t =    65.27s Tap "1.75x" Button
+    t =    65.27s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    65.27s     Find the "1.75x" Button
+    t =    65.38s     Check for interrupting elements affecting "1.75x" Button
+    t =    65.42s     Synthesize event
+    t =    65.72s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    65.73s Find the Button (First Match)
+ZH_SPEED 2x 2026-12-03 05:33:54 +0000
+    t =    65.81s Tap "2x" Button
+    t =    65.81s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    65.82s     Find the "2x" Button
+    t =    65.88s     Check for interrupting elements affecting "2x" Button
+    t =    65.92s     Synthesize event
+    t =    66.25s     Wait for com.entaku.VoiLogDevelop to idle
+    t =    66.26s Checking existence of `"0.5x" Button`
+    t =    66.30s Find the Application 'com.entaku.VoiLogDevelop'
+    t =    66.45s Added attachment named '06-half-speed'
+ZH_SLOW 2026-12-03 05:33:54 +0000
+    t =    66.45s Find the Slider (First Match)
+    t =    67.74s Find the Slider (First Match)
+    t =    69.00s Find the Slider (First Match)
+    t =    70.06s Find the Slider (First Match)
+    t =    71.11s Find the Slider (First Match)
+    t =    72.15s Find the Slider (First Match)
+    t =    73.18s Find the Slider (First Match)
+    t =    74.22s Find the Slider (First Match)
+ZH_LOOP_PROGRESS 3.707,4.408,2.408,2.956,3.459,3.957,4.509,2.461
+    t =    75.25s Find the Application 'com.entaku.VoiLogDevelop'
+    t =    75.43s Added attachment named '07-loop-replay'
+    t =    75.43s Requesting snapshot of accessibility hierarchy for app with pid 24976
+    t =    75.72s Requesting snapshot of accessibility hierarchy for app with pid 24976
+ZH_FINAL_TREE
+Attributes: Application, 0x108672800, pid: 24976, label: '简单录音'
+Element subtree:
+ →Application, 0x108672800, pid: 24976, label: '简单录音'
+    Window (Main), 0x108672440, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x108672580, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x108671900, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x108671a40, {{0.0, 0.0}, {440.0, 956.0}}
+          Other, 0x108671b80, {{0.0, 0.0}, {440.0, 956.0}}
+            Other, 0x108672080, {{0.0, 0.0}, {440.0, 956.0}}
+              Other, 0x1086721c0, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x108671cc0, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x108671e00, {{0.0, 0.0}, {440.0, 956.0}}
+                    Other, 0x108671f40, {{0.0, 0.0}, {440.0, 956.0}}
+                      Other, 0x108670dc0, {{0.0, 0.0}, {440.0, 956.0}}
+                        Other, 0x108670f00, {{0.0, 0.0}, {440.0, 956.0}}
+                          Other, 0x108671180, {{0.0, 0.0}, {440.0, 956.0}}
+                            NavigationBar, 0x1086717c0, {{0.0, 62.0}, {440.0, 106.0}}, identifier: '录音文件'
+                              Other, 0x1086712c0, {{354.3, 66.0}, {61.7, 36.0}}
+                                Other, 0x108671680, {{354.3, 66.0}, {61.7, 36.0}}
+                                  Button, 0x108671400, {{354.3, 66.0}, {61.7, 36.0}}, label: '同步'
+                                    Image, 0x108671540, {{361.7, 75.3}, {19.0, 17.7}}, identifier: 'icloud.and.arrow.up', label: 'Icloud上传'
+                                    StaticText, 0x108671040, {{386.0, 76.8}, {24.0, 14.3}}, label: '同步'
+                              StaticText, 0x108670c80, {{20.0, 119.7}, {129.0, 40.7}}, label: '录音文件'
+                            Other, 0x108670140, {{0.0, 0.0}, {440.0, 956.0}}
+                              Other, 0x108670a00, {{0.0, 0.0}, {440.0, 956.0}}
+                                Other, 0x108670b40, {{0.0, 0.0}, {440.0, 956.0}}
+                                  Other, 0x108670780, {{0.0, 0.0}, {440.0, 956.0}}
+                                    TextField, 0x1086708c0, {{44.3, 176.0}, {345.7, 34.0}}, placeholderValue: '搜索录音...'
+                                    Image, 0x108670500, {{18.0, 184.7}, {16.3, 16.7}}, identifier: 'magnifyingglass', label: '搜索'
+                                    Button, 0x108670640, {{398.0, 180.0}, {26.0, 26.0}}, identifier: 'line.3.horizontal.decrease.circle', label: '过滤'
+                                    CollectionView, 0x108670280, {{0.0, 210.0}, {440.0, 337.3}}
+                                      Other, 0x1086703c0, {{0.0, -464.7}, {440.0, 1471.7}}
+                                      Cell, 0x108670000, {{0.0, 210.0}, {440.0, 122.3}}
+                                        Other, 0x108672a80, {{0.0, 210.0}, {440.0, 122.3}}
+                                          Other, 0x108672bc0, {{0.0, 210.0}, {440.0, 122.3}}
+                                        Other, 0x1086726c0, {{0.0, 210.0}, {440.0, 122.3}}
+                                          Other, 0x108672e40, {{0.0, 210.0}, {440.0, 122.3}}
+                                            Other, 0x108672f80, {{0.0, 210.0}, {440.0, 122.3}}
+                                              StaticText, 0x1086730c0, {{62.0, 231.0}, {152.0, 20.3}}, label: '课程笔记：重点复习'
+                                              Button, 0x108672d00, {{219.3, 236.3}, {9.7, 9.7}}, identifier: 'pencil', label: '编辑'
+                                              StaticText, 0x108673340, {{388.0, 232.2}, {32.0, 18.0}}, label: '0:13'
+                                              Button, 0x108673480, {{24.0, 260.3}, {22.0, 22.0}}, identifier: 'pause.circle.fill', label: '暂停'
+                                              Button, 0x1086735c0, {{376.0, 257.3}, {44.0, 44.0}}, label: '更多'
+                                                Button, 0x108673200, {{376.0, 257.3}, {44.0, 44.0}}
+                                                  Image, 0x108673840, {{376.0, 257.3}, {44.0, 44.0}}, identifier: 'ellipsis.circle', label: '更多'
+                                              StaticText, 0x108673980, {{62.0, 272.2}, {92.7, 14.3}}, label: '2026/12/3 14:33'
+                                              ProgressIndicator, 0x108673ac0, {{62.0, 307.3}, {358.0, 4.0}}, value: 22%
+                                                ProgressIndicator, 0x108673700, {{62.0, 297.3}, {358.0, 24.0}}, value: 22%
+                                      Other, 0x108673e80, {{62.0, 331.3}, {358.0, 1.0}}
+                                      Other, 0x108673d40, {{407.0, 210.0}, {30.0, 337.3}}, label: '垂直滚动条, 1页', value: 0%
+                                        Other, 0x108672940, {{434.0, 695.7}, {3.0, 106.3}}
+                                      Other, 0x108673c00, {{407.0, 210.0}, {30.0, 337.3}}, label: '垂直滚动条, 1页', value: 0%
+                                        Other, 0x104e43700, {{434.0, 695.7}, {3.0, 106.3}}
+                                    Button, 0x104e435c0, {{173.0, 559.7}, {94.3, 20.3}}, label: '详细信息'
+                                      StaticText, 0x104e43840, {{173.0, 559.7}, {94.3, 20.3}}, label: '详细信息'
+                                      Image, 0x104e40780, {{175.0, 565.3}, {14.7, 8.3}}, identifier: 'chevron.up', label: '向上移动'
+                                    StaticText, 0x104e40f00, {{16.0, 608.0}, {152.0, 20.3}}, label: '课程笔记：重点复习'
+                                    Button, 0x104e43480, {{398.0, 613.3}, {26.0, 26.0}}, identifier: 'xmark.circle.fill', label: '关闭'
+                                    StaticText, 0x104e42f80, {{16.0, 630.3}, {125.7, 14.3}}, label: '2026年12月3日 14:33'
+                                    Slider, 0x104e43340, {{16.0, 652.7}, {408.0, 31.0}}, value: 3.06
+                                    StaticText, 0x104e43200, {{16.0, 687.7}, {26.3, 14.3}}, label: '0:03'
+                                    StaticText, 0x104fc0a00, {{397.7, 687.7}, {26.3, 14.3}}, label: '0:13'
+                                    Button, 0x104fc2bc0, {{332.0, 710.0}, {40.0, 40.0}}, identifier: 'pause.circle.fill', label: '暂停'
+                                    Button, 0x104fc08c0, {{68.3, 719.0}, {40.0, 22.3}}, label: '0.5x'
+                                    Button, 0x104fc2940, {{124.3, 719.0}, {53.7, 22.3}}, label: 'A:0:02'
+                                    Button, 0x104fc2a80, {{194.0, 719.0}, {54.0, 22.3}}, label: 'B:0:04'
+                                    Button, 0x104fc30c0, {{264.0, 723.0}, {14.0, 14.0}}, identifier: 'repeat.1.circle', label: '圆圈中的单曲循环'
+                                    Button, 0x104fc2e40, {{294.0, 721.3}, {22.0, 17.7}}, identifier: 'repeat', label: '重复播放一首'
+                                    Slider, 0x104fc3200, {{51.7, 758.0}, {289.0, 31.0}}, value: 1
+                                    Image, 0x104fc2f80, {{33.7, 768.3}, {7.0, 10.7}}, identifier: 'speaker.fill', label: '调低音量'
+                                    Image, 0x104fc3340, {{350.3, 767.7}, {16.0, 11.7}}, identifier: 'speaker.wave.3.fill', label: '调高音量'
+                                    StaticText, 0x104fc35c0, {{380.3, 766.8}, {23.3, 13.3}}, label: '1.0x'
+                            Toolbar, 0x104fc3480, {{0.0, 0.0}, {440.0, 956.0}}, identifier: 'Toolbar', label: '工具栏'
+                              Other, 0x104fc3700, {{0.0, 0.0}, {440.0, 956.0}}
+                Other, 0x104fc3840, {{0.0, 0.0}, {440.0, 956.0}}
+                  Other, 0x104fc3980, {{0.0, 873.0}, {440.0, 83.0}}
+                    Other, 0x104fc3c00, {{0.0, 0.0}, {440.0, 956.0}}
+                      TabBar, 0x104fc2580, {{0.0, 873.0}, {440.0, 83.0}}, label: '标签页栏'
+                        Other, 0x104fc2800, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x10866c000, {{21.0, 873.0}, {107.5, 54.0}}
+                          Other, 0x10866c140, {{21.0, 873.0}, {398.0, 62.0}}
+                            Button, 0x10866c280, {{25.0, 877.0}, {107.5, 54.0}}, identifier: 'record.circle', label: '录音'
+                              Image, 0x10866c3c0, {{65.0, 883.3}, {27.3, 27.3}}, identifier: 'record.circle.fill', label: '实心圆圈中的录制按钮'
+                            Button, 0x10866c500, {{119.2, 877.0}, {107.5, 54.0}}, identifier: 'play.circle', label: '播放', Selected
+                              Image, 0x10866c640, {{159.2, 883.3}, {27.3, 27.3}}, identifier: 'play.circle.fill', label: '播放'
+                            Button, 0x10866c780, {{213.3, 877.0}, {107.5, 54.0}}, identifier: 'list.bullet', label: '播放列表'
+                              Image, 0x10866c8c0, {{252.3, 886.3}, {29.3, 21.0}}, identifier: 'list.bullet', label: '列表'
+                            Button, 0x10866ca00, {{307.5, 877.0}, {107.5, 54.0}}, identifier: 'gearshape', label: '设置'
+                              Image, 0x10866cb40, {{347.2, 883.0}, {28.0, 28.0}}, identifier: 'gearshape.fill', label: '齿轮形状，实心'
+                          Other, 0x10866cc80, {{21.0, 873.0}, {398.0, 62.0}}
+                          Other, 0x10866cdc0, {{119.2, 877.0}, {107.5, 54.0}}
+                            Other, 0x10866cf00, {{119.2, 877.0}, {107.3, 54.0}}
+                              Other, 0x10866d040, {{119.2, 877.0}, {107.3, 54.0}}
+                              Other, 0x10866d180, {{119.2, 877.0}, {107.3, 54.0}}
+                                Other, 0x10866d2c0, {{119.2, 877.0}, {107.3, 54.0}}
+                                  Other, 0x10866d400, {{119.2, 877.0}, {107.3, 54.0}}
+                                    Other, 0x10866d540, {{119.2, 877.0}, {107.3, 54.0}}
+                                  Other, 0x10866d680, {{119.2, 877.0}, {107.3, 54.0}}
+                                Other, 0x10866d7c0, {{119.2, 877.0}, {107.3, 54.0}}
+                    Other, 0x10866d900, {{0.0, 873.0}, {440.0, 83.0}}
+                      Other, 0x10866da40, {{0.0, 873.0}, {440.0, 83.0}}
+                        Other, 0x10866db80, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x10866dcc0, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x10866de00, {{0.0, 873.0}, {440.0, 83.0}}
+                              Other, 0x10866df40, {{0.0, 873.0}, {440.0, 83.0}}
+                          Other, 0x10866e080, {{0.0, 873.0}, {440.0, 83.0}}
+                            Other, 0x10866e1c0, {{0.0, 873.0}, {440.0, 83.0}}
+    Window, 0x10866e300, {{0.0, 0.0}, {440.0, 956.0}}
+      Other, 0x10866e440, {{0.0, 0.0}, {440.0, 956.0}}
+        Other, 0x10866e580, {{0.0, 0.0}, {440.0, 956.0}}
+Path to element:
+ →Application, 0x108672800, pid: 24976, label: '简单录音'
+Query chain:
+ →Find: Application 'com.entaku.VoiLogDevelop'
+  Output: {
+    Application, 0x10866e6c0, pid: 24976, label: '简单录音'
+  }
+
+ZH_DONE 2026-12-03 05:34:04 +0000
+    t =    75.79s Tear Down
+Test Case '-[PreviewCaptureTests.CaptureTests testCapture]' passed (76.187 seconds).
+Test Suite 'CaptureTests' passed at 2026-12-03 14:34:04.426.
+	 Executed 1 test, with 0 failures (0 unexpected) in 76.187 (76.191) seconds
+Test Suite 'PreviewCaptureTests.xctest' passed at 2026-12-03 14:34:04.427.
+	 Executed 1 test, with 0 failures (0 unexpected) in 76.187 (76.192) seconds
+Test Suite 'Selected tests' passed at 2026-12-03 14:34:04.428.
+	 Executed 1 test, with 0 failures (0 unexpected) in 76.187 (76.194) seconds
+2026-12-03 14:34:04.474 xcodebuild[24925:15285002] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:34:04.475 xcodebuild[24925:15285002] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:34:04.476 xcodebuild[24925:15285002] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-03 14:34:04.753 xcodebuild[24925:15285002] [MT] IDETestOperationsObserverDebug: 81.061 elapsed -- Testing started completed.
+2026-12-03 14:34:04.753 xcodebuild[24925:15285002] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-03 14:34:04.753 xcodebuild[24925:15285002] [MT] IDETestOperationsObserverDebug: 81.061 sec, +81.061 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/work/capture-2/capture.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

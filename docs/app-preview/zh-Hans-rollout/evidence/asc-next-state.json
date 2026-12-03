@@ -1,0 +1,22 @@
+{
+  "PREPARE_FOR_SUBMISSION": {
+    "http_status": 200,
+    "count": 0,
+    "versions": []
+  },
+  "WAITING_FOR_REVIEW": {
+    "http_status": 200,
+    "count": 0,
+    "versions": []
+  },
+  "IN_REVIEW": {
+    "http_status": 200,
+    "count": 0,
+    "versions": []
+  },
+  "PENDING_DEVELOPER_RELEASE": {
+    "http_status": 200,
+    "count": 0,
+    "versions": []
+  }
+}

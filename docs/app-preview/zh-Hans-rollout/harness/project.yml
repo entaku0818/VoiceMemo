@@ -1,0 +1,38 @@
+name: PreviewCaptureHarness
+options:
+  deploymentTarget:
+    iOS: '18.0'
+settings:
+  base:
+    CODE_SIGN_IDENTITY: '-'
+    CODE_SIGNING_ALLOWED: YES
+    CODE_SIGNING_REQUIRED: NO
+    GENERATE_INFOPLIST_FILE: YES
+    SWIFT_VERSION: '5.0'
+    TARGETED_DEVICE_FAMILY: '1'
+targets:
+  PreviewHost:
+    type: application
+    platform: iOS
+    sources: [Host]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.voilog.previewhost
+  PreviewCaptureTests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Tests]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.voilog.previewcapturetests
+        TEST_TARGET_NAME: PreviewHost
+    dependencies:
+      - target: PreviewHost
+schemes:
+  PreviewCapture:
+    build:
+      targets:
+        PreviewHost: all
+        PreviewCaptureTests: [test]
+    test:
+      targets: [PreviewCaptureTests]

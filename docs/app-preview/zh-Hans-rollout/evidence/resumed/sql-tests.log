@@ -1,0 +1,69 @@
+["Created voilog._script8c4e2e78326dbd801666a168c99de6f8e98a9322.fixture_events\n"
+,"Created voilog._script8c4e2e78326dbd801666a168c99de6f8e98a9322.fixture_tables\n"
+,"Number of affected rows: 21\n"
+,"Created voilog._script8c4e2e78326dbd801666a168c99de6f8e98a9322.recording_result\n"
+,"Assertion successful"
+,"Assertion successful"
+,"Assertion successful"
+,"Assertion successful"
+,"Created voilog._script8c4e2e78326dbd801666a168c99de6f8e98a9322.country_result\n"
+,"Assertion successful"
+,"Assertion successful"
+,"Assertion successful"
+,"Assertion successful"
+,"Number of affected rows: 1\n"
+,"Created voilog._script8c4e2e78326dbd801666a168c99de6f8e98a9322.missing_result\n"
+,"Assertion successful"
+,"Created voilog._script8c4e2e78326dbd801666a168c99de6f8e98a9322.missing_country\n"
+,"Assertion successful"
+,[{"assertions":"10","result":"PASS"}]
+]
+
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (0s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (1s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (2s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (4s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (5s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (6s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (7s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (9s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (10s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (11s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (12s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (13s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (14s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (15s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (16s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (18s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (19s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (20s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (21s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (22s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (23s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (24s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (25s) Current status: RUNNING
+
+Waiting on bqjob_r209109b7add86a7c_000001a23c4359b6_1 ... (25s) Current status: DONE

@@ -1,0 +1,260 @@
+{
+  "passed": true,
+  "locale_checks": [
+    {
+      "locale": "te-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "en-AU",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "el",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "sl-SI",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "id",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "pt-PT",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ja",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "uk",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ta-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "no",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ro",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "da",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ru",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "zh-Hans",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ur-PK",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "es-MX",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "zh-Hant",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "sk",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "hu",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "or-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "hi",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "cs",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "mr-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "fi",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "en-CA",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "pl",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "gu-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "vi",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "de-DE",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "th",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ar-SA",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "it",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ml-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "he",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "pa-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "tr",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ko",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "nl-NL",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "sv",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "en-GB",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "en-US",
+      "original_count": 17,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ms",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "pt-BR",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "ca",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "fr-CA",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "fr-FR",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "bn-BD",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "es-ES",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "kn-IN",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    },
+    {
+      "locale": "hr",
+      "original_count": 16,
+      "preserved_order_and_assets": true
+    }
+  ],
+  "cn_preview_count": 1,
+  "cn_preview_ids": [
+    "ab800018-0107-80d9-8f36-47f5c14c9725"
+  ],
+  "poster_timecode": "00:00:05:00"
+}

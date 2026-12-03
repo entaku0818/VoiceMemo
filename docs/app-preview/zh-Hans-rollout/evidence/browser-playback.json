@@ -1,0 +1,11 @@
+{
+  "observed_date": "2026-12-03",
+  "method": "Chrome native CUA; extension host unavailable",
+  "url": "file:///Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/review.html",
+  "start": "0.48 / 24.00 秒",
+  "title": "8.45 / 24.00 秒",
+  "ab_loop": "16.95 / 24.00 秒",
+  "end": "24.00 / 24.00 秒 — 全片播放完成",
+  "end_frame_half_speed_visible": "0.5x",
+  "sha256": "ef2d61e162e46ca732be5156d9a490a06532f493958e42cfd5ceee26500153cf"
+}

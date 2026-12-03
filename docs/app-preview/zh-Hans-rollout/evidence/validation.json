@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "duration_24_seconds": true,
+    "under_500MB": true,
+    "accepted_portrait_resolution": true,
+    "h264_high_level4": true,
+    "progressive": true,
+    "30fps_720frames": true,
+    "yuv420p": true,
+    "video_10_to_12_Mbps": true,
+    "aac_stereo_48k": true,
+    "enabled_tracks": true,
+    "full_decode": true
+  },
+  "passed": true,
+  "sha256": "ef2d61e162e46ca732be5156d9a490a06532f493958e42cfd5ceee26500153cf",
+  "decode_stderr": "",
+  "audio_note": "意図した無音。AACの指定は256kbpsだが、無音フレームの実ビットレートは下がる。"
+}

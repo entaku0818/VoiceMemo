@@ -1,0 +1,10 @@
+{
+  "synthetic_assertions_passed": 10,
+  "read_queries": [
+    "first_recording",
+    "country_cohorts"
+  ],
+  "production_country_result_matches_previous": true,
+  "memo_sql_matches_repository": true,
+  "no_product_event_added": true
+}

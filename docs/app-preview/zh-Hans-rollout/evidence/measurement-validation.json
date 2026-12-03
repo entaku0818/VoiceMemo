@@ -1,0 +1,6 @@
+{
+  "all_numerators_le_denominators": true,
+  "country_sums_equal_all": true,
+  "unmature_d7_null": true,
+  "daily_exports_contiguous": true
+}

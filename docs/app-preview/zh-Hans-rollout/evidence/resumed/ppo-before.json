@@ -1,0 +1,29 @@
+{
+  "data" : {
+    "type" : "appStoreVersionExperiments",
+    "id" : "b667ee9c-d787-42f3-8f06-b3af020b86f4",
+    "attributes" : {
+      "name" : "JA Simple Recording Listen Back 2026-11-30",
+      "platform" : "IOS",
+      "trafficProportion" : 50,
+      "state" : "PREPARE_FOR_SUBMISSION",
+      "reviewRequired" : true,
+      "startDate" : null,
+      "endDate" : null
+    },
+    "relationships" : {
+      "appStoreVersionExperimentTreatments" : {
+        "links" : {
+          "self" : "https://api.appstoreconnect.apple.com/v2/appStoreVersionExperiments/b667ee9c-d787-42f3-8f06-b3af020b86f4/relationships/appStoreVersionExperimentTreatments",
+          "related" : "https://api.appstoreconnect.apple.com/v2/appStoreVersionExperiments/b667ee9c-d787-42f3-8f06-b3af020b86f4/appStoreVersionExperimentTreatments"
+        }
+      }
+    },
+    "links" : {
+      "self" : "https://api.appstoreconnect.apple.com/v2/appStoreVersionExperiments/b667ee9c-d787-42f3-8f06-b3af020b86f4"
+    }
+  },
+  "links" : {
+    "self" : "https://api.appstoreconnect.apple.com/v2/appStoreVersionExperiments/b667ee9c-d787-42f3-8f06-b3af020b86f4"
+  }
+}

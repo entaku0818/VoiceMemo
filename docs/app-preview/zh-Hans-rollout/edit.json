@@ -1,0 +1,43 @@
+{
+  "source": "work/capture-2/raw.mov",
+  "duration": 24,
+  "scenes": [
+    {
+      "start": 25,
+      "duration": 2.5,
+      "caption": "课堂重点，录下再复习",
+      "y": 1100
+    },
+    {
+      "start": 33,
+      "duration": 4,
+      "caption": "一键开始，专注听课",
+      "y": 1100
+    },
+    {
+      "start": 51,
+      "duration": 3.5,
+      "caption": "命名保存，方便查找",
+      "y": 108,
+      "height": 138
+    },
+    {
+      "start": 54,
+      "duration": 2,
+      "caption": "打开录音，马上回听",
+      "y": 900
+    },
+    {
+      "start": 61.4,
+      "duration": 6,
+      "caption": "设置 A-B，反复听重点",
+      "y": 900
+    },
+    {
+      "start": 71.8,
+      "duration": 6,
+      "caption": "点击变速，慢速复习",
+      "y": 900
+    }
+  ]
+}

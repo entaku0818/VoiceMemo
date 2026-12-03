@@ -1,0 +1,18 @@
+{
+  "id": "d6800018-0107-80d9-8123-19c0bcf592f7",
+  "type": "appAssetLibraryVideos",
+  "attributes": {
+    "category": "APP_SCREENSHOTS_AND_PREVIEWS",
+    "createdDate": "2026-12-03T14:11:03.630842Z",
+    "lastModifiedDate": "2026-12-03T14:11:17.290555Z",
+    "fileName": "voilog-zh-Hans-lecture-iphone.mp4",
+    "fileSize": 34249211,
+    "previewFrameImage": null,
+    "previewFrameTimeCode": "00:00:05:00",
+    "referenceName": "CN zh-Hans Lecture Review 2026-12-03",
+    "specId": null,
+    "state": "UPLOAD_COMPLETE",
+    "stateDetails": null,
+    "videoAsset": null
+  }
+}

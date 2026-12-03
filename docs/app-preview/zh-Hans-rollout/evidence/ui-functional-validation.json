@@ -1,0 +1,20 @@
+{
+  "ui_test_passed": true,
+  "progress_samples_seconds": [
+    3.707,
+    4.408,
+    2.408,
+    2.956,
+    3.459,
+    3.957,
+    4.509,
+    2.461
+  ],
+  "automatic_loop_wraps_observed": 2,
+  "no_taps_during_samples": true,
+  "ab_buttons_asserted": true,
+  "half_speed_button_asserted": true,
+  "product_code_diff": [],
+  "original_japanese_video_sha256": "ccc1c681d8fdd09c549277076777eff039b9f2efcaa50b621c32d134d45a2a33",
+  "commit_at_start": "d888105986e5a6e964c314a6085d5cb9e5b7d7ec"
+}

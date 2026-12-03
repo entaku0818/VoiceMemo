@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><title>VoiLog 简体中文预览 — 本地审核</title>
+<style>body{margin:16px;background:#eef2f7;color:#122135;font:16px system-ui}video{height:78vh;display:block;background:white}button{padding:10px}</style>
+<p>课堂录音与复习 · 简体中文 · 本地审核，尚未上传</p>
+<video id="v" controls playsinline muted preload="auto" poster="assets/poster-5s.png" src="assets/voilog-zh-Hans-lecture-iphone.mp4"></video><p id="status">准备播放</p>
+<button onclick="v.currentTime=0;v.play()">从头播放</button>
+<script>const v=document.getElementById('v'),s=document.getElementById('status');v.addEventListener('timeupdate',()=>s.textContent=`${v.currentTime.toFixed(2)} / ${v.duration.toFixed(2)} 秒`);v.addEventListener('ended',()=>s.textContent+=' — 全片播放完成');v.addEventListener('error',()=>s.textContent='播放错误');</script></html>

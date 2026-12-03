@@ -1,0 +1,26 @@
+{
+  "data" : {
+    "type" : "appAssetLibraries",
+    "id" : "6443528409",
+    "relationships" : {
+      "images" : {
+        "links" : {
+          "self" : "https://api.appstoreconnect.apple.com/v1/appAssetLibraries/6443528409/relationships/images",
+          "related" : "https://api.appstoreconnect.apple.com/v1/appAssetLibraries/6443528409/images"
+        }
+      },
+      "videos" : {
+        "links" : {
+          "self" : "https://api.appstoreconnect.apple.com/v1/appAssetLibraries/6443528409/relationships/videos",
+          "related" : "https://api.appstoreconnect.apple.com/v1/appAssetLibraries/6443528409/videos"
+        }
+      }
+    },
+    "links" : {
+      "self" : "https://api.appstoreconnect.apple.com/v1/appAssetLibraries/6443528409"
+    }
+  },
+  "links" : {
+    "self" : "https://api.appstoreconnect.apple.com/v1/apps/6443528409/assetLibrary"
+  }
+}

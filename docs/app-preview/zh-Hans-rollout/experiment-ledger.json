@@ -1,0 +1,13 @@
+{
+  "created_at":"2026-12-03",
+  "app_id":"6443528409",
+  "target_storefront":"CN",
+  "asset_locale":"zh-Hans",
+  "hypothesis":"讲义复习：录音保存后，通过A-B与0.5倍速重复听重点；需求与增长效果尚未验证",
+  "baseline":{"event_date_start":"2026-11-01","event_date_end":"2026-11-30","metric":"App Downloads Standard / Counts / First-time download","CN_first_time":53,"CN_search_first_time":48,"world_first_time":379,"JP_first_time":64},
+  "publication":{"status":"LOCAL_REVIEW_ONLY","published_at":null,"uploaded_at":null,"submitted_at":null,"release_version":null,"current_live_version":"1.17.6","current_live_release_at":"2026-11-30T09:41:57Z","existing_PPO":"JA Simple Recording Listen Back 2026-11-30 / PREPARE_FOR_SUBMISSION / unchanged"},
+  "proposed_change":"Add one Chinese lecture-use-case App Preview only after separate approval; no metadata, screenshots, PPO or app code changes proposed as part of this local delivery",
+  "future_comparison":{"start":"actual publication timestamp, not local creation date","window":"matching 30-day event-date windows after Apple data maturity; record app version changes","acquisition":["CN first-time downloads","CN search first-time downloads","source mix","impressions/page views as separate counts, not cohort CVR"],"activation_retention":"Same GA4 first_open country cohort; mature 24h recording_saved and D1/D7; do not join GA4 geo country to ASC Territory as the same users","limitations":"Current 53 new downloads/month is small. Do not claim significance from a two-week fluctuation or growth before publication."},
+  "implementation_commit":null,
+  "note":"No commit/push; baseline repository commit is recorded separately in evidence/ui-functional-validation.json"
+}

@@ -1,0 +1,2102 @@
+[
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "9cdc5aad-d28a-45b4-a596-3af2b3bce56c",
+    "attributes": {
+      "description": "మీటింగ్‌లు, లెక్చర్‌లు, ఆలోచనలను వెంటనే రికార్డ్ చేయండి — ప్రారంభించడానికి ఒక్క ట్యాప్ చాలు. వేరే యాప్‌కు మారినా బ్యాక్‌గ్రౌండ్ రికార్డింగ్ కొనసాగుతుంది.\n\nభాషా అభ్యాసం నుండి ఇంటర్వ్యూల వరకు, VoiLog అధిక నాణ్యత WAV లేదా AACలో రికార్డ్ చేసి, అన్నింటినీ ప్లేలిస్ట్‌లతో క్రమబద్ధంగా ఉంచుతుంది.\n\n[రికార్డింగ్]\n・అధిక నాణ్యత WAV / AAC(M4A) రికార్డింగ్\n・వేవ్‌ఫారమ్ ఎడిటర్ — మీ రికార్డింగ్‌లను దృశ్యరూపంలో చూడండి\n・బ్యాక్‌గ్రౌండ్ రికార్డింగ్\n・ఒక్క ట్యాప్‌తో రికార్డింగ్ ప్రారంభం\n\n[ప్లేబ్యాక్]\n・బ్యాక్‌గ్రౌండ్ ప్లేబ్యాక్\n・A-B లూప్ రిపీట్ (ఏ భాగాన్నైనా లూప్ చేయండి)\n・ప్లేబ్యాక్ వేగ నియంత్రణ (0.5x–2.0x)\n・10సె / 60సె ముందుకు & వెనక్కి స్కిప్\n・రిపీట్ (ఒక ట్రాక్ / అన్నీ)\n・ప్లేలిస్ట్ సృష్టి & నిర్వహణ\n・ఫైల్‌ల పేరు మార్చడం & క్రమం మార్చడం\n\n[ఇతరాలు]\n・iCloud సింక్\n・సులభంగా ఫైల్ షేరింగ్\n・సింపుల్, శుభ్రమైన డిజైన్\n\n[ట్రాన్స్‌క్రిప్షన్ — కొత్తది]\n・AI ఆధారిత స్పీచ్-టు-టెక్స్ట్ (Gemini)\n・ఉచితంగా ప్రయత్నించండి — ఒక చిన్న ప్రకటన చూస్తే చాలు\n・ప్రీమియంతో అపరిమితం\n\nబిజినెస్ మీటింగ్‌ల నుండి భాషా అభ్యాసం, రోజువారీ వాయిస్ మెమోల వరకు — ఇప్పుడే డౌన్‌లోడ్ చేసి, ఇబ్బంది లేని రికార్డింగ్‌ను అనుభవించండి.",
+      "locale": "te-IN",
+      "keywords": "రికార్డింగ్,ట్రాన్స్‌క్రిప్షన్,మినిట్స్,పాడ్‌కాస్ట్,ఆడియో,నోట్స్,సెమినార్,క్లాస్,ప్రసంగం,స్టీరియో",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nయాప్ ఐకాన్ ఎంపికలను 14కు పెంచాము. Premiumతో ఏదైనా HEX రంగులో PNG ఐకాన్‌ను ఎగుమతి చేసి, Shortcuts ద్వారా హోమ్ స్క్రీన్‌కు మాన్యువల్‌గా జోడించవచ్చు."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9cdc5aad-d28a-45b4-a596-3af2b3bce56c"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "95595cc1-8bfd-4309-a2b1-3b5ab7da486c",
+    "attributes": {
+      "description": "Toplantıları, dersleri ve fikirleri anında kaydedin — başlamak için tek dokunuş yeterli. Başka bir uygulamaya geçseniz bile arka planda kayıt devam eder.\n\nDil öğreniminden röportajlara kadar: VoiLog yüksek kalitede (WAV veya AAC) kayıt yapar ve çalma listeleriyle her şeyi düzenli tutar.\n\nFormatlar: Kayıpsız PCM (WAV) ve sıkıştırılmış AAC (M4A).\nÖrnekleme hızı: 8–192 kHz. Bit derinliği: 8/16/24/32 bit.\n\n[Kayıt]\n・Yüksek kaliteli WAV / AAC (M4A) kaydı\n・Dalga formu düzenleyici — kayıtlarınızı görsel olarak inceleyin\n・Arka planda kayıt\n・Tek dokunuşla kayda başlama\n\n[Oynatma]\n・Arka planda oynatma\n・A-B döngüsü (istediğiniz bölümü tekrarlayın)\n・Oynatma hızı kontrolü (0,5x–2,0x)\n・10 sn / 60 sn ileri ve geri atlama\n・Tekrar (tek kayıt / tümü)\n・Çalma listesi oluşturma ve yönetme\n・Dosyaları yeniden adlandırma ve sıralama\n\n[Diğer]\n・iCloud senkronizasyonu\n・Kolay dosya paylaşımı\n・Sade ve temiz tasarım\n\n[Transkripsiyon — Yeni]\n・AI destekli konuşmadan metne dönüştürme (Gemini)\n・Ücretsiz deneyin — kısa bir reklam izlemeniz yeterli\n・Premium ile sınırsız\n\nİş toplantılarından dil öğrenimine ve günlük sesli notlara kadar — hemen indirin ve zahmetsizce kaydedin.",
+      "locale": "tr",
+      "keywords": "röportaj,toplantı,ders,podcast,transkript,not,arka plan,yüksek kalite,ses,günlük,kayıt,ses notu",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nUygulama simgesi seçenekleri 14’e çıkarıldı. Premium ile istediğiniz HEX renginde PNG simgesi dışa aktarabilir ve Kestirmeler ile Ana Ekrana elle ekleyebilirsiniz."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/95595cc1-8bfd-4309-a2b1-3b5ab7da486c"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "a50a7f8e-6af9-48d1-bb40-0619fc8b695e",
+    "attributes": {
+      "description": "Înregistrați instantaneu ședințe, cursuri și idei — o singură atingere este suficientă. Înregistrarea în fundal continuă chiar și când treceți la altă aplicație.\n\nDe la învățarea limbilor străine până la interviuri, VoiLog înregistrează în WAV sau AAC de înaltă calitate și păstrează totul organizat în liste de redare.\n\n[Înregistrare]\n• Înregistrare WAV / AAC (M4A) de înaltă calitate\n• Editor de formă de undă — vizualizați înregistrările\n• Înregistrare în fundal\n• Pornire înregistrare cu o singură atingere\n\n[Redare]\n• Redare în fundal\n• Repetare A-B (redați în buclă orice secțiune)\n• Controlul vitezei de redare (0,5x–2,0x)\n• Salt înainte și înapoi de 10 s / 60 s\n• Repetare (o piesă / toate)\n• Crearea și gestionarea listelor de redare\n• Redenumirea și reordonarea fișierelor\n\n[Altele]\n• Sincronizare iCloud\n• Partajare ușoară a fișierelor\n• Design simplu și curat\n\n[Transcriere — Nou]\n• Transformarea vorbirii în text cu AI (Gemini)\n• Încercați gratuit — vizionați doar o reclamă scurtă\n• Nelimitat cu Premium\n\nDe la ședințe de afaceri la învățarea limbilor și memouri vocale de zi cu zi — descărcați acum și înregistrați fără bătăi de cap.",
+      "locale": "ro",
+      "keywords": "înregistrare,transcriere,memo vocal,notițe,proces-verbal,podcast,audio,prelegere,voce,fundal,jurnal",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nAm extins selecția la 14 pictograme ale aplicației. Cu Premium puteți exporta o pictogramă PNG în orice culoare HEX pentru a o adăuga manual pe ecranul principal folosind Scurtături."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a50a7f8e-6af9-48d1-bb40-0619fc8b695e"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "c7aa7e3c-fc57-4a98-91af-ea2a408d2195",
+    "attributes": {
+      "description": "一鍵即可開始錄音，即使切換到其他 App，背景錄音也不會中斷。會議、講座、靈感記錄，隨時隨地輕鬆錄下。\n\n從語言學習到訪談，簡易語音錄音機以高音質 WAV 或 AAC 錄製，並可用播放清單整齊管理所有錄音。\n\n錄音格式：無損 PCM（WAV）和壓縮 AAC（M4A）。\n取樣率：8kHz–192kHz。位元深度：8/16/24/32-bit。\n\n【錄音】\n・高音質 WAV / AAC(M4A) 錄音\n・波形編輯器，直觀檢視錄音\n・背景錄音\n・一鍵開始錄音\n\n【播放】\n・背景播放\n・AB 區間循環（重複任意片段）\n・播放速度控制（0.5x–2.0x）\n・10秒 / 60秒快轉與倒轉\n・循環播放（單曲 / 全部）\n・建立和管理播放清單\n・重新命名和排序檔案\n\n【其他】\n・iCloud 同步\n・輕鬆分享檔案\n・簡潔清爽的設計\n\n【轉錄 — 新功能】\n・AI 語音轉文字（Gemini）\n・觀看一段簡短廣告即可免費試用\n・訂閱進階版可無限次使用\n\n從商務會議到語言學習和日常語音備忘 — 立即下載，享受輕鬆錄音體驗。",
+      "locale": "zh-Hant",
+      "keywords": "採訪,會議,講座,播客,轉錄,備忘錄,背景,高音質,音頻,日記,錄音,錄音機,語音,會議記錄,課堂錄音",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nApp圖示增加至14種。Premium使用者現在可以依任意HEX顏色代碼輸出圖示PNG圖片，並透過捷徑手動加入主畫面。"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7aa7e3c-fc57-4a98-91af-ea2a408d2195"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "1e08073b-699f-46fc-a06b-c15a902ceae7",
+    "attributes": {
+      "description": "一键即可开始录音，即使切换到其他 App，后台录音也不会中断。会议、讲座、灵感记录，随时随地轻松录下。\n\n从语言学习到采访，简易语音录音机以高音质 WAV 或 AAC 录制，并可用播放列表整齐管理所有录音。\n\n录音格式：无损 PCM（WAV）和压缩 AAC（M4A）。\n采样率：8kHz–192kHz。位深度：8/16/24/32-bit。\n\n【录音】\n・高音质 WAV / AAC(M4A) 录音\n・波形编辑器，直观查看录音\n・后台录音\n・一键开始录音\n\n【播放】\n・后台播放\n・AB 区间循环（重复任意片段）\n・播放速度控制（0.5x–2.0x）\n・10秒 / 60秒快进快退\n・循环播放（单曲 / 全部）\n・创建和管理播放列表\n・重命名和重新排序文件\n\n【其他】\n・iCloud 同步\n・轻松分享文件\n・简洁清爽的设计\n\n【转录 — 新功能】\n・AI 语音转文字（Gemini）\n・观看一段简短广告即可免费试用\n・订阅高级版可无限次使用\n\n从商务会议到语言学习和日常语音备忘 — 立即下载，享受轻松录音体验。",
+      "locale": "zh-Hans",
+      "keywords": "采访,会议,讲座,播客,转录,备忘录,后台,高音质,音频,日记,录音,录音机,语音,会议记录,课堂录音",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\n应用图标增加至14种。Premium用户现在可以按任意HEX颜色代码导出图标PNG图片，并通过快捷指令手动添加到主屏幕。"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1e08073b-699f-46fc-a06b-c15a902ceae7"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "a609d87c-f57c-4cc7-8f2d-e6679916b500",
+    "attributes": {
+      "description": "Optag møder, forelæsninger og idéer med det samme – ét tryk, så er du i gang. Optagelsen fortsætter i baggrunden, selv når du skifter app.\n\nFra sprogtræning til interviews: VoiLog optager i høj kvalitet som WAV eller AAC og holder styr på det hele med afspilningslister.\n\n[Optagelse]\n・Optagelse i høj kvalitet som WAV / AAC (M4A)\n・Bølgeformseditor – se dine optagelser\n・Optagelse i baggrunden\n・Start optagelsen med ét tryk\n\n[Afspilning]\n・Afspilning i baggrunden\n・A-B-gentagelse (gentag et valgfrit afsnit)\n・Justerbar afspilningshastighed (0,5x–2,0x)\n・Spring 10 s / 60 s frem og tilbage\n・Gentag (én / alle)\n・Opret og administrer afspilningslister\n・Omdøb og sorter filer\n\n[Andet]\n・iCloud-synkronisering\n・Del filer nemt\n・Enkelt og overskueligt design\n\n[Transskription – nyhed]\n・Tale til tekst med AI (Gemini)\n・Prøv gratis – se blot en kort reklame\n・Ubegrænset med Premium\n\nFra forretningsmøder til sprogindlæring og hverdagens talememoer – hent appen nu, og optag helt uden besvær.",
+      "locale": "da",
+      "keywords": "optager,optagelse,stemmeoptager,talememo,transskription,tale til tekst,referat,forelæsning,podcast",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nDer er nu 14 appikoner at vælge imellem. Med Premium kan du eksportere et PNG-ikon i en valgfri HEX-farve og manuelt føje det til hjemmeskærmen med Genveje."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a609d87c-f57c-4cc7-8f2d-e6679916b500"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "06dfa668-6f73-42ab-a12d-c7a0d757ee0d",
+    "attributes": {
+      "description": "Rögzíts megbeszéléseket, előadásokat és ötleteket azonnal – egyetlen koppintással. A háttérfelvétel akkor is folytatódik, ha másik appra váltasz.\n\nA nyelvtanulástól az interjúkig: a VoiLog kiváló minőségű WAV vagy AAC formátumban rögzít, és lejátszási listákkal mindent rendben tart.\n\n[Felvétel]\n• Kiváló minőségű WAV / AAC (M4A) felvétel\n• Hullámforma-szerkesztő – lásd a felvételeidet\n• Háttérfelvétel\n• Felvétel indítása egyetlen koppintással\n\n[Lejátszás]\n• Lejátszás a háttérben\n• A–B ismétlés (bármely szakasz ismétlése)\n• Lejátszási sebesség állítása (0,5x–2,0x)\n• Ugrás előre és hátra 10 / 60 másodperccel\n• Ismétlés (egy felvétel / összes)\n• Lejátszási listák létrehozása és kezelése\n• Fájlok átnevezése és sorba rendezése\n\n[Egyéb]\n• iCloud-szinkronizálás\n• Egyszerű fájlmegosztás\n• Letisztult, egyszerű dizájn\n\n[Átírás – új]\n• MI-alapú beszéd–szöveg átírás (Gemini)\n• Ingyen kipróbálható – csak nézz meg egy rövid reklámot\n• Korlátlanul a Prémiummal\n\nÜzleti megbeszélésektől a nyelvtanuláson át a hétköznapi hangjegyzetekig – töltsd le most, és rögzíts gond nélkül.",
+      "locale": "hu",
+      "keywords": "hangfelvétel,felvevő,átirat,átírás,jegyzőkönyv,hangjegyzet,podcast,beszéd,ai,értekezlet,háttér",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nAz alkalmazásikonok választékát 14-re bővítettük. A Premium segítségével bármilyen HEX-színű PNG-ikont exportálhat, és a Parancsokkal kézzel hozzáadhatja a Főképernyőhöz."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/06dfa668-6f73-42ab-a12d-c7a0d757ee0d"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "e325cf14-e00f-4616-89fb-9b8926258ad4",
+    "attributes": {
+      "description": "Graba juntas, clases e ideas al instante: solo un toque para empezar. La grabación en segundo plano sigue aunque cambies de app.\n\nDesde aprender idiomas hasta entrevistas, VoiLog graba en WAV o AAC de alta calidad y mantiene todo organizado con listas de reproducción.\n\n[Grabación]\n・Grabación en WAV / AAC (M4A) de alta calidad\n・Editor de forma de onda: visualiza tus grabaciones\n・Grabación en segundo plano\n・Empieza a grabar con un solo toque\n\n[Reproducción]\n・Reproducción en segundo plano\n・Repetición A-B (repite cualquier fragmento)\n・Control de velocidad (0.5x–2.0x)\n・Adelantar y retroceder 10 s / 60 s\n・Repetir (una / todas)\n・Creación y administración de listas de reproducción\n・Cambiar nombre y orden de los archivos\n\n[Otros]\n・Sincronización con iCloud\n・Comparte archivos fácilmente\n・Diseño simple y limpio\n\n[Transcripción — Nuevo]\n・Transcripción de voz a texto con IA (Gemini)\n・Pruébala gratis: solo mira un anuncio corto\n・Ilimitada con Premium\n\nDe juntas de trabajo al aprendizaje de idiomas y tus notas de voz diarias: descárgala ahora y graba sin complicaciones.",
+      "locale": "es-MX",
+      "keywords": "grabar,audio,transcribir,dictado,reunión,minuta,podcast,apuntes,conferencia,segundo plano,celular",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nAhora puedes elegir entre 14 iconos de la app. Con Premium, exporta un icono PNG con cualquier color HEX para añadirlo manualmente a la pantalla de inicio con Atajos."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e325cf14-e00f-4616-89fb-9b8926258ad4"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "74643924-f3c7-48cc-8457-03a05a7332d4",
+    "attributes": {
+      "description": "Ghi lại cuộc họp, bài giảng và ý tưởng ngay lập tức — chỉ cần một lần chạm để bắt đầu. Tính năng ghi âm nền vẫn tiếp tục ngay cả khi bạn chuyển sang ứng dụng khác.\n\nTừ học ngoại ngữ đến phỏng vấn, VoiLog ghi âm chất lượng cao ở định dạng WAV hoặc AAC và giúp bạn sắp xếp mọi thứ gọn gàng bằng danh sách phát.\n\n[Ghi âm]\n・Ghi âm WAV / AAC (M4A) chất lượng cao\n・Trình chỉnh sửa dạng sóng — xem trực quan bản ghi của bạn\n・Ghi âm nền\n・Bắt đầu ghi âm chỉ với một lần chạm\n\n[Phát lại]\n・Phát lại nền\n・Lặp A-B (lặp lại bất kỳ đoạn nào)\n・Điều chỉnh tốc độ phát (0,5x–2,0x)\n・Tua tới / lùi 10 giây / 60 giây\n・Lặp lại (một bản ghi / tất cả)\n・Tạo và quản lý danh sách phát\n・Đổi tên và sắp xếp lại tệp\n\n[Khác]\n・Đồng bộ iCloud\n・Chia sẻ tệp dễ dàng\n・Thiết kế đơn giản, gọn gàng\n\n[Phiên âm — Mới]\n・Chuyển giọng nói thành văn bản bằng AI (Gemini)\n・Dùng thử miễn phí — chỉ cần xem một quảng cáo ngắn\n・Không giới hạn với Premium\n\nTừ cuộc họp công việc đến học ngoại ngữ và ghi chú giọng nói hằng ngày — tải xuống ngay và trải nghiệm việc ghi âm không rắc rối.",
+      "locale": "vi",
+      "keywords": "phỏng vấn,cuộc họp,bài giảng,podcast,phiên âm,ghi chú,nền,chất lượng cao,âm thanh,nhật ký,ghi âm",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nTăng lên 14 lựa chọn biểu tượng ứng dụng. Với Premium, bạn có thể xuất biểu tượng PNG theo mã màu HEX bất kỳ để tự thêm vào Màn hình chính bằng Phím tắt."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/74643924-f3c7-48cc-8457-03a05a7332d4"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "fcfcefe0-e839-450b-9e60-8c15e2a1e38d",
+    "attributes": {
+      "description": "Record meetings, lectures and interviews, then turn speech into text with AI. Simple Voice Recorder (VoiLog) helps you capture audio, listen back and organize what matters.\n\nMEETING RECORDINGS YOU CAN REVISIT\nStart recording with one tap. After recording, use AI transcription to turn your conversation into text. With Premium, create meeting summaries and to-do items from your transcript.\n\nREVIEW LECTURES AND PRACTICE LANGUAGES\nRepeat a specific section with A-B looping. Adjust playback speed from 0.5x to 2.0x to study pronunciation, review class notes or listen at your own pace.\n\nRECORD AND PLAY BACK\n• Record in WAV or AAC (M4A)\n• Background recording and playback\n• View recordings as waveforms\n• Seek, skip forward and rewind\n• Repeat one recording or an entire playlist\n\nORGANIZE AND SHARE\n• Group recordings into playlists\n• Rename and reorder your audio files\n• Share recordings\n• Sync with iCloud\n\nABOUT AI FEATURES\nAI transcription is available through rewarded ads or Premium. Meeting summary and to-do generation requires Premium. See the app for current access conditions.\nCloud AI requires an internet connection and your consent to send data. Review generated transcripts and summaries alongside the original audio.\n\nFrom everyday voice memos to work discussions and study sessions, keep the audio you want to revisit.",
+      "locale": "en-US",
+      "keywords": "audio,memo,dictation,speech,text,minutes,interview,background,playback,repeat,study,journal",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": "Record meetings and lectures, turn speech into text, and review with A-B repeat. Create summaries and to-dos with Premium. Keep your audio organized with playlists.",
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nExpanded app icons to 14 choices. Premium users can now export an icon PNG in any HEX color for manual use with Shortcuts on the Home Screen."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fcfcefe0-e839-450b-9e60-8c15e2a1e38d"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "092b2376-a4d4-49f8-934f-d7281d68aa10",
+    "attributes": {
+      "description": "Sestanke, predavanja in ideje posnemite v trenutku – z enim samim tapom. Snemanje v ozadju se nadaljuje tudi, ko preklopite v drugo aplikacijo.\n\nOd učenja jezikov do intervjujev: VoiLog snema v visoki kakovosti WAV ali AAC in vse posnetke pregledno uredi s seznami predvajanja.\n\n[Snemanje]\n• Visokokakovostno snemanje WAV / AAC (M4A)\n• Urejevalnik valovne oblike – posnetke vidite kot valovno obliko\n• Snemanje v ozadju\n• Začetek snemanja z enim tapom\n\n[Predvajanje]\n• Predvajanje v ozadju\n• Ponavljanje A–B (zanka poljubnega odseka)\n• Nastavitev hitrosti predvajanja (0,5x–2,0x)\n• Preskok naprej in nazaj za 10 s / 60 s\n• Ponavljanje (en posnetek / vsi)\n• Ustvarjanje in upravljanje seznamov predvajanja\n• Preimenovanje in razvrščanje datotek\n\n[Drugo]\n• Sinhronizacija iCloud\n• Preprosto deljenje datotek\n• Preprosta in pregledna zasnova\n\n[Prepis – novo]\n• Pretvorba govora v besedilo z UI (Gemini)\n• Brezplačen preizkus – le oglejte si kratek oglas\n• Neomejeno s Premium\n\nOd poslovnih sestankov do učenja jezikov in vsakodnevnih glasovnih beležk – prenesite zdaj in snemajte brez skrbi.",
+      "locale": "sl-SI",
+      "keywords": "snemanje,prepis,zapisnik,glasovni,zvok,posnetek,podkast,govor,diktat,mikrofon,seminar,stereo,zapiski",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nIzbiro ikon aplikacije smo razširili na 14. S Premium lahko izvozite ikono PNG v poljubni barvi HEX in jo ročno dodate na domači zaslon z aplikacijo Bližnjice."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/092b2376-a4d4-49f8-934f-d7281d68aa10"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "e6e904fe-f996-49bd-a02c-6b404fe22800",
+    "attributes": {
+      "description": "Rakam mesyuarat, kuliah dan idea serta-merta — hanya satu ketikan untuk bermula. Rakaman latar terus berjalan walaupun anda bertukar app.\n\nDaripada pembelajaran bahasa hingga temu bual, VoiLog merakam dalam WAV atau AAC berkualiti tinggi dan menyusun semuanya dengan senarai main.\n\n[Rakaman]\n・Rakaman WAV / AAC(M4A) berkualiti tinggi\n・Editor bentuk gelombang — lihat rakaman anda secara visual\n・Rakaman latar\n・Mula merakam dengan satu ketikan\n\n[Main Semula]\n・Main semula di latar\n・Ulangan gelung A-B (ulang mana-mana bahagian)\n・Kawalan kelajuan main semula (0.5x–2.0x)\n・Langkau ke depan & belakang 10s / 60s\n・Ulang (satu trek / semua)\n・Cipta & urus senarai main\n・Namakan semula & susun semula fail\n\n[Lain-lain]\n・Penyegerakan iCloud\n・Perkongsian fail yang mudah\n・Reka bentuk ringkas dan kemas\n\n[Transkripsi — Baharu]\n・Pertuturan ke teks dikuasakan AI (Gemini)\n・Cuba percuma — hanya tonton iklan pendek\n・Tanpa had dengan Premium\n\nDaripada mesyuarat perniagaan hingga pembelajaran bahasa dan memo suara harian — muat turun sekarang dan nikmati rakaman tanpa kerumitan.",
+      "locale": "ms",
+      "keywords": "rakam,diktafon,transkripsi,minit,rakaman,podcast,seminar,ceramah,audio,nota,jurnal,ucapan,kelas",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nPilihan ikon aplikasi ditambah kepada 14. Pengguna Premium kini boleh mengeksport ikon PNG dalam sebarang warna HEX untuk ditambah secara manual ke Skrin Utama menggunakan Pintasan."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e6e904fe-f996-49bd-a02c-6b404fe22800"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "19a5a8b1-1900-4ab8-8aa8-a3affc513b02",
+    "attributes": {
+      "description": "મીટિંગ, લેક્ચર અને અચાનક આવતા વિચારો — ફક્ત એક ટૅપમાં રેકોર્ડિંગ શરૂ. બીજી ઍપ પર જાઓ તો પણ બેકગ્રાઉન્ડ રેકોર્ડિંગ ચાલુ રહે છે.\n\nભાષા શીખવાથી લઈને ઇન્ટરવ્યૂ સુધી — VoiLog ઉચ્ચ ગુણવત્તાના WAV કે AACમાં રેકોર્ડ કરે છે અને પ્લેલિસ્ટ વડે બધું વ્યવસ્થિત રાખે છે.\n\n[રેકોર્ડિંગ]\n・ઉચ્ચ ગુણવત્તાનું WAV / AAC(M4A) રેકોર્ડિંગ\n・વેવફોર્મ એડિટર — તમારાં રેકોર્ડિંગ જુઓ\n・બેકગ્રાઉન્ડ રેકોર્ડિંગ\n・એક ટૅપમાં રેકોર્ડિંગ શરૂ કરો\n\n[પ્લેબેક]\n・બેકગ્રાઉન્ડ પ્લેબેક\n・A-B લૂપ રિપીટ (કોઈપણ ભાગ વારંવાર સાંભળો)\n・પ્લેબેક સ્પીડ નિયંત્રણ (0.5x–2.0x)\n・10 સેકન્ડ / 60 સેકન્ડ આગળ-પાછળ સ્કિપ\n・રિપીટ (એક ટ્રૅક / બધા)\n・પ્લેલિસ્ટ બનાવો અને મેનેજ કરો\n・ફાઇલનું નામ અને ક્રમ બદલો\n\n[અન્ય]\n・iCloud સિંક\n・સરળ ફાઇલ શેરિંગ\n・સરળ અને સ્વચ્છ ડિઝાઇન\n\n[ટ્રાન્સક્રિપ્શન — નવું]\n・AI વડે બોલેલું લખાણમાં (Gemini)\n・મફતમાં અજમાવો — ફક્ત એક નાની જાહેરાત જુઓ\n・પ્રીમિયમમાં અમર્યાદિત\n\nબિઝનેસ મીટિંગથી લઈને ભાષા શીખવા અને રોજના વૉઇસ મેમો સુધી — હમણાં જ ડાઉનલોડ કરો અને સરળ રેકોર્ડિંગનો અનુભવ કરો.",
+      "locale": "gu-IN",
+      "keywords": "રેકોર્ડિંગ,ઑડિયો,ટ્રાન્સક્રિપ્શન,મિનિટ્સ,ક્લાસ,સેમિનાર,પૉડકાસ્ટ,નોંધ,બેકગ્રાઉન્ડ,voice recorder",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nઍપ આઇકનના વિકલ્પો હવે 14 થયા છે. Premium સાથે કોઈપણ HEX રંગમાં PNG આઇકન નિકાસ કરીને Shortcuts દ્વારા હોમ સ્ક્રીન પર જાતે ઉમેરી શકાય છે."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/19a5a8b1-1900-4ab8-8aa8-a3affc513b02"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "fd7c734d-eba4-4ace-9a60-b7cfce77f6e1",
+    "attributes": {
+      "description": "ମିଟିଂ, ଲେକ୍ଚର୍ ଓ ହଠାତ୍ ଆସୁଥିବା ଭାବନା — କେବଳ ଗୋଟିଏ ଟ୍ୟାପରେ ରେକର୍ଡିଂ ଆରମ୍ଭ। ଅନ୍ୟ ଆପକୁ ଗଲେ ମଧ୍ୟ ବ୍ୟାକଗ୍ରାଉଣ୍ଡ ରେକର୍ଡିଂ ଚାଲୁ ରହେ।\n\nଭାଷା ଶିଖିବାଠାରୁ ସାକ୍ଷାତକାର ପର୍ଯ୍ୟନ୍ତ — VoiLog ଉଚ୍ଚ ଗୁଣବତ୍ତାର WAV କିମ୍ବା AACରେ ରେକର୍ଡ କରେ ଏବଂ ପ୍ଲେଲିଷ୍ଟ ଦ୍ୱାରା ସବୁକିଛି ସଜାଡ଼ି ରଖେ।\n\n[ରେକର୍ଡିଂ]\n・ଉଚ୍ଚ ଗୁଣବତ୍ତାର WAV / AAC(M4A) ରେକର୍ଡିଂ\n・ୱେଭଫର୍ମ ଏଡିଟର୍ — ଆପଣଙ୍କ ରେକର୍ଡିଂ ଦେଖନ୍ତୁ\n・ବ୍ୟାକଗ୍ରାଉଣ୍ଡ ରେକର୍ଡିଂ\n・ଗୋଟିଏ ଟ୍ୟାପରେ ରେକର୍ଡିଂ ଆରମ୍ଭ କରନ୍ତୁ\n\n[ପ୍ଲେବ୍ୟାକ୍]\n・ବ୍ୟାକଗ୍ରାଉଣ୍ଡ ପ୍ଲେବ୍ୟାକ୍\n・A-B ଲୁପ୍ ରିପିଟ୍ (ଯେକୌଣସି ଅଂଶ ବାରମ୍ବାର ଶୁଣନ୍ତୁ)\n・ପ୍ଲେବ୍ୟାକ୍ ସ୍ପିଡ୍ ନିୟନ୍ତ୍ରଣ (0.5x–2.0x)\n・10 ସେକେଣ୍ଡ / 60 ସେକେଣ୍ଡ ଆଗକୁ-ପଛକୁ ସ୍କିପ୍\n・ରିପିଟ୍ (ଗୋଟିଏ ଟ୍ରାକ୍ / ସମସ୍ତ)\n・ପ୍ଲେଲିଷ୍ଟ ତିଆରି ଓ ପରିଚାଳନା\n・ଫାଇଲ୍ ନାମ ଓ କ୍ରମ ବଦଳାନ୍ତୁ\n\n[ଅନ୍ୟାନ୍ୟ]\n・iCloud ସିଙ୍କ୍\n・ସହଜ ଫାଇଲ୍ ସେୟାରିଂ\n・ସରଳ ଓ ସଫା ଡିଜାଇନ୍\n\n[ଟ୍ରାନ୍ସକ୍ରିପସନ୍ — ନୂଆ]\n・AI ଦ୍ୱାରା କଥାକୁ ଲେଖାରେ ପରିଣତ (Gemini)\n・ମାଗଣାରେ ବ୍ୟବହାର କରି ଦେଖନ୍ତୁ — କେବଳ ଏକ ଛୋଟ ବିଜ୍ଞାପନ ଦେଖନ୍ତୁ\n・ପ୍ରିମିୟମରେ ଅସୀମିତ\n\nଅଫିସ୍ ମିଟିଂଠାରୁ ଭାଷା ଶିଖିବା ଓ ଦୈନନ୍ଦିନ ଭଏସ୍ ମେମୋ ପର୍ଯ୍ୟନ୍ତ — ଏବେ ହିଁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ ଏବଂ ଝଞ୍ଜଟମୁକ୍ତ ରେକର୍ଡିଂର ଅନୁଭବ ନିଅନ୍ତୁ।",
+      "locale": "or-IN",
+      "keywords": "ରେକର୍ଡିଂ,ଅଡିଓ,ଟ୍ରାନ୍ସକ୍ରିପସନ୍,ମିନିଟ୍ସ,କ୍ଲାସ୍,ସେମିନାର୍,ପଡକାଷ୍ଟ,ନୋଟ୍,ବ୍ୟାକଗ୍ରାଉଣ୍ଡ,voice recorder",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nଆପ୍ ଆଇକନ୍ ବିକଳ୍ପ ସଂଖ୍ୟା 14 କରାଯାଇଛି। Premium ସହିତ ଯେକୌଣସି HEX ରଙ୍ଗରେ PNG ଆଇକନ୍ ଏକ୍ସପୋର୍ଟ କରି Shortcuts ମାଧ୍ୟମରେ ହୋମ୍ ସ୍କ୍ରିନ୍‌ରେ ନିଜେ ଯୋଡ଼ିପାରିବେ।"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fd7c734d-eba4-4ace-9a60-b7cfce77f6e1"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "e54766f7-a172-4cfb-8f0f-095ec0cbcf95",
+    "attributes": {
+      "description": "会議・講義・インタビューを録音して、AIで文字起こし。シンプル録音（VoiLog）は、音声を残す、聞き返す、内容を整理するためのボイスレコーダーです。\n\n【会議の記録を、振り返りやすく】\n1タップで録音を開始。録音後はAI文字起こしで会話をテキストに変換できます。プレミアムでは、文字起こし結果から要約とTODOを含む議事録を作成できます。\n\n【講義の復習や語学学習に】\n聞きたい区間を繰り返すABリピートと、0.5〜2.0倍の再生速度変更に対応。難しい発音をゆっくり確認したり、録音した講義を聞き返したりできます。\n\n【録音と再生】\n・WAV / AAC（M4A）形式で録音\n・バックグラウンド録音・再生\n・波形で録音を確認\n・再生位置の移動、早送り・巻き戻し\n・1曲・全体のリピート再生\n\n【整理と共有】\n・プレイリストで会議や授業ごとに整理\n・ファイル名の変更・並べ替え\n・録音データの共有\n・iCloud同期に対応\n\n【AI機能について】\nAI文字起こしは、広告を視聴して利用する方法とプレミアムで利用する方法があります。議事録の作成はプレミアム機能です。利用条件はアプリ内でご確認ください。\nクラウドAIの利用にはインターネット接続とデータ送信への同意が必要です。文字起こしや要約の結果は、録音した音声とあわせてご確認ください。\n\n日々の音声メモから仕事の打ち合わせ、学習の記録まで。まずは必要な音声を録音して、聞き返してみてください。",
+      "locale": "ja",
+      "keywords": "ボイスメモ,取材,語学,授業,再生,倍速,バックグラウンド,インタビュー",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": "会議や講義を録音して、AIで文字起こし。プレミアムなら要約・TODOを含む議事録も作成できます。語学学習にはABリピートと再生速度変更。録音はプレイリストで整理して、必要な音声をすぐに聞き返せます。",
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nアプリアイコンを全14種類に増やしました。プレミアムでは、カラーコードで指定した色のアイコンPNG画像を書き出せます。画像はショートカットでホーム画面に追加できます。アプリ本体のアイコンを任意色に変更する機能ではありません。"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "2937ae52-a88c-4cf0-845d-da42a4c9b6a0",
+    "attributes": {
+      "description": "سجّل الاجتماعات والمحاضرات والأفكار فوراً — بضغطة واحدة فقط للبدء. يستمر التسجيل في الخلفية حتى عند التبديل بين التطبيقات.\n\nمن تعلّم اللغات إلى المقابلات، يُسجّل VoiLog بجودة عالية بتنسيق WAV أو AAC ويُنظّم كل شيء في قوائم تشغيل.\n\n[التسجيل]\n・تسجيل عالي الجودة WAV / AAC(M4A)\n・محرر الموجة الصوتية — شاهد تسجيلاتك بصرياً\n・التسجيل في الخلفية\n・ابدأ التسجيل بضغطة واحدة\n\n[التشغيل]\n・التشغيل في الخلفية\n・تكرار حلقة A-B (كرّر أي مقطع)\n・التحكم في سرعة التشغيل (0.5x–2.0x)\n・تخطي 10 ثوانٍ / 60 ثانية للأمام والخلف\n・تكرار (تسجيل واحد / الكل)\n・إنشاء قوائم التشغيل وإدارتها\n・إعادة التسمية وإعادة الترتيب\n\n[أخرى]\n・مزامنة iCloud\n・مشاركة الملفات بسهولة\n・تصميم بسيط وأنيق\n\n[النسخ إلى نص — جديد]\n・تحويل الكلام إلى نص بالذكاء الاصطناعي (Gemini)\n・جرّبه مجاناً — شاهد إعلاناً قصيراً فقط\n・غير محدود مع Premium\n\nمن اجتماعات العمل إلى تعلم اللغات والمذكرات الصوتية اليومية — حمّل الآن واستمتع بتسجيل سهل وخالٍ من المتاعب.",
+      "locale": "ar-SA",
+      "keywords": "تسجيل,صوت,مذكرة,اجتماع,محاضرة,بودكاست,إملاء,خلفية,صوتي,مقابلة",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://entaku19890818.hatenablog.com/entry/2023/01/29/163313",
+      "whatsNew": "1.17.6\nأصبح بإمكانك الاختيار من بين 14 أيقونة للتطبيق. مع Premium، يمكنك تصدير أيقونة PNG بأي لون HEX وإضافتها يدويًا إلى الشاشة الرئيسية باستخدام تطبيق الاختصارات."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/2937ae52-a88c-4cf0-845d-da42a4c9b6a0"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "8342ab01-003e-425b-a421-df5e0c330ad2",
+    "attributes": {
+      "description": "Meetings, Vorlesungen und Ideen sofort festhalten – ein Tippen genügt. Die Hintergrundaufnahme läuft weiter, auch wenn Sie die App wechseln.\n\nOb Sprachenlernen oder Interview: VoiLog nimmt in hochwertigem WAV oder AAC auf und hält mit Playlists alles übersichtlich.\n\n[Aufnahme]\n・Hochwertige Aufnahme in WAV / AAC (M4A)\n・Wellenform-Editor – Aufnahmen ansehen, kürzen und aufteilen\n・Aufnahme im Hintergrund\n・Aufnahme mit einem Tippen starten\n\n[Wiedergabe]\n・Wiedergabe im Hintergrund\n・A-B-Schleife (beliebigen Abschnitt wiederholen)\n・Wiedergabegeschwindigkeit (0,5x–2,0x)\n・10 s / 60 s vor- und zurückspringen\n・Wiederholen (ein Titel / alle)\n・Playlists erstellen und verwalten\n・Dateien umbenennen und sortieren\n\n[Sonstiges]\n・iCloud-Synchronisierung\n・Aufnahmen einfach teilen\n・Schlichtes, übersichtliches Design\n\n[Transkription – Neu]\n・KI-Spracherkennung: Sprache zu Text (Gemini)\n・Kostenlos testen – einfach eine kurze Werbung ansehen\n・Unbegrenzt mit Premium\n\nVom Geschäftsmeeting über das Sprachenlernen bis zur alltäglichen Sprachnotiz – jetzt laden und mühelos aufnehmen.",
+      "locale": "de-DE",
+      "keywords": "Interview,Meeting,Vorlesung,Podcast,Transkription,Memo,Hintergrund,Hochwertig,Audio,Tagebuch,Notizen",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nDie Auswahl umfasst jetzt 14 App-Symbole. Mit Premium können Sie ein Symbol als PNG in einer beliebigen HEX-Farbe exportieren und mit Kurzbefehle manuell zum Home-Bildschirm hinzufügen."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8342ab01-003e-425b-a421-df5e0c330ad2"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "0de33eb0-9b6d-46ea-9520-6cb3483a6f31",
+    "attributes": {
+      "description": "Nagrywaj spotkania, wykłady i pomysły od razu — wystarczy jedno dotknięcie. Nagrywanie w tle działa nawet po przełączeniu się na inną aplikację.\n\nOd nauki języków po wywiady — VoiLog nagrywa w wysokiej jakości (WAV lub AAC) i utrzymuje porządek dzięki listom odtwarzania.\n\n[Nagrywanie]\n・Nagrywanie w wysokiej jakości: WAV / AAC (M4A)\n・Edytor przebiegu fali — zobacz swoje nagrania\n・Nagrywanie w tle\n・Rozpoczęcie nagrywania jednym dotknięciem\n\n[Odtwarzanie]\n・Odtwarzanie w tle\n・Pętla A-B (zapętlanie dowolnego fragmentu)\n・Regulacja prędkości odtwarzania (0,5x–2,0x)\n・Przewijanie o 10 s / 60 s do przodu i do tyłu\n・Powtarzanie (jedno nagranie / wszystkie)\n・Tworzenie list odtwarzania i zarządzanie nimi\n・Zmiana nazw i kolejności plików\n\n[Inne]\n・Synchronizacja przez iCloud\n・Łatwe udostępnianie plików\n・Prosty i przejrzysty wygląd\n\n[Transkrypcja — Nowość]\n・Zamiana mowy na tekst za pomocą AI (Gemini)\n・Wypróbuj za darmo — wystarczy obejrzeć krótką reklamę\n・Bez ograniczeń w Premium\n\nOd spotkań biznesowych po naukę języków i codzienne notatki głosowe — pobierz teraz i nagrywaj bez stresu.",
+      "locale": "pl",
+      "keywords": "wywiad,spotkanie,wykład,notatka,nagrywanie,dyktafon,audio,głos,transkrypcja",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://entaku19890818.hatenablog.com/entry/2023/01/29/163313",
+      "whatsNew": "1.17.6\nRozszerzyliśmy wybór ikon aplikacji do 14. Użytkownicy Premium mogą eksportować ikonę PNG w dowolnym kolorze HEX i ręcznie dodawać ją do ekranu początkowego za pomocą Skrótów."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0de33eb0-9b6d-46ea-9520-6cb3483a6f31"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "c9c85050-4a20-467a-a729-d9061fb7ef5a",
+    "attributes": {
+      "description": "Grave reuniões, aulas e ideias na hora — basta um toque. A gravação em segundo plano continua mesmo quando você muda de app.\n\nDo estudo de idiomas a entrevistas, o VoiLog grava em WAV ou AAC de alta qualidade e mantém tudo organizado em playlists.\n\n[Gravação]\n・Gravação em WAV / AAC (M4A) de alta qualidade\n・Editor de forma de onda — visualize suas gravações\n・Gravação em segundo plano\n・Comece a gravar com um só toque\n\n[Reprodução]\n・Reprodução em segundo plano\n・Repetição A-B (repita qualquer trecho)\n・Controle de velocidade (0,5x–2,0x)\n・Avançar e voltar 10 s / 60 s\n・Repetir (uma / todas)\n・Criação e gerenciamento de playlists\n・Renomear e reordenar arquivos\n\n[Outros]\n・Sincronização com o iCloud\n・Compartilhamento fácil de arquivos\n・Design simples e limpo\n\n[Transcrição — Novo]\n・Transcrição de voz para texto com IA (Gemini)\n・Experimente grátis — basta assistir a um anúncio curto\n・Ilimitada com o Premium\n\nDe reuniões de trabalho ao estudo de idiomas e às notas de voz do dia a dia — baixe agora e grave sem complicação.",
+      "locale": "pt-BR",
+      "keywords": "gravar,transcrição,ditado,áudio,podcast,ata,palestra,microfone,fala,segundo plano,diário,anotações",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nAgora você pode escolher entre 14 ícones do app. Com Premium, exporte um ícone PNG em qualquer cor HEX para adicionar manualmente à Tela de Início usando Atalhos."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c9c85050-4a20-467a-a729-d9061fb7ef5a"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "ea6a8884-8dfb-456b-b47a-92504e44d576",
+    "attributes": {
+      "description": "Zachyťte porady, přednášky i nápady okamžitě – nahrávání spustíte jedním klepnutím. Díky nahrávání na pozadí pokračuje záznam i po přepnutí do jiné aplikace.\n\nOd výuky jazyků po rozhovory – VoiLog nahrává ve vysoké kvalitě WAV nebo AAC a vše přehledně třídí do playlistů.\n\n[Nahrávání]\n• Nahrávání ve vysoké kvalitě WAV / AAC (M4A)\n• Editor vlnového průběhu – vizualizace nahrávek\n• Nahrávání na pozadí\n• Spuštění nahrávání jedním klepnutím\n\n[Přehrávání]\n• Přehrávání na pozadí\n• Opakování A–B (smyčka libovolného úseku)\n• Nastavení rychlosti přehrávání (0,5×–2,0×)\n• Přeskočení o 10 s / 60 s vpřed i vzad\n• Opakování (jedné nahrávky / všech)\n• Vytváření a správa playlistů\n• Přejmenování a změna pořadí souborů\n\n[Další]\n• Synchronizace přes iCloud\n• Snadné sdílení souborů\n• Jednoduchý a přehledný design\n\n[Přepis – novinka]\n• Převod řeči na text pomocí AI (Gemini)\n• Vyzkoušejte zdarma – stačí zhlédnout krátkou reklamu\n• S Premium bez omezení\n\nOd pracovních porad přes výuku jazyků až po každodenní hlasové poznámky – stáhněte si aplikaci a nahrávejte bez starostí.",
+      "locale": "cs",
+      "keywords": "přepis,záznamník,nahrávač,zápis,diktování,podcast,nahrávka,audio,poznámky,schůzka,záznam,zvuk,wav",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nVýběr ikon aplikace jsme rozšířili na 14. S Premium můžete exportovat ikonu PNG v libovolné barvě HEX a ručně ji přidat na plochu pomocí Zkratek."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ea6a8884-8dfb-456b-b47a-92504e44d576"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "ead206c1-93a7-445f-862d-cd2a691dd774",
+    "attributes": {
+      "description": "मीटिंग, लेक्चर और आइडिया तुरंत रिकॉर्ड करें — शुरू करने के लिए बस एक टैप। दूसरे ऐप पर जाने पर भी बैकग्राउंड रिकॉर्डिंग चलती रहती है।\n\nभाषा सीखने से लेकर इंटरव्यू तक, VoiLog उच्च-गुणवत्ता WAV या AAC में रिकॉर्ड करता है और प्लेलिस्ट से सब कुछ व्यवस्थित रखता है।\n\n[रिकॉर्डिंग]\n・उच्च-गुणवत्ता WAV / AAC (M4A) रिकॉर्डिंग\n・वेवफॉर्म एडिटर — अपनी रिकॉर्डिंग को देखकर समझें\n・बैकग्राउंड रिकॉर्डिंग\n・एक टैप से रिकॉर्डिंग शुरू करें\n\n[प्लेबैक]\n・बैकग्राउंड प्लेबैक\n・A-B लूप रिपीट (कोई भी हिस्सा बार-बार सुनें)\n・प्लेबैक स्पीड कंट्रोल (0.5x–2.0x)\n・10 सेकंड / 60 सेकंड आगे और पीछे\n・रिपीट (एक ट्रैक / सभी)\n・प्लेलिस्ट बनाएं और प्रबंधित करें\n・फ़ाइलों का नाम और क्रम बदलें\n\n[अन्य]\n・iCloud सिंक\n・आसान फ़ाइल शेयरिंग\n・सरल और साफ़ डिज़ाइन\n\n[ट्रांसक्रिप्शन — नया]\n・AI से बोली को टेक्स्ट में बदलें (Gemini)\n・मुफ़्त में आज़माएं — बस एक छोटा विज्ञापन देखें\n・Premium के साथ असीमित\n\nबिज़नेस मीटिंग से लेकर भाषा सीखने और रोज़ाना वॉइस मेमो तक — अभी डाउनलोड करें और बिना झंझट के रिकॉर्डिंग का अनुभव लें।",
+      "locale": "hi",
+      "keywords": "interview,meeting,lecture,podcast,transcribe,memo,background,high quality,audio,journal,notes,voice",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nऐप आइकन के विकल्प अब 14 हो गए हैं। Premium के साथ किसी भी HEX रंग में PNG आइकन एक्सपोर्ट करके Shortcuts से होम स्क्रीन पर मैन्युअल रूप से जोड़ सकते हैं।"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ead206c1-93a7-445f-862d-cd2a691dd774"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "80a23e50-a5e5-47a1-8678-681de12e1e73",
+    "attributes": {
+      "description": "Snimite sastanke, predavanja i ideje u trenu – dovoljan je jedan dodir. Snimanje u pozadini nastavlja se i kada prijeđete u drugu aplikaciju.\n\nOd učenja jezika do intervjua – VoiLog snima u visokoj kvaliteti u formatu WAV ili AAC i sve drži uredno organizirano u playlistama.\n\n[Snimanje]\n• Visokokvalitetno snimanje u formatu WAV / AAC (M4A)\n• Uređivač valnog oblika – vizualni prikaz snimki\n• Snimanje u pozadini\n• Pokretanje snimanja jednim dodirom\n\n[Reprodukcija]\n• Reprodukcija u pozadini\n• A-B ponavljanje (ponavljanje bilo kojeg dijela)\n• Podešavanje brzine reprodukcije (0,5x – 2,0x)\n• Preskakanje 10 s / 60 s naprijed i natrag\n• Ponavljanje (jedna snimka / sve)\n• Izrada i upravljanje playlistama\n• Preimenovanje i promjena redoslijeda datoteka\n\n[Ostalo]\n• Sinkronizacija s iCloudom\n• Jednostavno dijeljenje datoteka\n• Jednostavan i pregledan dizajn\n\n[Transkripcija – novo]\n• AI pretvaranje govora u tekst (Gemini)\n• Besplatno isprobavanje – samo pogledajte kratak oglas\n• Neograničeno uz Premium\n\nZa poslovne sastanke, učenje jezika i svakodnevne glasovne bilješke – preuzmite odmah i snimajte bez muke.",
+      "locale": "hr",
+      "keywords": "snimanje,transkripcija,zapisnik,bilješke,glasovne,audio,podcast,snimka,diktiranje,govor,tekst",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nIzbor ikona aplikacije proširen je na 14. Uz Premium možete izvesti PNG ikonu u bilo kojoj HEX boji i ručno je dodati na početni zaslon putem Prečaca."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/80a23e50-a5e5-47a1-8678-681de12e1e73"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "66f15fc9-f99b-4515-a313-a887542b4920",
+    "attributes": {
+      "description": "Graba reuniones, clases e ideas al instante: basta un toque para empezar. La grabación en segundo plano continúa aunque cambies de app.\n\nDel aprendizaje de idiomas a las entrevistas, VoiLog graba en WAV o AAC de alta calidad y lo mantiene todo ordenado con listas de reproducción.\n\n[Grabación]\n・Grabación de alta calidad en WAV / AAC (M4A)\n・Editor de forma de onda: visualiza, recorta y divide tus grabaciones\n・Grabación en segundo plano\n・Empieza a grabar con un solo toque\n\n[Reproducción]\n・Reproducción en segundo plano\n・Bucle A-B (repite cualquier fragmento)\n・Control de velocidad de reproducción (0,5x–2,0x)\n・Avance y retroceso de 10 s / 60 s\n・Repetición (una pista / todas)\n・Creación y gestión de listas de reproducción\n・Renombrar y reordenar archivos\n\n[Otros]\n・Sincronización con iCloud\n・Comparte archivos fácilmente\n・Diseño sencillo y limpio\n\n[Transcripción — Novedad]\n・Transcripción de voz a texto con IA (Gemini)\n・Pruébala gratis viendo un breve anuncio\n・Ilimitada con Premium\n\nDe las reuniones de trabajo al aprendizaje de idiomas y las notas de voz del día a día: descárgala ahora y graba sin complicaciones.",
+      "locale": "es-ES",
+      "keywords": "entrevista,reunión,conferencia,podcast,transcribir,memo,fondo,alta calidad,audio,diario,notas,voz",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nAhora puedes elegir entre 14 iconos de la app. Con Premium, exporta un icono PNG con cualquier color HEX para añadirlo manualmente a la pantalla de inicio con Atajos."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/66f15fc9-f99b-4515-a313-a887542b4920"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "d0eeb21c-97cb-4e3d-945b-4ace358afbcc",
+    "attributes": {
+      "description": "Zachyťte porady, prednášky aj nápady okamžite – stačí jedno klepnutie. Nahrávanie pokračuje na pozadí, aj keď prepnete do inej aplikácie.\n\nOd učenia sa jazykov až po rozhovory – VoiLog nahráva vo vysokej kvalite WAV alebo AAC a všetko prehľadne usporiada v playlistoch.\n\n[Nahrávanie]\n• Vysokokvalitné nahrávanie vo formáte WAV / AAC (M4A)\n• Editor zvukovej vlny – nahrávky máte ako na dlani\n• Nahrávanie na pozadí\n• Spustenie nahrávania jedným klepnutím\n\n[Prehrávanie]\n• Prehrávanie na pozadí\n• Opakovanie úseku A-B (slučka ľubovoľnej časti)\n• Nastavenie rýchlosti prehrávania (0,5x – 2,0x)\n• Preskočenie dopredu a dozadu o 10 s / 60 s\n• Opakovanie (jednej nahrávky / všetkých)\n• Vytváranie a správa playlistov\n• Premenovanie a zmena poradia súborov\n\n[Ďalšie]\n• Synchronizácia cez iCloud\n• Ľahké zdieľanie súborov\n• Jednoduchý a prehľadný dizajn\n\n[Prepis – novinka]\n• Prepis reči na text pomocou AI (Gemini)\n• Vyskúšajte zadarmo – stačí pozrieť krátku reklamu\n• Neobmedzene s predplatným Premium\n\nOd pracovných porád cez učenie sa jazykov až po každodenné hlasové poznámky – stiahnite si aplikáciu a nahrávajte bez starostí.",
+      "locale": "sk",
+      "keywords": "rekordér,nahrávač,prepis,zápisnica,poznámky,audio,zvuk,podcast,mikrofón,diktovanie,záznam,seminár",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nVýber ikon aplikácie sme rozšírili na 14. S Premium môžete exportovať ikonu PNG v ľubovoľnej farbe HEX a manuálne ju pridať na plochu pomocou Skratiek."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d0eeb21c-97cb-4e3d-945b-4ace358afbcc"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "1afa76fb-4e98-493e-b8a9-12c6474a13cc",
+    "attributes": {
+      "description": "회의, 강의, 아이디어를 즉시 녹음하세요 — 탭 한 번이면 시작됩니다. 다른 앱으로 전환해도 백그라운드 녹음이 계속됩니다.\n\n어학 공부부터 인터뷰까지, 고음질 WAV 또는 AAC로 녹음하고 플레이리스트로 깔끔하게 정리할 수 있습니다.\n\n[녹음]\n・고음질 WAV / AAC(M4A) 녹음\n・파형 편집기로 녹음을 한눈에 확인\n・백그라운드 녹음\n・탭 한 번으로 녹음 시작\n\n[재생]\n・백그라운드 재생\n・A-B 구간 반복 (원하는 구간 반복 재생)\n・재생 속도 조절 (0.5x–2.0x)\n・10초 / 60초 앞으로·뒤로 건너뛰기\n・반복 재생 (한 곡 / 전체)\n・플레이리스트 생성 및 관리\n・파일 이름 변경 및 순서 변경\n\n[기타]\n・iCloud 동기화\n・간편한 파일 공유\n・심플하고 깔끔한 디자인\n\n[문자 변환 — 새 기능]\n・AI 음성-텍스트 변환 (Gemini)\n・짧은 광고 시청으로 무료 체험\n・프리미엄으로 무제한 사용\n\n비즈니스 회의부터 어학 공부, 일상의 음성 메모까지 — 지금 다운로드하고 간편한 녹음을 경험해 보세요.",
+      "locale": "ko",
+      "keywords": "인터뷰,회의,강의,팟캐스트,메모,백그라운드,오디오,음성,녹음,받아쓰기,전사,노트",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://entaku19890818.hatenablog.com/entry/2023/01/29/163313",
+      "whatsNew": "1.17.6\n앱 아이콘 선택지를 14가지로 늘렸습니다. Premium에서는 원하는 HEX 색상의 아이콘 PNG를 내보내고 단축어를 사용해 홈 화면에 직접 추가할 수 있습니다."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1afa76fb-4e98-493e-b8a9-12c6474a13cc"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "4cfa12e0-e9d5-4346-9cd3-5974066452b8",
+    "attributes": {
+      "description": "Capture meetings, lectures, and ideas instantly — just one tap to start. Background recording keeps going even when you switch apps.\n\nFrom language learning to interviews, VoiLog records in high-quality WAV or AAC and keeps everything organised with playlists.\n\n[Recording]\n・High-quality WAV / AAC (M4A) recording\n・Waveform editor — visualise, trim and split your recordings\n・Background recording\n・Start recording with a single tap\n\n[Playback]\n・Background playback\n・A-B loop repeat (loop any section)\n・Playback speed control (0.5x–2.0x)\n・10s / 60s skip forward & back\n・Repeat (one track / all)\n・Playlist creation & management\n・Rename & reorder files\n\n[Other]\n・iCloud sync\n・Easy file sharing\n・Simple and clean design\n\n[Transcription — New]\n・AI-powered speech-to-text (Gemini)\n・Free to try — just watch a short ad\n・Unlimited with Premium\n\nFrom business meetings to language learning and everyday voice memos — download now and experience hassle-free recording.",
+      "locale": "en-GB",
+      "keywords": "transcribe,dictation,background,long,podcast,minutes,seminar,stereo,audio,notes,journal,speech",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nExpanded app icons to 14 choices. Premium users can now export an icon PNG in any HEX color for manual use with Shortcuts on the Home Screen."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4cfa12e0-e9d5-4346-9cd3-5974066452b8"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "97293b75-0389-4385-abeb-442926799458",
+    "attributes": {
+      "description": "บันทึกการประชุม บรรยาย และไอเดียได้ทันที — เพียงแตะครั้งเดียวเพื่อเริ่ม การบันทึกเสียงในพื้นหลังทำงานต่อเนื่องแม้เปลี่ยนแอป\n\nตั้งแต่การเรียนภาษาไปจนถึงการสัมภาษณ์ VoiLog บันทึกเสียงคุณภาพสูงในรูปแบบ WAV หรือ AAC และจัดระเบียบทุกอย่างด้วยเพลย์ลิสต์\n\n[การบันทึก]\n・บันทึกเสียงคุณภาพสูง WAV / AAC(M4A)\n・ตัวแก้ไขรูปคลื่น — ดูการบันทึกของคุณเป็นภาพ\n・การบันทึกในพื้นหลัง\n・เริ่มบันทึกด้วยการแตะเพียงครั้งเดียว\n\n[การเล่น]\n・เล่นเสียงในพื้นหลัง\n・วนซ้ำ A-B (วนซ้ำส่วนใดก็ได้)\n・ควบคุมความเร็วการเล่น (0.5x–2.0x)\n・ข้ามไปข้างหน้าและข้างหลัง 10 วินาที / 60 วินาที\n・เล่นซ้ำ (รายการเดียว / ทั้งหมด)\n・สร้างและจัดการเพลย์ลิสต์\n・เปลี่ยนชื่อและจัดลำดับไฟล์\n\n[อื่นๆ]\n・ซิงค์ iCloud\n・แชร์ไฟล์ได้ง่าย\n・ดีไซน์เรียบง่ายและสะอาดตา\n\n[ถอดเสียง — ใหม่]\n・แปลงเสียงเป็นข้อความด้วย AI (Gemini)\n・ทดลองใช้ฟรี — เพียงดูโฆษณาสั้นๆ\n・ไม่จำกัดด้วย Premium\n\nตั้งแต่การประชุมทางธุรกิจไปจนถึงการเรียนภาษาและบันทึกเสียงในชีวิตประจำวัน — ดาวน์โหลดตอนนี้และสัมผัสประสบการณ์การบันทึกที่ไม่ยุ่งยาก",
+      "locale": "th",
+      "keywords": "สัมภาษณ์,ประชุม,บรรยาย,บันทึกเสียง,เสียง,จดบันทึก,ถอดความ,ไมโครโฟน",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://entaku19890818.hatenablog.com/entry/2023/01/29/163313",
+      "whatsNew": "1.17.6\nเพิ่มตัวเลือกไอคอนแอปเป็น 14 แบบ ผู้ใช้ Premium สามารถส่งออกไอคอน PNG เป็นสี HEX ใดก็ได้ แล้วเพิ่มลงในหน้าจอโฮมด้วยตนเองผ่านแอปคำสั่งลัด"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/97293b75-0389-4385-abeb-442926799458"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3",
+    "attributes": {
+      "description": "Grave reuniões, aulas e ideias num instante: basta um toque para começar. A gravação em segundo plano continua mesmo quando muda de app.\n\nDa aprendizagem de línguas às entrevistas, a VoiLog grava em WAV ou AAC de alta qualidade e mantém tudo organizado com listas de reprodução.\n\n[Gravação]\n・Gravação de alta qualidade em WAV / AAC (M4A)\n・Editor de forma de onda: visualize, corte e divida as suas gravações\n・Gravação em segundo plano\n・Comece a gravar com um único toque\n\n[Reprodução]\n・Reprodução em segundo plano\n・Ciclo A-B (repita qualquer excerto)\n・Controlo da velocidade de reprodução (0,5x–2,0x)\n・Avançar/recuar 10 s / 60 s\n・Repetição (uma faixa / todas)\n・Criação e gestão de listas de reprodução\n・Mudar o nome e reordenar ficheiros\n\n[Outros]\n・Sincronização com o iCloud\n・Partilha fácil de ficheiros\n・Design simples e limpo\n\n[Transcrição — Novidade]\n・Transcrição de voz para texto com IA (Gemini)\n・Experimente grátis: basta ver um anúncio curto\n・Ilimitada com o Premium\n\nDas reuniões de trabalho à aprendizagem de línguas e às notas de voz do dia a dia: descarregue já e grave sem complicações.",
+      "locale": "pt-PT",
+      "keywords": "entrevista,reunião,aula,podcast,transcrever,memo,fundo,alta qualidade,áudio,diário,notas,voz",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nAgora pode escolher entre 14 ícones da app. Com Premium, exporte um ícone PNG em qualquer cor HEX para adicionar manualmente ao ecrã principal com Atalhos."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/908a47b8-7889-4c8a-89dd-0d9cc4bfb8c3"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "8d699818-7be2-49a0-8d84-882bba86e013",
+    "attributes": {
+      "description": "Записуйте наради, лекції та ідеї миттєво — достатньо одного торкання. Фоновий запис триває, навіть коли ви перемикаєтеся на інші програми.\n\nВід вивчення мов до інтерв’ю — VoiLog записує у високоякісних форматах WAV або AAC і тримає все впорядкованим завдяки плейлистам.\n\n[Запис]\n• Високоякісний запис WAV / AAC (M4A)\n• Редактор звукової хвилі — наочне відображення записів\n• Запис у фоновому режимі\n• Початок запису одним торканням\n\n[Відтворення]\n• Відтворення у фоновому режимі\n• Повтор A-B (зациклення будь-якого фрагмента)\n• Керування швидкістю відтворення (0,5x–2,0x)\n• Перемотування на 10 с / 60 с вперед і назад\n• Повтор (одного запису / усіх)\n• Створення плейлистів і керування ними\n• Перейменування та впорядкування файлів\n\n[Інше]\n• Синхронізація iCloud\n• Зручне поширення файлів\n• Простий і чистий дизайн\n\n[Транскрипція — новинка]\n• Перетворення мовлення на текст за допомогою ШІ (Gemini)\n• Спробуйте безкоштовно — достатньо переглянути коротку рекламу\n• Без обмежень із Преміум\n\nВід ділових нарад до вивчення мов і щоденних голосових нотаток — завантажуйте зараз і записуйте без зайвого клопоту.",
+      "locale": "uk",
+      "keywords": "запис,голос,транскрипція,розшифровка,протокол,аудіо,подкаст,семінар,стерео,фоновий,довгий,мікрофон",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nВибір іконок застосунку розширено до 14. З Premium можна експортувати іконку PNG будь-якого кольору HEX і вручну додати її на початковий екран через «Команди»."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8d699818-7be2-49a0-8d84-882bba86e013"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "9f3faa60-7527-4f8b-824e-e8cbbe9ce951",
+    "attributes": {
+      "description": "Записывайте встречи, лекции и идеи мгновенно — достаточно одного нажатия. Фоновая запись продолжается, даже если вы переключились на другое приложение.\n\nОт изучения языков до интервью: VoiLog записывает в высоком качестве (WAV или AAC) и помогает держать всё в порядке с помощью плейлистов.\n\nФорматы: PCM без потерь (WAV) и сжатый AAC (M4A).\nЧастота дискретизации: 8–192 кГц. Разрядность: 8/16/24/32 бит.\n\n[Запись]\n・Запись в высоком качестве: WAV / AAC (M4A)\n・Редактор волновой формы — наглядный вид ваших записей\n・Фоновая запись\n・Запуск записи одним нажатием\n\n[Воспроизведение]\n・Фоновое воспроизведение\n・Петля A-B (повтор любого фрагмента)\n・Управление скоростью (0,5x–2,0x)\n・Перемотка на 10 с / 60 с вперёд и назад\n・Повтор (одна запись / все)\n・Создание плейлистов и управление ими\n・Переименование и сортировка файлов\n\n[Прочее]\n・Синхронизация через iCloud\n・Удобный обмен файлами\n・Простой и понятный дизайн\n\n[Транскрипция — новое]\n・Преобразование речи в текст с помощью ИИ (Gemini)\n・Можно попробовать бесплатно — просто посмотрите короткую рекламу\n・Без ограничений с Premium\n\nОт деловых встреч до изучения языков и ежедневных голосовых заметок — скачайте сейчас и записывайте без лишних хлопот.",
+      "locale": "ru",
+      "keywords": "интервью,встреча,лекция,подкаст,транскрипция,заметка,фоновый,качество,аудио,дневник,голос,записи",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nВыбор значков приложения расширен до 14. С Premium можно экспортировать значок PNG любого цвета HEX и вручную добавить его на экран «Домой» через «Команды»."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9f3faa60-7527-4f8b-824e-e8cbbe9ce951"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "a53ec057-6429-44d0-9771-5f894cd29fd6",
+    "attributes": {
+      "description": "Leg vergaderingen, colleges en ideeën direct vast — met één tik begin je met opnemen. Opnemen op de achtergrond gaat gewoon door, ook als je van app wisselt.\n\nVan taal leren tot interviews: VoiLog neemt op in hoge kwaliteit (WAV of AAC) en houdt alles overzichtelijk met afspeellijsten.\n\n[Opnemen]\n・Opnemen in hoge kwaliteit: WAV / AAC (M4A)\n・Golfvormeditor — bekijk je opnamen visueel\n・Opnemen op de achtergrond\n・Start een opname met één tik\n\n[Afspelen]\n・Afspelen op de achtergrond\n・A-B-herhaling (herhaal elk gewenst fragment)\n・Afspeelsnelheid aanpassen (0,5x–2,0x)\n・10 of 60 seconden vooruit en terug springen\n・Herhalen (één opname / alles)\n・Afspeellijsten maken en beheren\n・Bestanden hernoemen en herschikken\n\n[Overig]\n・iCloud-synchronisatie\n・Bestanden eenvoudig delen\n・Eenvoudig en overzichtelijk ontwerp\n\n[Transcriptie — Nieuw]\n・Spraak naar tekst met AI (Gemini)\n・Gratis uitproberen — bekijk gewoon een korte advertentie\n・Onbeperkt met Premium\n\nVan zakelijke vergaderingen tot taal leren en dagelijkse spraakmemo's — download nu en neem zorgeloos op.",
+      "locale": "nl-NL",
+      "keywords": "opnemen,vergadering,college,podcast,memo,achtergrond,audio,notitie,stem,dicteer",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://entaku19890818.hatenablog.com/entry/2023/01/29/163313",
+      "whatsNew": "1.17.6\nJe kunt nu kiezen uit 14 appiconen. Met Premium kun je een PNG-icoon in elke HEX-kleur exporteren en handmatig aan het beginscherm toevoegen met Opdrachten."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a53ec057-6429-44d0-9771-5f894cd29fd6"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "59fe3ca3-801f-404b-855f-4d330a7f4002",
+    "attributes": {
+      "description": "Capture meetings, lectures, and ideas instantly — just one tap to start. Background recording keeps going even when you switch apps.\n\nFrom language learning to interviews, VoiLog records in high-quality WAV or AAC and keeps everything organized with playlists.\n\n[Recording]\n・High-quality WAV / AAC (M4A) recording\n・Waveform editor — visualize, trim and split your recordings\n・Background recording\n・Start recording with a single tap\n\n[Playback]\n・Background playback\n・A-B loop repeat (loop any section)\n・Playback speed control (0.5x–2.0x)\n・10s / 60s skip forward & back\n・Repeat (one track / all)\n・Playlist creation & management\n・Rename & reorder files\n\n[Other]\n・iCloud sync\n・Easy file sharing\n・Simple and clean design\n\n[Transcription — New]\n・AI-powered speech-to-text (Gemini)\n・Free to try — just watch a short ad\n・Unlimited with Premium\n\nFrom business meetings to language learning and everyday voice memos — download now and experience hassle-free recording.",
+      "locale": "en-CA",
+      "keywords": "transcribe,dictation,background,long,podcast,minutes,seminar,stereo,audio,notes,journal,speech",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nExpanded app icons to 14 choices. Premium users can now export an icon PNG in any HEX color for manual use with Shortcuts on the Home Screen."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/59fe3ca3-801f-404b-855f-4d330a7f4002"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "4a84f750-2f74-429e-af12-dffd1e2f2571",
+    "attributes": {
+      "description": "Ta opp møter, forelesninger og ideer med én gang – ett trykk, så er du i gang. Opptaket fortsetter i bakgrunnen selv om du bytter app.\n\nFra språklæring til intervjuer: VoiLog tar opp i WAV eller AAC av høy kvalitet og holder orden på alt med spillelister.\n\n[Opptak]\n・Opptak i høy kvalitet i WAV / AAC (M4A)\n・Bølgeformredigering – se opptakene dine\n・Opptak i bakgrunnen\n・Start opptaket med ett trykk\n\n[Avspilling]\n・Avspilling i bakgrunnen\n・A–B-repetisjon (gjenta hvilken som helst del)\n・Justerbar avspillingshastighet (0,5x–2,0x)\n・Hopp 10 s / 60 s frem og tilbake\n・Gjenta (ett spor / alle)\n・Opprett og administrer spillelister\n・Gi nytt navn til og sorter filer\n\n[Annet]\n・iCloud-synkronisering\n・Enkel deling av filer\n・Enkelt og ryddig design\n\n[Transkripsjon – nyhet]\n・KI-basert tale til tekst (Gemini)\n・Prøv gratis – bare se en kort reklame\n・Ubegrenset med Premium\n\nFra forretningsmøter til språklæring og hverdagslige lydnotater – last ned nå og ta opp helt uten stress.",
+      "locale": "no",
+      "keywords": "opptak,taleopptak,stemmeopptak,lydnotat,transkribering,tale til tekst,møtereferat,podkast,lyd,notat",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nNå kan du velge mellom 14 appikoner. Med Premium kan du eksportere et PNG-ikon i en valgfri HEX-farge og legge det til manuelt på Hjem-skjermen med Snarveier."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4a84f750-2f74-429e-af12-dffd1e2f2571"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "fe1e2e5a-079e-479f-8a07-8d69ce2cc744",
+    "attributes": {
+      "description": "Registra riunioni, lezioni e idee all'istante: basta un tocco. La registrazione in background continua anche quando passi a un'altra app.\n\nDallo studio delle lingue alle interviste, VoiLog registra in WAV o AAC di alta qualità e tiene tutto in ordine con le playlist.\n\n[Registrazione]\n・Registrazione di alta qualità in WAV / AAC (M4A)\n・Editor della forma d'onda: visualizza, taglia e dividi le registrazioni\n・Registrazione in background\n・Avvia la registrazione con un solo tocco\n\n[Riproduzione]\n・Riproduzione in background\n・Loop A-B (ripeti qualsiasi sezione)\n・Velocità di riproduzione regolabile (0,5x–2,0x)\n・Salto avanti/indietro di 10 s / 60 s\n・Ripetizione (un brano / tutti)\n・Creazione e gestione di playlist\n・Rinomina e riordina i file\n\n[Altro]\n・Sincronizzazione iCloud\n・Condivisione file semplice\n・Design semplice e pulito\n\n[Trascrizione — Novità]\n・Trascrizione da voce a testo con IA (Gemini)\n・Provala gratis guardando un breve annuncio\n・Illimitata con Premium\n\nDalle riunioni di lavoro allo studio delle lingue fino ai memo vocali di tutti i giorni: scarica ora l'app e registra senza pensieri.",
+      "locale": "it",
+      "keywords": "intervista,riunione,lezione,podcast,trascrivere,memo,sottofondo,alta qualità,audio,diario,note,voce",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nOra puoi scegliere tra 14 icone dell’app. Con Premium puoi esportare un’icona PNG in qualsiasi colore HEX da aggiungere manualmente alla schermata Home con Comandi Rapidi."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/fe1e2e5a-079e-479f-8a07-8d69ce2cc744"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "aca5cf8a-a10c-41ae-9b5c-eb73c2ced803",
+    "attributes": {
+      "description": "മീറ്റിംഗുകളും ക്ലാസുകളും ആശയങ്ങളും തൽക്ഷണം റെക്കോർഡ് ചെയ്യൂ — ആരംഭിക്കാൻ ഒരൊറ്റ ടാപ്പ് മതി. മറ്റ് ആപ്പുകളിലേക്ക് മാറിയാലും ബാക്ക്ഗ്രൗണ്ട് റെക്കോർഡിംഗ് തുടരും.\n\nഭാഷാ പഠനം മുതൽ അഭിമുഖങ്ങൾ വരെ, VoiLog ഉയർന്ന നിലവാരമുള്ള WAV അല്ലെങ്കിൽ AAC-ൽ റെക്കോർഡ് ചെയ്യുകയും പ്ലേലിസ്റ്റുകളിലൂടെ എല്ലാം ക്രമീകരിക്കുകയും ചെയ്യുന്നു.\n\n[റെക്കോർഡിംഗ്]\n・ഉയർന്ന നിലവാരമുള്ള WAV / AAC(M4A) റെക്കോർഡിംഗ്\n・വേവ്ഫോം എഡിറ്റർ — റെക്കോർഡിംഗുകൾ ദൃശ്യമായി കാണൂ\n・ബാക്ക്ഗ്രൗണ്ട് റെക്കോർഡിംഗ്\n・ഒറ്റ ടാപ്പിൽ റെക്കോർഡിംഗ് ആരംഭിക്കൂ\n\n[പ്ലേബാക്ക്]\n・ബാക്ക്ഗ്രൗണ്ട് പ്ലേബാക്ക്\n・A-B ലൂപ്പ് ആവർത്തനം (ഏത് ഭാഗവും ലൂപ്പ് ചെയ്യാം)\n・പ്ലേബാക്ക് വേഗത നിയന്ത്രണം (0.5x–2.0x)\n・10 സെ. / 60 സെ. മുന്നോട്ടും പിന്നോട്ടും സ്കിപ്പ്\n・ആവർത്തനം (ഒരു ട്രാക്ക് / എല്ലാം)\n・പ്ലേലിസ്റ്റ് സൃഷ്ടിക്കലും മാനേജ്മെന്റും\n・ഫയലുകളുടെ പേര് മാറ്റലും ക്രമം മാറ്റലും\n\n[മറ്റുള്ളവ]\n・iCloud സിങ്ക്\n・എളുപ്പത്തിലുള്ള ഫയൽ പങ്കിടൽ\n・ലളിതവും വൃത്തിയുള്ളതുമായ ഡിസൈൻ\n\n[ട്രാൻസ്ക്രിപ്ഷൻ — പുതിയത്]\n・AI അടിസ്ഥാനമാക്കിയുള്ള സംസാരം-ടെക്സ്റ്റ് പരിവർത്തനം (Gemini)\n・സൗജന്യമായി പരീക്ഷിക്കാം — ഒരു ചെറിയ പരസ്യം കണ്ടാൽ മതി\n・പ്രീമിയത്തിൽ പരിധിയില്ലാതെ\n\nബിസിനസ് മീറ്റിംഗുകൾ മുതൽ ഭാഷാ പഠനവും ദൈനംദിന വോയ്സ് മെമോകളും വരെ — ഇപ്പോൾ ഡൗൺലോഡ് ചെയ്ത് തടസ്സമില്ലാത്ത റെക്കോർഡിംഗ് അനുഭവിക്കൂ.",
+      "locale": "ml-IN",
+      "keywords": "ട്രാൻസ്ക്രിപ്ഷൻ,ഡിക്റ്റഫോൺ,ശബ്ദം,ഓഡിയോ,പോഡ്‌കാസ്റ്റ്,മിനിറ്റ്സ്,സെമിനാർ,പ്രഭാഷണം,ലെക്ചർ,ഇന്റർവ്യൂ",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nആപ്പ് ഐക്കൺ ഓപ്ഷനുകൾ 14 ആയി വർധിപ്പിച്ചു. Premium ഉപയോഗിച്ച് ഏത് HEX നിറത്തിലും PNG ഐക്കൺ എക്‌സ്‌പോർട്ട് ചെയ്ത് Shortcuts വഴി ഹോം സ്‌ക്രീനിലേക്ക് സ്വയം ചേർക്കാം."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/aca5cf8a-a10c-41ae-9b5c-eb73c2ced803"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "4efa2aa5-5c36-4a82-950f-2e355e32b24d",
+    "attributes": {
+      "description": "ਮੀਟਿੰਗਾਂ, ਲੈਕਚਰ ਅਤੇ ਅਚਾਨਕ ਆਏ ਖ਼ਿਆਲ — ਸਿਰਫ਼ ਇੱਕ ਟੈਪ ਨਾਲ ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ। ਦੂਜੀ ਐਪ ’ਤੇ ਜਾਣ ’ਤੇ ਵੀ ਬੈਕਗ੍ਰਾਊਂਡ ਰਿਕਾਰਡਿੰਗ ਚੱਲਦੀ ਰਹਿੰਦੀ ਹੈ।\n\nਭਾਸ਼ਾ ਸਿੱਖਣ ਤੋਂ ਲੈ ਕੇ ਇੰਟਰਵਿਊ ਤੱਕ — VoiLog ਉੱਚ ਗੁਣਵੱਤਾ ਵਾਲੇ WAV ਜਾਂ AAC ਵਿੱਚ ਰਿਕਾਰਡ ਕਰਦਾ ਹੈ ਅਤੇ ਪਲੇਲਿਸਟਾਂ ਨਾਲ ਸਭ ਕੁਝ ਵਿਵਸਥਿਤ ਰੱਖਦਾ ਹੈ।\n\n[ਰਿਕਾਰਡਿੰਗ]\n・ਉੱਚ ਗੁਣਵੱਤਾ ਵਾਲੀ WAV / AAC(M4A) ਰਿਕਾਰਡਿੰਗ\n・ਵੇਵਫ਼ਾਰਮ ਐਡੀਟਰ — ਆਪਣੀਆਂ ਰਿਕਾਰਡਿੰਗਾਂ ਦੇਖੋ\n・ਬੈਕਗ੍ਰਾਊਂਡ ਰਿਕਾਰਡਿੰਗ\n・ਇੱਕ ਟੈਪ ਨਾਲ ਰਿਕਾਰਡਿੰਗ ਸ਼ੁਰੂ ਕਰੋ\n\n[ਪਲੇਬੈਕ]\n・ਬੈਕਗ੍ਰਾਊਂਡ ਪਲੇਬੈਕ\n・A-B ਲੂਪ ਰਿਪੀਟ (ਕੋਈ ਵੀ ਹਿੱਸਾ ਵਾਰ-ਵਾਰ ਸੁਣੋ)\n・ਪਲੇਬੈਕ ਸਪੀਡ ਕੰਟਰੋਲ (0.5x–2.0x)\n・10 ਸਕਿੰਟ / 60 ਸਕਿੰਟ ਅੱਗੇ-ਪਿੱਛੇ ਸਕਿੱਪ\n・ਦੁਹਰਾਓ (ਇੱਕ ਟ੍ਰੈਕ / ਸਭ)\n・ਪਲੇਲਿਸਟ ਬਣਾਓ ਅਤੇ ਪ੍ਰਬੰਧਿਤ ਕਰੋ\n・ਫ਼ਾਈਲਾਂ ਦਾ ਨਾਮ ਅਤੇ ਕ੍ਰਮ ਬਦਲੋ\n\n[ਹੋਰ]\n・iCloud ਸਿੰਕ\n・ਆਸਾਨ ਫ਼ਾਈਲ ਸ਼ੇਅਰਿੰਗ\n・ਸੌਖਾ ਅਤੇ ਸਾਫ਼-ਸੁਥਰਾ ਡਿਜ਼ਾਈਨ\n\n[ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ — ਨਵਾਂ]\n・AI ਨਾਲ ਬੋਲੀ ਤੋਂ ਲਿਖਤ (Gemini)\n・ਮੁਫ਼ਤ ਵਰਤ ਕੇ ਦੇਖੋ — ਬੱਸ ਇੱਕ ਛੋਟਾ ਇਸ਼ਤਿਹਾਰ ਦੇਖੋ\n・ਪ੍ਰੀਮੀਅਮ ਨਾਲ ਅਸੀਮਤ\n\nਦਫ਼ਤਰੀ ਮੀਟਿੰਗਾਂ ਤੋਂ ਲੈ ਕੇ ਭਾਸ਼ਾ ਸਿੱਖਣ ਅਤੇ ਰੋਜ਼ਾਨਾ ਵੌਇਸ ਮੈਮੋ ਤੱਕ — ਹੁਣੇ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਬਿਨਾਂ ਝੰਜਟ ਰਿਕਾਰਡਿੰਗ ਦਾ ਅਨੁਭਵ ਲਓ।",
+      "locale": "pa-IN",
+      "keywords": "ਰਿਕਾਰਡਿੰਗ,ਆਡੀਓ,ਟ੍ਰਾਂਸਕ੍ਰਿਪਸ਼ਨ,ਮਿੰਟਸ,ਕਲਾਸ,ਸੈਮੀਨਾਰ,ਪੌਡਕਾਸਟ,ਨੋਟਸ,ਬੈਕਗ੍ਰਾਊਂਡ,ਸਟੀਰੀਓ,voice recorder",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nਐਪ ਆਈਕਨ ਦੇ ਵਿਕਲਪ ਹੁਣ 14 ਹਨ। Premium ਨਾਲ ਕਿਸੇ ਵੀ HEX ਰੰਗ ਵਿੱਚ PNG ਆਈਕਨ ਨਿਰਯਾਤ ਕਰਕੇ Shortcuts ਰਾਹੀਂ ਹੋਮ ਸਕ੍ਰੀਨ ਉੱਤੇ ਖੁਦ ਜੋੜ ਸਕਦੇ ਹੋ।"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/4efa2aa5-5c36-4a82-950f-2e355e32b24d"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "a54c46e9-b2be-4eec-b6df-d0450daa7f74",
+    "attributes": {
+      "description": "মিটিং, লেকচার আর হঠাৎ মাথায় আসা ভাবনা — মাত্র এক ট্যাপেই রেকর্ডিং শুরু। অন্য অ্যাপে গেলেও ব্যাকগ্রাউন্ড রেকর্ডিং চলতে থাকে।\n\nভাষা শেখা থেকে ইন্টারভিউ — VoiLog উচ্চমানের WAV বা AAC-তে রেকর্ড করে এবং প্লেলিস্টে সবকিছু গুছিয়ে রাখে।\n\n[রেকর্ডিং]\n・উচ্চমানের WAV / AAC(M4A) রেকর্ডিং\n・ওয়েভফর্ম এডিটর — রেকর্ডিং চোখে দেখুন\n・ব্যাকগ্রাউন্ড রেকর্ডিং\n・এক ট্যাপে রেকর্ডিং শুরু\n\n[প্লেব্যাক]\n・ব্যাকগ্রাউন্ড প্লেব্যাক\n・A-B লুপ রিপিট (যেকোনো অংশ বারবার শুনুন)\n・প্লেব্যাক স্পিড নিয়ন্ত্রণ (০.৫x–২.০x)\n・১০ সেকেন্ড / ৬০ সেকেন্ড আগে-পিছে স্কিপ\n・রিপিট (একটি ট্র্যাক / সব)\n・প্লেলিস্ট তৈরি ও পরিচালনা\n・ফাইলের নাম বদল ও ক্রম পরিবর্তন\n\n[অন্যান্য]\n・iCloud সিঙ্ক\n・সহজে ফাইল শেয়ার\n・সহজ ও পরিচ্ছন্ন ডিজাইন\n\n[ট্রান্সক্রিপশন — নতুন]\n・AI দিয়ে কথা থেকে লেখা (Gemini)\n・বিনামূল্যে ব্যবহার করে দেখুন — শুধু একটি ছোট বিজ্ঞাপন দেখুন\n・প্রিমিয়ামে সীমাহীন\n\nঅফিসের মিটিং থেকে ভাষা শেখা আর রোজকার ভয়েস মেমো — এখনই ডাউনলোড করুন, ঝামেলাহীন রেকর্ডিংয়ের অভিজ্ঞতা নিন।",
+      "locale": "bn-BD",
+      "keywords": "রেকর্ডিং,অডিও,ট্রান্সক্রিপশন,মিনিটস,ক্লাস,সেমিনার,পডকাস্ট,নোট,ব্যাকগ্রাউন্ড,স্টেরিও,voice recorder",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nঅ্যাপ আইকনের বিকল্প এখন 14টি। Premium-এর সাহায্যে যেকোনো HEX রঙে PNG আইকন এক্সপোর্ট করে Shortcuts দিয়ে হোম স্ক্রিনে নিজে যোগ করতে পারবেন।"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a54c46e9-b2be-4eec-b6df-d0450daa7f74"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c",
+    "attributes": {
+      "description": "Enregistrez vos réunions, vos cours et vos idées en un instant : un seul toucher suffit. L'enregistrement continue en arrière-plan, même quand vous changez d'appli.\n\nDe l'apprentissage des langues aux entrevues, VoiLog enregistre en WAV ou AAC haute qualité et garde tout bien classé dans des listes de lecture.\n\n[Enregistrement]\n• Enregistrement WAV / AAC (M4A) haute qualité\n• Éditeur de forme d'onde pour visualiser vos enregistrements\n• Enregistrement en arrière-plan\n• Lancez l'enregistrement d'un seul toucher\n\n[Lecture]\n• Lecture en arrière-plan\n• Boucle A-B (répétez n'importe quel passage)\n• Vitesse de lecture réglable (0,5x à 2,0x)\n• Avance et retour de 10 s / 60 s\n• Répétition (une piste / toutes)\n• Création et gestion de listes de lecture\n• Renommer et réordonner les fichiers\n\n[Autres]\n• Synchronisation iCloud\n• Partage de fichiers facile\n• Design simple et épuré\n\n[Transcription — Nouveau]\n• Transcription de la voix en texte par IA (Gemini)\n• Essai gratuit : il suffit de regarder une courte publicité\n• Illimitée avec Premium\n\nDes réunions de travail à l'apprentissage des langues en passant par vos mémos vocaux du quotidien : téléchargez l'appli maintenant et enregistrez sans tracas.",
+      "locale": "fr-CA",
+      "keywords": "enregistreur,dictaphone,transcription,dictée,audio,balado,podcast,procès-verbal,notes,conférence,son",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nChoisissez parmi 14 icônes d’app. Avec Premium, exportez une icône PNG dans la couleur HEX de votre choix pour l’ajouter manuellement à l’écran d’accueil avec Raccourcis."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/14f8fbeb-d4d8-42b5-89d4-0ac1638bbd3c"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "ab302945-69e1-457c-a751-0a4a1d7be83c",
+    "attributes": {
+      "description": "Rekam rapat, kuliah, dan ide seketika — cukup satu ketukan untuk mulai. Perekaman latar belakang terus berjalan meski Anda berpindah aplikasi.\n\nDari belajar bahasa hingga wawancara, VoiLog merekam dalam kualitas tinggi WAV atau AAC dan menjaga semua tetap terorganisir dengan daftar putar.\n\n[Perekaman]\n・Rekaman berkualitas tinggi WAV / AAC(M4A)\n・Editor bentuk gelombang — visualisasikan rekaman Anda\n・Perekaman latar belakang\n・Mulai merekam dengan satu ketukan\n\n[Pemutaran]\n・Pemutaran latar belakang\n・Loop A-B (ulangi bagian mana saja)\n・Kontrol kecepatan putar (0.5x–2.0x)\n・Lompat maju & mundur 10 dtk / 60 dtk\n・Ulangi (satu rekaman / semua)\n・Buat & kelola daftar putar\n・Ubah nama & urutkan ulang file\n\n[Lainnya]\n・Sinkronisasi iCloud\n・Berbagi file dengan mudah\n・Desain sederhana dan bersih\n\n[Transkripsi — Baru]\n・Ubah ucapan menjadi teks dengan AI (Gemini)\n・Coba gratis — cukup tonton iklan singkat\n・Tak terbatas dengan Premium\n\nDari rapat bisnis hingga belajar bahasa dan memo suara sehari-hari — unduh sekarang dan nikmati perekaman yang mudah tanpa repot.",
+      "locale": "id",
+      "keywords": "rekam,suara,memo,rapat,kuliah,podcast,dikte,latar belakang,wawancara,perekam",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://entaku19890818.hatenablog.com/entry/2023/01/29/163313",
+      "whatsNew": "1.17.6\nPilihan ikon aplikasi kini menjadi 14. Dengan Premium, Anda dapat mengekspor ikon PNG dalam warna HEX apa pun untuk ditambahkan secara manual ke Layar Utama menggunakan Pintasan."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/ab302945-69e1-457c-a751-0a4a1d7be83c"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "0f482a31-e701-4326-93de-6277dc98e905",
+    "attributes": {
+      "description": "मीटिंग, लेक्चर आणि अचानक सुचलेल्या कल्पना — फक्त एका टॅपने रेकॉर्डिंग सुरू. दुसऱ्या ॲपवर गेलात तरी बॅकग्राउंड रेकॉर्डिंग सुरूच राहते.\n\nभाषा शिकण्यापासून मुलाखतीपर्यंत — VoiLog उच्च गुणवत्तेच्या WAV किंवा AAC मध्ये रेकॉर्ड करते आणि प्लेलिस्टद्वारे सर्व काही व्यवस्थित ठेवते.\n\n[रेकॉर्डिंग]\n・उच्च गुणवत्तेचे WAV / AAC(M4A) रेकॉर्डिंग\n・वेव्हफॉर्म एडिटर — तुमचे रेकॉर्डिंग पाहा\n・बॅकग्राउंड रेकॉर्डिंग\n・एका टॅपने रेकॉर्डिंग सुरू करा\n\n[प्लेबॅक]\n・बॅकग्राउंड प्लेबॅक\n・A-B लूप रिपीट (कोणताही भाग पुन्हा पुन्हा ऐका)\n・प्लेबॅक स्पीड नियंत्रण (०.५x–२.०x)\n・१० सेकंद / ६० सेकंद पुढे-मागे स्किप\n・रिपीट (एक ट्रॅक / सर्व)\n・प्लेलिस्ट तयार करा आणि व्यवस्थापित करा\n・फाइलचे नाव आणि क्रम बदला\n\n[इतर]\n・iCloud सिंक\n・सोपे फाइल शेअरिंग\n・साधे आणि स्वच्छ डिझाइन\n\n[ट्रान्सक्रिप्शन — नवीन]\n・AI द्वारे बोलण्याचे मजकुरात रूपांतर (Gemini)\n・मोफत वापरून पाहा — फक्त एक छोटी जाहिरात पाहा\n・प्रीमियममध्ये अमर्यादित\n\nऑफिसच्या मीटिंगपासून भाषा शिकणे आणि रोजच्या व्हॉइस मेमोपर्यंत — आताच डाउनलोड करा आणि त्रासमुक्त रेकॉर्डिंगचा अनुभव घ्या.",
+      "locale": "mr-IN",
+      "keywords": "रेकॉर्डिंग,ऑडिओ,ट्रान्सक्रिप्शन,मिनिट्स,क्लास,सेमिनार,पॉडकास्ट,नोट्स,बॅकग्राउंड,voice recorder",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nअ‍ॅप आयकॉनचे पर्याय आता 14 झाले आहेत. Premium सह कोणत्याही HEX रंगात PNG आयकॉन एक्सपोर्ट करून Shortcuts द्वारे होम स्क्रीनवर स्वतः जोडता येतो."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/0f482a31-e701-4326-93de-6277dc98e905"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "e9b28cd2-2317-4fb8-93c1-37a08eb841b1",
+    "attributes": {
+      "description": "Fånga möten, föreläsningar och idéer direkt — ett tryck räcker för att börja. Bakgrundsinspelningen fortsätter även när du byter app.\n\nFrån språkinlärning till intervjuer: VoiLog spelar in i hög kvalitet (WAV eller AAC) och håller ordning på allt med spellistor.\n\n[Inspelning]\n・Inspelning i hög kvalitet: WAV / AAC (M4A)\n・Vågformsredigerare — se dina inspelningar visuellt\n・Bakgrundsinspelning\n・Starta inspelningen med ett enda tryck\n\n[Uppspelning]\n・Bakgrundsuppspelning\n・A-B-loop (upprepa valfritt avsnitt)\n・Uppspelningshastighet (0,5x–2,0x)\n・Hoppa 10 s / 60 s framåt och bakåt\n・Upprepa (en inspelning / alla)\n・Skapa och hantera spellistor\n・Byt namn på och ordna om filer\n\n[Övrigt]\n・iCloud-synkronisering\n・Enkel fildelning\n・Enkel och ren design\n\n[Transkription — Nytt]\n・Tal till text med AI (Gemini)\n・Prova gratis — titta bara på en kort annons\n・Obegränsat med Premium\n\nFrån affärsmöten till språkinlärning och vardagliga röstmemon — ladda ner nu och spela in utan krångel.",
+      "locale": "sv",
+      "keywords": "intervju,möte,föreläsning,anteckning,inspelning,diktafon,ljud,röst,transkription",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://entaku19890818.hatenablog.com/entry/2023/01/29/163313",
+      "whatsNew": "1.17.6\nNu finns 14 appikoner att välja mellan. Med Premium kan du exportera en PNG-ikon i valfri HEX-färg och manuellt lägga till den på hemskärmen med Genvägar."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e9b28cd2-2317-4fb8-93c1-37a08eb841b1"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "d4503e4d-780c-4e9d-94f0-ffdf5c849f1c",
+    "attributes": {
+      "description": "Grava reunions, classes i idees a l'instant: només cal un toc per començar. La gravació en segon pla continua encara que canviïs d'app.\n\nDe l'aprenentatge d'idiomes a les entrevistes, VoiLog grava en WAV o AAC d'alta qualitat i ho manté tot ordenat amb llistes.\n\n[Gravació]\n・Gravació en WAV / AAC (M4A) d'alta qualitat\n・Editor de forma d'ona: visualitza les teves gravacions\n・Gravació en segon pla\n・Comença a gravar amb un sol toc\n\n[Reproducció]\n・Reproducció en segon pla\n・Repetició A-B (repeteix qualsevol fragment)\n・Control de velocitat de reproducció (0,5x–2,0x)\n・Salts endavant i enrere de 10 s / 60 s\n・Repetició (una pista / totes)\n・Creació i gestió de llistes\n・Canvia el nom i l'ordre dels fitxers\n\n[Altres]\n・Sincronització amb l'iCloud\n・Comparteix fitxers fàcilment\n・Disseny senzill i net\n\n[Transcripció — Novetat]\n・Transcripció de veu a text amb IA (Gemini)\n・Prova-la gratis: només cal mirar un anunci breu\n・Il·limitada amb Premium\n\nDe les reunions de feina a l'aprenentatge d'idiomes i les notes de veu del dia a dia: descarrega-la ara i grava sense complicacions.",
+      "locale": "ca",
+      "keywords": "transcripció,dictàfon,enregistrament,gravar,àudio,actes,pòdcast,segon pla,conferència,diari,micròfon",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nAra pots triar entre 14 icones de l’app. Amb Premium pots exportar una icona PNG amb qualsevol color HEX per afegir-la manualment a la pantalla d’inici amb Dreceres."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d4503e4d-780c-4e9d-94f0-ffdf5c849f1c"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "cc6dc87c-735a-440c-9210-efc202a76c24",
+    "attributes": {
+      "description": "Enregistrez réunions, cours et idées en un instant : un seul toucher suffit. L'enregistrement continue en arrière-plan, même lorsque vous changez d'app.\n\nDe l'apprentissage des langues aux interviews, VoiLog enregistre en WAV ou AAC haute qualité et garde tout bien rangé grâce aux listes de lecture.\n\n[Enregistrement]\n・Enregistrement haute qualité en WAV / AAC (M4A)\n・Éditeur de forme d'onde : visualisez, rognez et divisez vos enregistrements\n・Enregistrement en arrière-plan\n・Démarrage de l'enregistrement en un toucher\n\n[Lecture]\n・Lecture en arrière-plan\n・Boucle A-B (répéter n'importe quel passage)\n・Vitesse de lecture réglable (0,5x–2,0x)\n・Saut avant/arrière de 10 s / 60 s\n・Répétition (un morceau / tous)\n・Création et gestion de listes de lecture\n・Renommer et réorganiser les fichiers\n\n[Autres]\n・Synchronisation iCloud\n・Partage de fichiers facile\n・Design simple et épuré\n\n[Transcription — Nouveau]\n・Transcription de la voix en texte par IA (Gemini)\n・Essai gratuit : il suffit de regarder une courte publicité\n・Illimitée avec Premium\n\nDes réunions professionnelles à l'apprentissage des langues en passant par les mémos vocaux du quotidien : téléchargez l'app et enregistrez en toute simplicité.",
+      "locale": "fr-FR",
+      "keywords": "entretien,réunion,conférence,podcast,transcrire,mémo,arrière-plan,haute qualité,audio,journal,notes",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nChoisissez parmi 14 icônes d’app. Avec Premium, exportez une icône PNG dans la couleur HEX de votre choix pour l’ajouter manuellement à l’écran d’accueil avec Raccourcis."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cc6dc87c-735a-440c-9210-efc202a76c24"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "c7b372ad-8e32-4bb9-a101-13845ff56bdf",
+    "attributes": {
+      "description": "Tallenna kokoukset, luennot ja ideat heti – yksi napautus riittää. Taustaäänitys jatkuu, vaikka vaihtaisit toiseen appiin.\n\nKielenopiskelusta haastatteluihin: VoiLog äänittää laadukkaana WAV- tai AAC-äänenä ja pitää kaiken järjestyksessä soittolistojen avulla.\n\n[Äänitys]\n• Laadukas WAV / AAC (M4A) -äänitys\n• Aaltomuotoeditori – näe äänitteesi visuaalisesti\n• Äänitys taustalla\n• Aloita äänitys yhdellä napautuksella\n\n[Toisto]\n• Toisto taustalla\n• A–B-silmukka (toista mitä tahansa jaksoa)\n• Toistonopeuden säätö (0,5x–2,0x)\n• Siirry 10 s / 60 s eteen- ja taaksepäin\n• Uudelleentoisto (yksi / kaikki)\n• Soittolistojen luonti ja hallinta\n• Tiedostojen nimeäminen ja järjestäminen\n\n[Muut]\n• iCloud-synkronointi\n• Helppo tiedostojen jakaminen\n• Yksinkertainen ja selkeä ulkoasu\n\n[Litterointi – uutta]\n• Tekoälyllä toimiva puheen muunto tekstiksi (Gemini)\n• Kokeile ilmaiseksi – katso vain lyhyt mainos\n• Rajattomasti Premiumilla\n\nTyökokouksista kielenopiskeluun ja arjen äänimuistioihin – lataa nyt ja nauti vaivattomasta äänittämisestä.",
+      "locale": "fi",
+      "keywords": "nauhuri,sanelin,nauhoitus,äänitys,litterointi,muistiinpanot,pöytäkirja,podcast,tekoäly,sanelu,puhe",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nSovelluskuvakkeita on nyt 14. Premiumilla voit viedä PNG-kuvakkeen missä tahansa HEX-värissä ja lisätä sen käsin Koti-valikkoon Pikakomentojen avulla."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c7b372ad-8e32-4bb9-a101-13845ff56bdf"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "dbca5e74-cbaf-4918-9b8b-f975a97cbbdb",
+    "attributes": {
+      "description": "ಸಭೆ, ಉಪನ್ಯಾಸ ಮತ್ತು ಆಲೋಚನೆಗಳನ್ನು ತಕ್ಷಣ ರೆಕಾರ್ಡ್ ಮಾಡಿ — ಆರಂಭಿಸಲು ಒಂದೇ ಟ್ಯಾಪ್ ಸಾಕು. ಬೇರೆ ಆ್ಯಪ್‌ಗೆ ಹೋದರೂ ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್ ರೆಕಾರ್ಡಿಂಗ್ ಮುಂದುವರಿಯುತ್ತದೆ.\n\nಭಾಷಾ ಕಲಿಕೆಯಿಂದ ಸಂದರ್ಶನಗಳವರೆಗೆ, VoiLog ಉತ್ತಮ ಗುಣಮಟ್ಟದ WAV ಅಥವಾ AAC ನಲ್ಲಿ ರೆಕಾರ್ಡ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಪ್ಲೇಲಿಸ್ಟ್‌ಗಳ ಮೂಲಕ ಎಲ್ಲವನ್ನೂ ಅಚ್ಚುಕಟ್ಟಾಗಿ ಇಡುತ್ತದೆ.\n\n[ರೆಕಾರ್ಡಿಂಗ್]\n・ಉತ್ತಮ ಗುಣಮಟ್ಟದ WAV / AAC(M4A) ರೆಕಾರ್ಡಿಂಗ್\n・ವೇವ್‌ಫಾರ್ಮ್ ಎಡಿಟರ್ — ನಿಮ್ಮ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳನ್ನು ದೃಶ್ಯರೂಪದಲ್ಲಿ ನೋಡಿ\n・ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್ ರೆಕಾರ್ಡಿಂಗ್\n・ಒಂದೇ ಟ್ಯಾಪ್‌ನಲ್ಲಿ ರೆಕಾರ್ಡಿಂಗ್ ಆರಂಭ\n\n[ಪ್ಲೇಬ್ಯಾಕ್]\n・ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್ ಪ್ಲೇಬ್ಯಾಕ್\n・A-B ಲೂಪ್ ಪುನರಾವರ್ತನೆ (ಯಾವುದೇ ಭಾಗವನ್ನು ಲೂಪ್ ಮಾಡಿ)\n・ಪ್ಲೇಬ್ಯಾಕ್ ವೇಗ ನಿಯಂತ್ರಣ (0.5x–2.0x)\n・10 ಸೆ / 60 ಸೆ ಮುಂದೆ ಮತ್ತು ಹಿಂದೆ ಸ್ಕಿಪ್\n・ಪುನರಾವರ್ತನೆ (ಒಂದು / ಎಲ್ಲವೂ)\n・ಪ್ಲೇಲಿಸ್ಟ್ ರಚನೆ ಮತ್ತು ನಿರ್ವಹಣೆ\n・ಫೈಲ್‌ಗಳ ಹೆಸರು ಬದಲಾವಣೆ ಮತ್ತು ಕ್ರಮ ಬದಲಾವಣೆ\n\n[ಇತರೆ]\n・iCloud ಸಿಂಕ್\n・ಸುಲಭ ಫೈಲ್ ಹಂಚಿಕೆ\n・ಸರಳ ಮತ್ತು ಸ್ವಚ್ಛ ವಿನ್ಯಾಸ\n\n[ಪ್ರತಿಲೇಖನ — ಹೊಸದು]\n・AI ಆಧಾರಿತ ಧ್ವನಿಯಿಂದ ಪಠ್ಯ (Gemini)\n・ಉಚಿತವಾಗಿ ಪ್ರಯತ್ನಿಸಿ — ಚಿಕ್ಕ ಜಾಹೀರಾತು ನೋಡಿದರೆ ಸಾಕು\n・ಪ್ರೀಮಿಯಂನೊಂದಿಗೆ ಅನಿಯಮಿತ\n\nವ್ಯಾಪಾರ ಸಭೆಗಳಿಂದ ಭಾಷಾ ಕಲಿಕೆ ಮತ್ತು ದೈನಂದಿನ ವಾಯ್ಸ್ ಮೆಮೊಗಳವರೆಗೆ — ಈಗಲೇ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ತೊಂದರೆರಹಿತ ರೆಕಾರ್ಡಿಂಗ್ ಅನುಭವಿಸಿ.",
+      "locale": "kn-IN",
+      "keywords": "ಧ್ವನಿಮುದ್ರಣ,ಆಡಿಯೋ,ಪ್ರತಿಲೇಖನ,ನಡಾವಳಿ,ಟಿಪ್ಪಣಿ,ಪಾಡ್‌ಕಾಸ್ಟ್,ತರಗತಿ,ಡಿಕ್ಟಾಫೋನ್,ಧ್ವನಿ,ಮೀಟಿಂಗ್,ಸೆಮಿನಾರ್",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nಅಪ್ಲಿಕೇಶನ್ ಐಕಾನ್ ಆಯ್ಕೆಗಳನ್ನು 14ಕ್ಕೆ ಹೆಚ್ಚಿಸಲಾಗಿದೆ. Premium ಮೂಲಕ ಯಾವುದೇ HEX ಬಣ್ಣದಲ್ಲಿ PNG ಐಕಾನ್ ರಫ್ತು ಮಾಡಿ, Shortcuts ಬಳಸಿ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗೆ ನೀವೇ ಸೇರಿಸಬಹುದು."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/dbca5e74-cbaf-4918-9b8b-f975a97cbbdb"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "d30bca57-284d-4148-bb07-78fb1023ea0c",
+    "attributes": {
+      "description": "להקליט פגישות, הרצאות ורעיונות ברגע – הקשה אחת ומתחילים. ההקלטה ברקע ממשיכה גם כשעוברים לאפליקציה אחרת.\n\nמלימוד שפות ועד ראיונות – VoiLog מקליטה באיכות WAV או AAC גבוהה ושומרת על הכול מסודר בפלייליסטים.\n\n[הקלטה]\n• הקלטה באיכות גבוהה ב-WAV / AAC (M4A)\n• עורך צורת גל – הצגה חזותית של ההקלטות\n• הקלטה ברקע\n• התחלת הקלטה בהקשה אחת\n\n[ניגון]\n• ניגון ברקע\n• חזרה A-B (לולאה על כל קטע)\n• שליטה במהירות הניגון (0.5x–2.0x)\n• דילוג 10 / 60 שניות קדימה ואחורה\n• חזרה (פריט אחד / הכול)\n• יצירה וניהול של פלייליסטים\n• שינוי שם וסדר של קבצים\n\n[עוד]\n• סנכרון iCloud\n• שיתוף קבצים בקלות\n• עיצוב פשוט ונקי\n\n[תמלול – חדש]\n• המרת דיבור לטקסט באמצעות AI (Gemini)\n• אפשר לנסות בחינם – רק לצפות בפרסומת קצרה\n• ללא הגבלה עם פרימיום\n\nמפגישות עבודה ועד לימוד שפות ותזכירים קוליים יומיומיים – להוריד עכשיו וליהנות מהקלטה פשוטה ונוחה.",
+      "locale": "he",
+      "keywords": "רשמקול,תמלול,הקלטה,הכתבה,דיבור לטקסט,פרוטוקול,סיכום,שיעור,סמינר,פודקאסט,אודיו,שמע,הערות,יומן,סטריאו",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nמבחר סמלי האפליקציה הורחב ל-14. עם Premium אפשר לייצא סמל PNG בכל צבע HEX ולהוסיף אותו ידנית למסך הבית באמצעות קיצורים."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d30bca57-284d-4148-bb07-78fb1023ea0c"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "397b1651-3750-46e9-85ea-037cbcef5a95",
+    "attributes": {
+      "description": "Καταγράψτε συσκέψεις, διαλέξεις και ιδέες αμέσως — ένα άγγιγμα αρκεί. Η ηχογράφηση συνεχίζεται στο παρασκήνιο ακόμα κι όταν αλλάζετε εφαρμογή.\n\nΑπό την εκμάθηση γλωσσών μέχρι τις συνεντεύξεις, το VoiLog ηχογραφεί σε WAV ή AAC υψηλής ποιότητας και κρατά τα πάντα οργανωμένα σε λίστες αναπαραγωγής.\n\n[Ηχογράφηση]\n• Ηχογράφηση WAV / AAC (M4A) υψηλής ποιότητας\n• Επεξεργασία κυματομορφής — δείτε τις ηχογραφήσεις σας\n• Ηχογράφηση στο παρασκήνιο\n• Έναρξη ηχογράφησης με ένα άγγιγμα\n\n[Αναπαραγωγή]\n• Αναπαραγωγή στο παρασκήνιο\n• Επανάληψη A-B (επανάληψη οποιουδήποτε τμήματος)\n• Ρύθμιση ταχύτητας αναπαραγωγής (0,5x–2,0x)\n• Μετάβαση 10 / 60 δευτ. εμπρός και πίσω\n• Επανάληψη (ενός / όλων)\n• Δημιουργία και διαχείριση λιστών αναπαραγωγής\n• Μετονομασία και αλλαγή σειράς αρχείων\n\n[Άλλα]\n• Συγχρονισμός iCloud\n• Εύκολη κοινοποίηση αρχείων\n• Απλή και καθαρή σχεδίαση\n\n[Απομαγνητοφώνηση — Νέο]\n• Μετατροπή ομιλίας σε κείμενο με AI (Gemini)\n• Δωρεάν δοκιμή — απλώς δείτε μια σύντομη διαφήμιση\n• Απεριόριστη με το Premium\n\nΑπό επαγγελματικές συσκέψεις μέχρι εκμάθηση γλωσσών και καθημερινές φωνητικές σημειώσεις — κατεβάστε το τώρα και ηχογραφήστε χωρίς κόπο.",
+      "locale": "el",
+      "keywords": "απομαγνητοφώνηση,υπαγόρευση,μαγνητόφωνο,πρακτικά,σημειώσεις,μάθημα,podcast,μεταγραφή,ήχος,κείμενο",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nΟι επιλογές εικονιδίων της εφαρμογής αυξήθηκαν σε 14. Με το Premium μπορείτε να εξάγετε εικονίδιο PNG σε οποιοδήποτε χρώμα HEX και να το προσθέσετε χειροκίνητα στην οθόνη Αφετηρίας με τις Συντομεύσεις."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/397b1651-3750-46e9-85ea-037cbcef5a95"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "9ad3a820-8b63-488a-a25c-46cb5056ff30",
+    "attributes": {
+      "description": "میٹنگز، لیکچرز اور خیالات فوراً ریکارڈ کریں — شروع کرنے کے لیے صرف ایک ٹیپ۔ دوسری ایپس پر جانے کے بعد بھی بیک گراؤنڈ ریکارڈنگ جاری رہتی ہے۔\n\nزبان سیکھنے سے لے کر انٹرویوز تک، VoiLog اعلیٰ معیار کے WAV یا AAC میں ریکارڈ کرتا ہے اور پلے لسٹس کے ذریعے سب کچھ منظم رکھتا ہے۔\n\n[ریکارڈنگ]\n・اعلیٰ معیار کی WAV / AAC(M4A) ریکارڈنگ\n・ویوفارم ایڈیٹر — اپنی ریکارڈنگز کو بصری شکل میں دیکھیں\n・بیک گراؤنڈ ریکارڈنگ\n・ایک ٹیپ سے ریکارڈنگ شروع کریں\n\n[پلے بیک]\n・بیک گراؤنڈ پلے بیک\n・A-B لوپ ریپیٹ (کسی بھی حصے کو بار بار چلائیں)\n・پلے بیک کی رفتار کا کنٹرول (0.5x–2.0x)\n・10 سیکنڈ / 60 سیکنڈ آگے اور پیچھے اسکپ\n・ریپیٹ (ایک ٹریک / تمام)\n・پلے لسٹ بنائیں اور منظم کریں\n・فائلوں کا نام تبدیل کریں اور ترتیب بدلیں\n\n[دیگر]\n・iCloud سنک\n・فائلیں آسانی سے شیئر کریں\n・سادہ اور صاف ڈیزائن\n\n[ٹرانسکرپشن — نیا]\n・AI سے آواز کو متن میں تبدیل کریں (Gemini)\n・مفت آزمائیں — بس ایک مختصر اشتہار دیکھیں\n・پریمیم کے ساتھ لامحدود\n\nکاروباری میٹنگز سے لے کر زبان سیکھنے اور روزمرہ وائس میمو تک — ابھی ڈاؤن لوڈ کریں اور آسان ریکارڈنگ کا تجربہ کریں۔",
+      "locale": "ur-PK",
+      "keywords": "ریکارڈنگ,آواز,ٹرانسکرپشن,ڈکٹیشن,بیک گراؤنڈ,پوڈکاسٹ,منٹس,سیمینار,کلاس,اسٹیریو,آڈیو,نوٹس,ڈائری,تقریر",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nایپ آئیکن کے اختیارات اب 14 ہیں۔ Premium کے ساتھ کسی بھی HEX رنگ میں PNG آئیکن ایکسپورٹ کر کے Shortcuts کے ذریعے ہوم اسکرین پر خود شامل کر سکتے ہیں۔"
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/9ad3a820-8b63-488a-a25c-46cb5056ff30"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "a1d40197-08d5-4cd4-972b-572e929fd569",
+    "attributes": {
+      "description": "கூட்டங்கள், வகுப்புகள், யோசனைகளை உடனே பதிவுசெய்யுங்கள் — ஒரே தட்டலில் தொடங்கும். வேறு ஆப்புக்கு மாறினாலும் பின்னணிப் பதிவு தொடர்ந்து நடக்கும்.\n\nமொழி கற்றல் முதல் நேர்காணல்கள் வரை, VoiLog உயர்தர WAV அல்லது AAC-இல் பதிவுசெய்து, பிளேலிஸ்ட்கள் மூலம் அனைத்தையும் ஒழுங்காக வைக்கிறது.\n\n[பதிவு]\n・உயர்தர WAV / AAC(M4A) பதிவு\n・அலைவடிவ எடிட்டர் — உங்கள் ரெக்கார்டிங்குகளைக் காட்சியாகப் பாருங்கள்\n・பின்னணிப் பதிவு\n・ஒரே தட்டலில் பதிவைத் தொடங்குங்கள்\n\n[பிளேபேக்]\n・பின்னணியில் இயக்குதல்\n・A-B லூப் (எந்தப் பகுதியையும் மீண்டும் மீண்டும் கேட்கலாம்)\n・இயக்க வேகக் கட்டுப்பாடு (0.5x–2.0x)\n・10வி / 60வி முன்னும் பின்னும் தாவுதல்\n・மீண்டும் இயக்குதல் (ஒன்று / அனைத்தும்)\n・பிளேலிஸ்ட் உருவாக்கம் & நிர்வாகம்\n・கோப்புகளுக்குப் பெயர் மாற்றம் & வரிசை மாற்றம்\n\n[மற்றவை]\n・iCloud ஒத்திசைவு\n・எளிதான கோப்புப் பகிர்வு\n・எளிமையான, நேர்த்தியான வடிவமைப்பு\n\n[உரையாக்கம் — புதியது]\n・AI மூலம் பேச்சிலிருந்து உரை (Gemini)\n・இலவசமாக முயலுங்கள் — ஒரு சிறிய விளம்பரத்தைப் பார்த்தால் போதும்\n・பிரீமியத்தில் வரம்பின்றி\n\nஅலுவலகக் கூட்டங்கள் முதல் மொழி கற்றல், அன்றாடக் குரல் மெமோக்கள் வரை — இப்போதே பதிவிறக்கி, சிரமமில்லாத பதிவை அனுபவியுங்கள்.",
+      "locale": "ta-IN",
+      "keywords": "ரெக்கார்டிங்,ஒலிப்பதிவு,டிக்டாஃபோன்,உரையாக்கம்,டிரான்ஸ்கிரிப்ஷன்,பாட்காஸ்ட்,ஆடியோ,சொற்பொழிவு,நோட்ஸ்",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nசெயலி ஐகான் தேர்வுகள் 14 ஆக அதிகரிக்கப்பட்டுள்ளன. Premium மூலம் எந்த HEX நிறத்திலும் PNG ஐகானை ஏற்றுமதி செய்து, Shortcuts வழியாக முகப்புத் திரையில் கைமுறையாகச் சேர்க்கலாம்."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/a1d40197-08d5-4cd4-972b-572e929fd569"
+    }
+  },
+  {
+    "type": "appStoreVersionLocalizations",
+    "id": "c97b98c6-f36e-458d-b83f-92c27c1217a6",
+    "attributes": {
+      "description": "Capture meetings, lectures, and ideas instantly — just one tap to start. Background recording keeps going even when you switch apps.\n\nFrom language learning to interviews, VoiLog records in high-quality WAV or AAC and keeps everything organised with playlists.\n\n[Recording]\n・High-quality WAV / AAC (M4A) recording\n・Waveform editor — visualise, trim and split your recordings\n・Background recording\n・Start recording with a single tap\n\n[Playback]\n・Background playback\n・A-B loop repeat (loop any section)\n・Playback speed control (0.5x–2.0x)\n・10s / 60s skip forward & back\n・Repeat (one track / all)\n・Playlist creation & management\n・Rename & reorder files\n\n[Other]\n・iCloud sync\n・Easy file sharing\n・Simple and clean design\n\n[Transcription — New]\n・AI-powered speech-to-text (Gemini)\n・Free to try — just watch a short ad\n・Unlimited with Premium\n\nFrom business meetings to language learning and everyday voice memos — download now and experience hassle-free recording.",
+      "locale": "en-AU",
+      "keywords": "transcribe,dictation,background,long,podcast,minutes,seminar,stereo,audio,notes,journal,speech",
+      "marketingUrl": "https://voilog.web.app",
+      "promotionalText": null,
+      "supportUrl": "https://voilog.web.app/support.html",
+      "whatsNew": "1.17.6\nExpanded app icons to 14 choices. Premium users can now export an icon PNG in any HEX color for manual use with Shortcuts on the Home Screen."
+    },
+    "relationships": {
+      "appScreenshotSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/relationships/appScreenshotSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/appScreenshotSets"
+        }
+      },
+      "appPreviewSets": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/relationships/appPreviewSets",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/appPreviewSets"
+        }
+      },
+      "searchKeywords": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/relationships/searchKeywords",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/searchKeywords"
+        }
+      },
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/c97b98c6-f36e-458d-b83f-92c27c1217a6"
+    }
+  }
+]

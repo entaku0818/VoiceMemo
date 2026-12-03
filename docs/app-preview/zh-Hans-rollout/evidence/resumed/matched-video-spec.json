@@ -1,0 +1,37 @@
+{
+  "specId": "a7adff12-330a-5fa5-97d4-c5c7953edb0c",
+  "shortName": "v886x1920f23~30t15~30u1",
+  "dimensions": {
+    "minWidth": 886,
+    "maxWidth": 886,
+    "minHeight": 1920,
+    "maxHeight": 1920
+  },
+  "aspectRatio": "6:13",
+  "compatiblePlacementTypes": [
+    "APP_PREVIEW"
+  ],
+  "frameRates": [
+    {
+      "minFps": 23,
+      "maxFps": 30
+    }
+  ],
+  "duration": {
+    "min": "PT5S",
+    "max": "PT30S"
+  },
+  "audioRequired": true,
+  "fileExtensions": [
+    ".mp4",
+    ".m4v",
+    ".mov"
+  ],
+  "maxFileSize": 524288000,
+  "mimeTypes": [
+    "video/quicktime",
+    "video/mp4",
+    "video/x-m4v"
+  ],
+  "universalAsset": false
+}

@@ -1,0 +1,21 @@
+{
+  "data": {
+    "type": "appAssetLibraryPlacements",
+    "id": "ab800018-0107-80d9-8f36-47f5c14c9725",
+    "attributes": {
+      "mediaType": "VIDEO",
+      "placementType": "APP_PREVIEW",
+      "placementGroup": "IPHONE_DYNAMIC_ISLAND_LARGE_PROFILE",
+      "createdDate": "2026-12-03T14:17:07.833399Z",
+      "lastModifiedDate": "2026-12-03T14:17:07.833399Z",
+      "state": "ACTIVE",
+      "stateDetails": null
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryPlacements/ab800018-0107-80d9-8f36-47f5c14c9725"
+    }
+  },
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryPlacements"
+  }
+}

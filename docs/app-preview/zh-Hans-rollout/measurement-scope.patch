@@ -1,0 +1,14 @@
+--- a/orchestration/results/2026-11-25-voicememo-first-recording.sql
++++ b/orchestration/results/2026-11-25-voicememo-first-recording.sql
+@@ -27,6 +27,11 @@
+     AND REGEXP_CONTAINS(_TABLE_SUFFIX, r'^[0-9]{8}$')
+     AND platform = 'IOS'
+     AND stream_id = '4133035803'
++    AND app_info.id = 'com.entaku.VoiLog'
++    AND NOT EXISTS (
++      SELECT 1 FROM UNNEST(event_params) AS p
++      WHERE p.key IN ('debug_mode', 'firebase_debug') AND p.value.int_value = 1
++    )
+     AND event_name IN ('first_open', 'recording_saved')
+ ),
+ release_first_opens AS (
