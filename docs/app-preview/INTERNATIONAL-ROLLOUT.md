@@ -16,7 +16,7 @@
 - 署名archive/export成功。IPA `/tmp/voilog-international-release/export/VoiLog.ipa`、32,247,078 bytes、SHA256 `64e9371ed153bd9f37aeae6642f052cd746c4dcedd919994cc6d23c85f8d5d6e`。ビルド・生ログはcommitせず、[検証要約](zh-Hans-rollout/evidence/resumed/archive-validation.json)と[配信対象差分](zh-Hans-rollout/evidence/resumed/release-scope.json)を保存。
 - IPA upload成功: 2026-12-03 23:31:09 JST、Delivery UUID `19f8a2ea-50ff-47e7-8dba-934d82a09c4f`。[受領証跡](zh-Hans-rollout/evidence/resumed/upload-receipt.json)。Apple側のビルドはVALID。Fastlaneでbuild36を選択し、23:37:43 JSTに審査提出成功。版・動画ともWAITING_FOR_REVIEW、releaseType=MANUALをAPIで再確認。[提出受領](zh-Hans-rollout/evidence/resumed/fastlane-submission-receipt.json)、[版の読戻し](zh-Hans-rollout/evidence/resumed/review-version-readback.json)。
 - 新規版の全50言語について既存素材と順序が一致。追加はzh-Hans動画1本のみ、placement `ab800018-0107-80d9-8f36-47f5c14c9725`。日本語PPOはPREPARE_FOR_SUBMISSIONで不変。[全言語比較](zh-Hans-rollout/evidence/resumed/placement-validation.json)。
-- ソースSHAの[iOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/47127208129)はqueued。self-hosted runner `entaku-mac-VoiceMemo` がofflineのため、CI完了は未確認。ローカル成功と区別する。[CI記録](zh-Hans-rollout/evidence/resumed/main-ci.json)。
+- ソースSHAの[iOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/47127208129)はキュー待ちの後、後続報告pushによりワークフローの `cancel-in-progress` でcancelled（CIテスト未実行）。self-hosted runner `entaku-mac-VoiceMemo` はoffline。最新mainのCI結果も未確認で、ローカル成功と区別する。[CI記録](zh-Hans-rollout/evidence/resumed/main-ci.json)。
 
 ### 追加提出チェック: App Privacyの申告不足を確認、完了判定を保留
 

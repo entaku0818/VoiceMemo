@@ -2,8 +2,8 @@
   "head_sha": "b4edbf9997e0f1124b1edc0f418f475d834b92be",
   "run_id": 47127208129,
   "url": "https://github.com/entaku0818/VoiceMemo/actions/runs/47127208129",
-  "status": "queued",
-  "conclusion": null,
+  "status": "completed",
+  "conclusion": "cancelled",
   "runner": {
     "name": "entaku-mac-VoiceMemo",
     "status": "offline",
@@ -15,5 +15,7 @@
     "real UI capture test",
     "video full playback/full decode",
     "signed iOS archive/export"
-  ]
+  ],
+  "reason": "Later documentation push triggered concurrency cancel-in-progress while source run was queued; no CI tests executed.",
+  "latest_main_result": "not verified; self-hosted runner offline"
 }
