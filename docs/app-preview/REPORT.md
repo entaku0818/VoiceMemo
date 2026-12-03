@@ -66,6 +66,8 @@
 
 ## Git反映
 
-mainの最新化は着手時に完了（Already up to date）。完成物・手順・報告書・撮影テストを通常コミットし、origin/mainへの反映結果を最終追記する。PR・リリースタグは作成しない。
+mainの最新化は着手時に完了（Already up to date）。成果物コミット `8f9a51c83e0db24f9f2b63fd9d8c56feca3b47ae` を `origin/main` へ通常pushし、`git ls-remote origin refs/heads/main` のSHA一致を確認。PR・リリースタグは作成していない。
+
+当該成果物コミットの [iOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/47040847958) は確認時点で `queued`。ローカルの撮影ビルド・操作テスト・完成動画検証は成功。CIの完了結果は未確認として区別する。Git反映結果のこの追記は別のドキュメントコミットとして保存する。
 
 完成MP4 SHA-256: `ccc1c681d8fdd09c549277076777eff039b9f2efcaa50b621c32d134d45a2a33`。ファイルサイズ: 28493416 bytes。

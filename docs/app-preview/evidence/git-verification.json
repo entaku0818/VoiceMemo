@@ -1,0 +1,10 @@
+{
+  "asset_commit": "8f9a51c83e0db24f9f2b63fd9d8c56feca3b47ae",
+  "repository": "entaku0818/VoiceMemo",
+  "remote": "origin",
+  "ref": "refs/heads/main",
+  "verified_remote_sha": "8f9a51c83e0db24f9f2b63fd9d8c56feca3b47ae",
+  "ci_run": "https://github.com/entaku0818/VoiceMemo/actions/runs/47040847958",
+  "ci_status_at_check": "queued",
+  "existing_untracked_preserved": "scripts/__pycache__/"
+}
