@@ -1,0 +1,9 @@
+{
+  "status": "USER_SIGN_IN_REQUIRED",
+  "observed_url": "https://appstoreconnect.apple.com/login?targetUrl=%2Fapps%2F6443528409%2Fdistribution&authResult=FAILED",
+  "observed_ui": "Apple Account sign-in; password field empty",
+  "browser": "Google Chrome native CUA fallback; extension host unavailable",
+  "user_requested_to_sign_in": true,
+  "credentials_or_2fa_bypassed": false,
+  "review_state_ui_verified": false
+}

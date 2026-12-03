@@ -1,0 +1,222 @@
+{
+  "api_waiting_or_in_review": true,
+  "manual_release": true,
+  "selected_build": "36",
+  "metadata_checks": [
+    {
+      "locale": "te-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "en-AU",
+      "changed_attributes": []
+    },
+    {
+      "locale": "el",
+      "changed_attributes": []
+    },
+    {
+      "locale": "sl-SI",
+      "changed_attributes": []
+    },
+    {
+      "locale": "id",
+      "changed_attributes": []
+    },
+    {
+      "locale": "pt-PT",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ja",
+      "changed_attributes": [
+        "whatsNew"
+      ]
+    },
+    {
+      "locale": "uk",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ta-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "no",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ro",
+      "changed_attributes": []
+    },
+    {
+      "locale": "da",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ru",
+      "changed_attributes": []
+    },
+    {
+      "locale": "zh-Hans",
+      "changed_attributes": [
+        "whatsNew"
+      ]
+    },
+    {
+      "locale": "ur-PK",
+      "changed_attributes": []
+    },
+    {
+      "locale": "es-MX",
+      "changed_attributes": []
+    },
+    {
+      "locale": "zh-Hant",
+      "changed_attributes": []
+    },
+    {
+      "locale": "sk",
+      "changed_attributes": []
+    },
+    {
+      "locale": "hu",
+      "changed_attributes": []
+    },
+    {
+      "locale": "or-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "hi",
+      "changed_attributes": []
+    },
+    {
+      "locale": "cs",
+      "changed_attributes": []
+    },
+    {
+      "locale": "mr-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "fi",
+      "changed_attributes": []
+    },
+    {
+      "locale": "en-CA",
+      "changed_attributes": []
+    },
+    {
+      "locale": "pl",
+      "changed_attributes": []
+    },
+    {
+      "locale": "gu-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "vi",
+      "changed_attributes": []
+    },
+    {
+      "locale": "de-DE",
+      "changed_attributes": []
+    },
+    {
+      "locale": "th",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ar-SA",
+      "changed_attributes": []
+    },
+    {
+      "locale": "it",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ml-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "he",
+      "changed_attributes": []
+    },
+    {
+      "locale": "pa-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "tr",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ko",
+      "changed_attributes": []
+    },
+    {
+      "locale": "nl-NL",
+      "changed_attributes": []
+    },
+    {
+      "locale": "sv",
+      "changed_attributes": []
+    },
+    {
+      "locale": "en-GB",
+      "changed_attributes": []
+    },
+    {
+      "locale": "en-US",
+      "changed_attributes": [
+        "whatsNew"
+      ]
+    },
+    {
+      "locale": "ms",
+      "changed_attributes": []
+    },
+    {
+      "locale": "pt-BR",
+      "changed_attributes": []
+    },
+    {
+      "locale": "ca",
+      "changed_attributes": []
+    },
+    {
+      "locale": "fr-CA",
+      "changed_attributes": []
+    },
+    {
+      "locale": "fr-FR",
+      "changed_attributes": []
+    },
+    {
+      "locale": "bn-BD",
+      "changed_attributes": []
+    },
+    {
+      "locale": "es-ES",
+      "changed_attributes": []
+    },
+    {
+      "locale": "kn-IN",
+      "changed_attributes": []
+    },
+    {
+      "locale": "hr",
+      "changed_attributes": []
+    }
+  ],
+  "cn_preview_count": 1,
+  "poster_timecode": "00:00:05:00",
+  "ja_ppo_attributes_unchanged": true,
+  "ui_verified": false,
+  "ui_blocker": "Chrome sign-in expired; awaiting user login",
+  "published_at": null,
+  "public_privacy_reconciled": false,
+  "completion_status": "INCOMPLETE: public privacy disclosures and UI verification require follow-up",
+  "privacy_check": "../../PRIVACY-CHECK.md"
+}

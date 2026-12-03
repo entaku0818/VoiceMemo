@@ -1,6 +1,6 @@
 # VoiceMemo 中国向けローカル制作・読取調査
 
-2026-12-03 承認後の実行中記録: **計測修復を適用・検証済み、ASC最小版1.17.7(36)を準備中**。
+2026-12-03 承認後の実行中記録: **計測修復をmain反映・検証済み、1.17.7(36)審査提出済み。ただしApp Privacy訂正確認とUI確認が未完了**。
 
 - `scripts/analytics/first_recording.sql`: 本番bundle/debug除外、版・公開時刻・成熟期間の既存条件維持、24hの上端を半開区間へ統一。memo既存SQLにも同じ内容を適用した（memoのcommit/pushは対象外）。
 - `scripts/analytics/country_cohorts.sql`: 対応版リストと日付を引数化、国は初回値固定、確定日次欠落時は率をNULL。新規製品イベント・録音内容の送信なし。
@@ -8,7 +8,23 @@
 - ASC Asset Libraryの動画処理・5秒ポスター生成が完了。動画ID `d6800018-0107-80d9-8123-19c0bcf592f7`、Apple判定仕様886×1920・23–30fps、警告/エラーなし。実際の[ASC生成ポスター](zh-Hans-rollout/evidence/resumed/asc-poster-5s.png)を目視確認。
 - 独立素材審査は可能だが、標準ページの公開済版へ配置はできないため、新規1.17.7が必要。[公式素材単独審査](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-assets-from-asset-library)、[公式配置制約](https://developer.apple.com/documentation/appstoreconnectapi/placing-assets-on-your-app-store-surfaces)。製品機能は公開1.17.6から変更せず、1.17.7(36)の版番号と3言語の素材追加説明のみ。
 - 最初の自動承認レビューは新規版/自動公開範囲が不明確として拒否。本人の補足「最小版審査提出のみ、MANUAL、公開なし」を根拠に再審査が許可された。Apple APIの分析用キーではMANUAL更新が409だったが、既存正式リリース認証で200となり、GETで **releaseType=MANUAL** を確認済み。[読戻し](zh-Hans-rollout/evidence/resumed/manual-release-readback.json)。公開操作は実行しない。
-- UIはChromeのサインイン期限切れで本人ログイン待ち。共有archiveは他担当と排他調整し、専用DerivedData/jobs2で実行中。
+- UIはChromeのサインイン期限切れで本人ログイン待ち。共有archiveは他担当と排他調整し、専用DerivedData/jobs2でarchive/export成功、ロック解放を他担当へ通知済み。
+
+### 承認後の追加証跡
+
+- 計測/素材commit: `52034d81c8eff3c2bf74c8b6a2d8b18ea31ffdcf`。審査用ソースcommit: `b4edbf9997e0f1124b1edc0f418f475d834b92be`。`origin/main` と `v1.17.7` タグを同SHAへpushし、`git ls-remote` で一致確認済み。[Git証跡](zh-Hans-rollout/evidence/resumed/git-push-verification.json)。
+- 署名archive/export成功。IPA `/tmp/voilog-international-release/export/VoiLog.ipa`、32,247,078 bytes、SHA256 `64e9371ed153bd9f37aeae6642f052cd746c4dcedd919994cc6d23c85f8d5d6e`。ビルド・生ログはcommitせず、[検証要約](zh-Hans-rollout/evidence/resumed/archive-validation.json)と[配信対象差分](zh-Hans-rollout/evidence/resumed/release-scope.json)を保存。
+- IPA upload成功: 2026-12-03 23:31:09 JST、Delivery UUID `19f8a2ea-50ff-47e7-8dba-934d82a09c4f`。[受領証跡](zh-Hans-rollout/evidence/resumed/upload-receipt.json)。Apple側のビルドはVALID。Fastlaneでbuild36を選択し、23:37:43 JSTに審査提出成功。版・動画ともWAITING_FOR_REVIEW、releaseType=MANUALをAPIで再確認。[提出受領](zh-Hans-rollout/evidence/resumed/fastlane-submission-receipt.json)、[版の読戻し](zh-Hans-rollout/evidence/resumed/review-version-readback.json)。
+- 新規版の全50言語について既存素材と順序が一致。追加はzh-Hans動画1本のみ、placement `ab800018-0107-80d9-8f36-47f5c14c9725`。日本語PPOはPREPARE_FOR_SUBMISSIONで不変。[全言語比較](zh-Hans-rollout/evidence/resumed/placement-validation.json)。
+- ソースSHAの[iOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/47127208129)はqueued。self-hosted runner `entaku-mac-VoiceMemo` がofflineのため、CI完了は未確認。ローカル成功と区別する。[CI記録](zh-Hans-rollout/evidence/resumed/main-ci.json)。
+
+### 追加提出チェック: App Privacyの申告不足を確認、完了判定を保留
+
+公開JP/US/CNページは「収集なし」ではなく、Identifiers / Device IDを追跡・Analytics・広告等に使う申告だった。ただしカテゴリはIdentifiersのみ。受信済みGA4操作イベントに対応するUsage Data / Product Interaction、起動時に有効なCrashlyticsと実archiveのmanifestに対応するDiagnosticsが公開値にない。広告SDKの追加種別、RevenueCat Purchase History、Linked/Trackingの分類も最終照合が必要。
+
+**審査提出済みでも、App Privacy整合済み・全体完了とはしない。** 現在の提出IDは `f2e4306c-d697-4293-b87b-1b9efc50782c`、公開はしていない。今回の追加指示では公開申告の書換え/Publish/正確性同意や審査取消しは行わず、MANUALを維持してハブへ不足を返す。訂正確認まで追加提出・公開を止める。
+
+[App Privacy照合表・本人操作が必要な正確な場所](zh-Hans-rollout/PRIVACY-CHECK.md)に、公開実値、SDKバージョン、実archiveのmanifest、確認済み/未確認の境界を記載した。本人ログイン後は **Apps → シンプル録音（6443528409）→ App Privacy → Data Types/Edit → Product Page Preview/See Details** で回答を照合し、内容確認後に必要な申告訂正のPublishを行う必要がある。審査待ちと動画/5秒ポスターのChrome UI確認も未実施。**Release This Versionは押さない。**
 
 以下はローカル制作時点の記録。ASC未変更・未適用等の記載はその時点の履歴であり、最新状態は上記および追記を参照。
 

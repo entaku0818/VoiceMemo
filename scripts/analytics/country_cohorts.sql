@@ -1,5 +1,5 @@
 -- Read only. Country = geo.country at first_open, not App Store Territory.
--- GA4 property timezone Etc/GMT-9 (UTC+9); finalized daily exports through Nov29.
+-- GA4 property timezone Etc/GMT-9 (UTC+9); caller supplies the last finalized daily date.
 -- All return events may be on a newer app version; production bundle/stream only.
 -- Parameters: cohort_start_date, cohort_end_date, export_through_date, analytics_time_zone,
 -- releases ARRAY<STRUCT<version STRING, released_at TIMESTAMP>>.

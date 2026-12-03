@@ -1,0 +1,79 @@
+{
+  "data": [
+    {
+      "type": "appAssetLibraryPlacements",
+      "id": "ab800018-0107-80d9-8f36-47f5c14c9725",
+      "attributes": {
+        "createdDate": "2026-12-03T14:17:07.833399Z",
+        "lastModifiedDate": "2026-12-03T14:17:07.833399Z",
+        "placementType": "APP_PREVIEW",
+        "mediaType": "VIDEO",
+        "placementGroup": "IPHONE_DYNAMIC_ISLAND_LARGE_PROFILE",
+        "state": "ACTIVE",
+        "stateDetails": null
+      },
+      "relationships": {
+        "video": {
+          "data": {
+            "type": "appAssetLibraryVideos",
+            "id": "d6800018-0107-80d9-8123-19c0bcf592f7"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryPlacements/ab800018-0107-80d9-8f36-47f5c14c9725"
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "appAssetLibraryVideos",
+      "id": "d6800018-0107-80d9-8123-19c0bcf592f7",
+      "attributes": {
+        "specId": "a7adff12-330a-5fa5-97d4-c5c7953edb0c",
+        "fileName": "voilog-zh-Hans-lecture-iphone.mp4",
+        "createdDate": "2026-12-03T14:11:03.630842Z",
+        "lastModifiedDate": "2026-12-03T14:37:43.526341Z",
+        "fileSize": 34249211,
+        "previewFrameImage": {
+          "image": {
+            "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8d/ee/2f/8dee2f73-05da-80b5-c64f-698c8566f658/rvop_a189e446_983233f4cded4d219a565a0cae84eb59_KEY_FRAME_OUTPUT_5005.png/{w}x{h}bb.{f}",
+            "width": 886,
+            "height": 1920
+          },
+          "state": {
+            "errors": null,
+            "warnings": null,
+            "state": "COMPLETE"
+          }
+        },
+        "state": "WAITING_FOR_REVIEW",
+        "category": "APP_SCREENSHOTS_AND_PREVIEWS",
+        "previewFrameTimeCode": "00:00:05:00",
+        "stateDetails": null,
+        "referenceName": "CN zh-Hans Lecture Review 2026-12-03",
+        "videoAsset": "https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/48/e1/73/48e173ae-4dff-901f-8861-31ddb96c9f95/P1572573669_default.m3u8"
+      },
+      "relationships": {
+        "placements": {
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryVideos/d6800018-0107-80d9-8123-19c0bcf592f7/relationships/placements",
+            "related": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryVideos/d6800018-0107-80d9-8123-19c0bcf592f7/placements"
+          }
+        }
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryVideos/d6800018-0107-80d9-8123-19c0bcf592f7"
+      }
+    }
+  ],
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/f8a2a404-372b-4c18-9af3-deb290334e53/placements?filter%5BplacementType%5D=APP_PREVIEW&include=video&sort=placementGroupPosition&limit=200"
+  },
+  "meta": {
+    "paging": {
+      "total": 1,
+      "limit": 200
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "data": {
+    "id": "f2e4306c-d697-4293-b87b-1b9efc50782c",
+    "type": "reviewSubmissions",
+    "attributes": {
+      "platform": "IOS",
+      "submittedDate": "2026-12-03T14:37:41.617Z",
+      "state": "WAITING_FOR_REVIEW"
+    },
+    "relationships": {
+      "items": {
+        "meta": {
+          "paging": {
+            "total": 1,
+            "limit": 10
+          }
+        },
+        "data": [
+          {
+            "type": "reviewSubmissionItems",
+            "id": "ZjJlNDMwNmMtZDY5Ny00MjkzLWI4N2ItMWI5ZWZjNTA3ODJjfDZ8ODk2Nzg1ODc5"
+          }
+        ],
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/f2e4306c-d697-4293-b87b-1b9efc50782c/relationships/items",
+          "related": "https://api.appstoreconnect.apple.com/v1/reviewSubmissions/f2e4306c-d697-4293-b87b-1b9efc50782c/items"
+        }
+      }
+    }
+  },
+  "included": [
+    {
+      "type": "reviewSubmissionItems",
+      "id": "ZjJlNDMwNmMtZDY5Ny00MjkzLWI4N2ItMWI5ZWZjNTA3ODJjfDZ8ODk2Nzg1ODc5",
+      "attributes": {
+        "state": "READY_FOR_REVIEW"
+      },
+      "links": {
+        "self": "https://api.appstoreconnect.apple.com/v1/reviewSubmissionItems/ZjJlNDMwNmMtZDY5Ny00MjkzLWI4N2ItMWI5ZWZjNTA3ODJjfDZ8ODk2Nzg1ODc5"
+      }
+    }
+  ]
+}

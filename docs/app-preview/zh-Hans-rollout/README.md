@@ -13,3 +13,18 @@
 9. Chrome拡張を優先して再生確認。接続ホストが使えなければネイティブChrome CUAで `review.html` を開き、24秒の終端まで再生する。Playwrightは使わない。
 
 計測の読取SQLと結果は `evidence/`、修復設計は `MEASUREMENT-DESIGN.md`。`measurement-scope.patch` は未適用の差分案。BigQueryの一時クエリ結果だけを読み、永続表/ビュー/定期実行や製品SDK変更は行わない。ASCは状態のGETのみ。制作物のアップロード、提出、公開、commit/pushは行わない。
+
+## 承認後の実行
+
+2026-12-03に計測修復・素材審査提出が明示承認された。保守SQLは
+`scripts/analytics/`、BigQuery一時テーブルでの10条件検証は
+`python3 scripts/analytics/test_sql.py`。memo既存SQLにも同じ修復を適用済み。
+標準ページ配置には編集可能な新規版が必要なため1.17.7(36)を作成。
+`releaseType=MANUAL` / `automatic_release=false` を提出前後に読み戻す。
+既存日本語PPO、他言語素材・順序は維持。公開操作は今回の対象外。
+archiveは共有 `/tmp/international-growth-archive.lock` のmkdir排他、
+専用DerivedDataとjobs2を使用。CrashlyticsはDerivedData既定の
+SourcePackages/checkoutsを参照するため、外部キャッシュ指定時には
+専用DerivedData内の同パスから正規キャッシュへsymlinkが必要だった。
+生のarchiveログは環境設定を含み得るためcommitせず、
+`evidence/resumed/archive-validation.json` に結果のみ保存する。

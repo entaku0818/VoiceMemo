@@ -1,0 +1,11 @@
+{
+  "succeeded": true,
+  "delivery_uuid": "19f8a2ea-50ff-47e7-8dba-934d82a09c4f",
+  "uploaded_at_local": "2026-12-03T23:31:09+09:00",
+  "bytes": 32247078,
+  "version": "1.17.7",
+  "build": "36",
+  "ipa_sha256": "64e9371ed153bd9f37aeae6642f052cd746c4dcedd919994cc6d23c85f8d5d6e",
+  "source_commit": "b4edbf9997e0f1124b1edc0f418f475d834b92be",
+  "errors": []
+}

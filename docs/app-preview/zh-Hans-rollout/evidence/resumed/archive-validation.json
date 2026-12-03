@@ -1,0 +1,16 @@
+{
+  "archive_succeeded": true,
+  "initial_failure": "Crashlytics expected DerivedData/SourcePackages/checkouts but cloned cache was external; fixed local symlink without project changes",
+  "archive_path": "/tmp/voilog-international-release/VoiLog-1.17.7-36.xcarchive",
+  "derived_data": "/tmp/voilog-international-release/DerivedData",
+  "source_commit": "b4edbf9997e0f1124b1edc0f418f475d834b92be",
+  "version": "1.17.7",
+  "build": "36",
+  "bundle_id": "com.entaku.VoiLog",
+  "jobs": 2,
+  "product_functionality_changed": false,
+  "export_succeeded": true,
+  "ipa_path": "/tmp/voilog-international-release/export/VoiLog.ipa",
+  "ipa_bytes": 32247078,
+  "ipa_sha256": "64e9371ed153bd9f37aeae6642f052cd746c4dcedd919994cc6d23c85f8d5d6e"
+}

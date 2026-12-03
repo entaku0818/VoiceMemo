@@ -1,9 +1,15 @@
 {
-  "base_head": "d888105986e5a6e964c314a6085d5cb9e5b7d7ec",
-  "implementation_commit": null,
+  "release_source_commit": "b4edbf9997e0f1124b1edc0f418f475d834b92be",
+  "measurement_commit": "52034d81c8eff3c2bf74c8b6a2d8b18ea31ffdcf",
+  "state": "WAITING_FOR_REVIEW; privacy reconciliation and UI confirmation incomplete",
   "published_at": null,
-  "product_diff_empty": true,
-  "json_parse_and_python_compile": true,
+  "checks": {
+    "python_compile": true,
+    "json_parse": true,
+    "ja_video_preserved": true,
+    "public_product_source_preserved": true,
+    "memo_sql_matches_repository": true
+  },
   "files": [
     {
       "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/assets/comparison.jpg",
@@ -31,44 +37,39 @@
       "sha256": "ef2d61e162e46ca732be5156d9a490a06532f493958e42cfd5ceee26500153cf"
     },
     {
-      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/work/capture-2/raw.mov",
-      "bytes": 23203397,
-      "sha256": "a1895a24e00c8297e5d24f7cb641b1003a1a9807cb941ddc1ba8c713a0109694"
+      "path": "/Users/entaku/repository/VoiceMemo/scripts/analytics/country_cohorts.sql",
+      "bytes": 4346,
+      "sha256": "89d307c499b749568568df66bf37aaf988db02bc24e432c1a27a48e24410f384"
     },
     {
-      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/evidence/validation.json",
-      "bytes": 590,
-      "sha256": "acd227362aef87ec7de42e6d3578c81f097a4556057189624760fba1c6f761c0"
+      "path": "/Users/entaku/repository/VoiceMemo/scripts/analytics/first_recording.sql",
+      "bytes": 4656,
+      "sha256": "5b1d5756fa6498b8e75218750d8dca3db6334e932b0d7aab0af095d7fb3a15e6"
     },
     {
-      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/evidence/browser-playback.json",
-      "bytes": 467,
-      "sha256": "11da1ca78cf1f5f7b68e694d5814f78c95282babf4fad1bcfc1b86f69d9885ef"
-    },
-    {
-      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/evidence/cohorts.sql",
-      "bytes": 3633,
-      "sha256": "fdbfaea38a42234fb3526dbc20e34aad0b4089bc951a8b38c638f168fc6a0e8d"
-    },
-    {
-      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/evidence/cohorts.json",
-      "bytes": 48956,
-      "sha256": "17e4f1c3f309c277c117a3f7e12214ea477c99a861340f027561a8b25798454b"
+      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/PRIVACY-CHECK.md",
+      "bytes": 7120,
+      "sha256": "ba403fb55eaf47caf47ed08499e7edeb863c13b05460e2bb825456e5afb10f5a"
     },
     {
       "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/MEASUREMENT-DESIGN.md",
-      "bytes": 4692,
-      "sha256": "20ab87f6a42cdb28e3ab00333e0fdecf45682b4f7d7c8a90ec1de215e50b2212"
-    },
-    {
-      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/measurement-scope.patch",
-      "bytes": 559,
-      "sha256": "613fcc2ff31486148c3b5313076ee3f2286b3e478a0d0ea73276655b8d6101c8"
+      "bytes": 5028,
+      "sha256": "c21bfa06449a86339615b9ac49be42998b2427e167566de69b3412fbb601eeca"
     },
     {
       "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/INTERNATIONAL-ROLLOUT.md",
-      "bytes": 10262,
-      "sha256": "0b23207143f4b86ab395042f5baeb447211ad3220268f0d84c830bfb579f43fa"
+      "bytes": 16176,
+      "sha256": "f471900a33772c0a39c8ef0426a8114854f6a4507c0a0187868456798580d0bb"
+    },
+    {
+      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/evidence/resumed/submission-validation.json",
+      "bytes": 3975,
+      "sha256": "72962c23648eb7dcb726baf324fc6751b77f6c9b986b3b4a8c4f706c3d3bd604"
+    },
+    {
+      "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/evidence/resumed/archive-validation.json",
+      "bytes": 738,
+      "sha256": "a57e56a6df9fb0a160495f4262dd2ddf3a401a440ae04d6e0373d637b6893f90"
     }
   ]
 }

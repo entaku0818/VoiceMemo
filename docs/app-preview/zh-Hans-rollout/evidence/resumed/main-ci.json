@@ -1,0 +1,19 @@
+{
+  "head_sha": "b4edbf9997e0f1124b1edc0f418f475d834b92be",
+  "run_id": 47127208129,
+  "url": "https://github.com/entaku0818/VoiceMemo/actions/runs/47127208129",
+  "status": "queued",
+  "conclusion": null,
+  "runner": {
+    "name": "entaku-mac-VoiceMemo",
+    "status": "offline",
+    "busy": false
+  },
+  "local_checks_passed": [
+    "synthetic BigQuery 10 assertions",
+    "production SELECT readback",
+    "real UI capture test",
+    "video full playback/full decode",
+    "signed iOS archive/export"
+  ]
+}

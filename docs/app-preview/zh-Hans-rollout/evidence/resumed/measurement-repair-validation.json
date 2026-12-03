@@ -6,5 +6,8 @@
   ],
   "production_country_result_matches_previous": true,
   "memo_sql_matches_repository": true,
-  "no_product_event_added": true
+  "no_product_event_added": true,
+  "measurement_commit": "52034d81c8eff3c2bf74c8b6a2d8b18ea31ffdcf",
+  "first_recording_sql_sha256": "5b1d5756fa6498b8e75218750d8dca3db6334e932b0d7aab0af095d7fb3a15e6",
+  "country_sql_sha256": "89d307c499b749568568df66bf37aaf988db02bc24e432c1a27a48e24410f384"
 }

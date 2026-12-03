@@ -1,0 +1,45 @@
+{
+  "data": {
+    "type": "appAssetLibraryVideos",
+    "id": "d6800018-0107-80d9-8123-19c0bcf592f7",
+    "attributes": {
+      "category": "APP_SCREENSHOTS_AND_PREVIEWS",
+      "createdDate": "2026-12-03T14:11:03.630842Z",
+      "lastModifiedDate": "2026-12-03T14:37:43.526341Z",
+      "fileName": "voilog-zh-Hans-lecture-iphone.mp4",
+      "fileSize": 34249211,
+      "previewFrameImage": {
+        "image": {
+          "templateUrl": "https://is1-ssl.mzstatic.com/image/thumb/Video221/v4/8d/ee/2f/8dee2f73-05da-80b5-c64f-698c8566f658/rvop_a189e446_983233f4cded4d219a565a0cae84eb59_KEY_FRAME_OUTPUT_5005.png/{w}x{h}bb.{f}",
+          "width": 886,
+          "height": 1920
+        },
+        "state": {
+          "errors": null,
+          "warnings": null,
+          "state": "COMPLETE"
+        }
+      },
+      "previewFrameTimeCode": "00:00:05:00",
+      "referenceName": "CN zh-Hans Lecture Review 2026-12-03",
+      "specId": "a7adff12-330a-5fa5-97d4-c5c7953edb0c",
+      "state": "WAITING_FOR_REVIEW",
+      "stateDetails": null,
+      "videoAsset": "https://apptrailers.itunes.apple.com/itunes-assets/PurpleVideo221/v4/48/e1/73/48e173ae-4dff-901f-8861-31ddb96c9f95/P1572573669_default.m3u8"
+    },
+    "relationships": {
+      "placements": {
+        "links": {
+          "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryVideos/d6800018-0107-80d9-8123-19c0bcf592f7/relationships/placements",
+          "related": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryVideos/d6800018-0107-80d9-8123-19c0bcf592f7/placements"
+        }
+      }
+    },
+    "links": {
+      "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryVideos/d6800018-0107-80d9-8123-19c0bcf592f7"
+    }
+  },
+  "links": {
+    "self": "https://api.appstoreconnect.apple.com/v1/appAssetLibraryVideos/d6800018-0107-80d9-8123-19c0bcf592f7"
+  }
+}

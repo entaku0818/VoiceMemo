@@ -1,0 +1,23 @@
+{
+  "public_source_commit": "6039324f75fe8ce097543c5f12dbfe0643756eca",
+  "measurement_commit": "52034d81c8eff3c2bf74c8b6a2d8b18ea31ffdcf",
+  "product_source_diff_from_public": [],
+  "release_changes": [
+    "ios/VoiLog.xcodeproj/project.pbxproj",
+    "fastlane/metadata/ja/release_notes.txt",
+    "fastlane/metadata/en-US/release_notes.txt",
+    "fastlane/metadata/zh-Hans/release_notes.txt"
+  ],
+  "version": "1.17.7",
+  "build": "36",
+  "release_type": "MANUAL",
+  "automatic_release": false,
+  "unrelated_product_changes_included": false,
+  "sql_repair_requires_new_sdk_event": false,
+  "new_binary_reason": "New editable standard-page version required for approved zh-Hans App Preview placement; no feature code changes.",
+  "sql_sha256": {
+    "scripts/analytics/first_recording.sql": "5b1d5756fa6498b8e75218750d8dca3db6334e932b0d7aab0af095d7fb3a15e6",
+    "scripts/analytics/country_cohorts.sql": "89d307c499b749568568df66bf37aaf988db02bc24e432c1a27a48e24410f384"
+  },
+  "release_source_commit": "b4edbf9997e0f1124b1edc0f418f475d834b92be"
+}

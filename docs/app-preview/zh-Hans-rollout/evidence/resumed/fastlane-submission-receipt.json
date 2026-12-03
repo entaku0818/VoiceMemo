@@ -1,0 +1,18 @@
+{
+  "tool": "fastlane deliver 2.233.0",
+  "succeeded": true,
+  "submitted_at": "2026-12-03T14:37:43Z",
+  "version": "1.17.7",
+  "build": "36",
+  "submission_id": "f2e4306c-d697-4293-b87b-1b9efc50782c",
+  "version_state": "WAITING_FOR_REVIEW",
+  "asset_state": "WAITING_FOR_REVIEW",
+  "release_type": "MANUAL",
+  "automatic_release": false,
+  "log_excerpt": [
+    "[23:37:22]: Selecting existing build-number: 36",
+    "[23:37:23]: Selecting build 1.17.7 (36)...",
+    "[23:37:26]: Successfully selected build",
+    "[23:37:43]: Successfully submitted the app for review!"
+  ]
+}
