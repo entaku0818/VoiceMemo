@@ -58,8 +58,8 @@
     },
     {
       "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/INTERNATIONAL-ROLLOUT.md",
-      "bytes": 16307,
-      "sha256": "531efb11702de5e955a9751673a1c3970b1cfdeaa6bd720f55cac4d5480f4dd0"
+      "bytes": 17186,
+      "sha256": "55f221f055557b417f2c79f36195eca5ca5bfb5d93487f82d3fbb33824dfea84"
     },
     {
       "path": "/Users/entaku/repository/VoiceMemo/docs/app-preview/zh-Hans-rollout/evidence/resumed/submission-validation.json",
@@ -71,5 +71,6 @@
       "bytes": 738,
       "sha256": "a57e56a6df9fb0a160495f4262dd2ddf3a401a440ae04d6e0373d637b6893f90"
     }
-  ]
+  ],
+  "pending_title_policy": "No AI in App Store titles; en-US Simple Voice Recorder & Notes verified across all50 names."
 }

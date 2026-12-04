@@ -100,3 +100,9 @@ GETで確認した公開版は1.17.6、READY_FOR_SALE（新状態READY_FOR_DISTR
 今回の掲載日時・提出日時・アップロード日時・掲載版・実装commitはすべて **null（未実施）**。制作時の基点HEADは `d888105986e5a6e964c314a6085d5cb9e5b7d7ec`。[検証台帳](zh-Hans-rollout/experiment-ledger.json)には対象国/用途/基準値/変更候補を記録。将来公開が承認された場合は実際の掲載日時を起点に、同じ長さの成熟済み30日で中国新規DL・検索新規DL・流入構成を比較し、アプリ版変更も併記する。GA4の初回保存/D1/D7は別系列で同一コホート定義を維持する。
 
 今回はローカル成果物と読取証跡をハブへ返す段階。ハブの実物確認、母語話者校閲、将来の公開範囲承認、ASC受入と実際の掲載確認、成熟後の再計測が残る。製品変更を要しない設計のため、新規製品ビルドやストア提出用アーカイブは作成していない。再現手順は [README](zh-Hans-rollout/README.md)。
+
+## 2026-12-04 タイトルからAI表記を削除
+
+本人方針「タイトルにAIを付けない」に従い、審査中App Infoのen-US名を `Simple Voice Recorder AI Notes` から **Simple Voice Recorder & Notes**（29文字）へ変更。ASCのPATCH/GETで反映を確認し、50言語すべてのタイトルにAI/ＡＩ表記がないこと、変更フィールドがen-USのnameだけであることを照合した。審査取消しや再提出は不要で、1.17.7(36)はWAITING_FOR_REVIEW、releaseType=MANUALのまま。公開はしていない。ローカル `fastlane/metadata/en-US/name.txt` も同じ名称へ更新し、今後もタイトルにはAI表記を付けない。App Privacy訂正/UI確認の未完了ゲートは継続。
+
+[変更前](title-without-ai/before.json) / [50言語・審査状態の読戻し検証](title-without-ai/verification.json)。

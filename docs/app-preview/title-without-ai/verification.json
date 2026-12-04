@@ -1,0 +1,213 @@
+{
+  "checked_at": "2026-12-04T01:13:29.264874+00:00",
+  "new_name": "Simple Voice Recorder & Notes",
+  "locale": "en-US",
+  "all50_titles_without_AI": true,
+  "locale_checks": [
+    {
+      "locale": "en-AU",
+      "changed_fields": []
+    },
+    {
+      "locale": "sk",
+      "changed_fields": []
+    },
+    {
+      "locale": "ro",
+      "changed_fields": []
+    },
+    {
+      "locale": "sl-SI",
+      "changed_fields": []
+    },
+    {
+      "locale": "ml-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "fr-FR",
+      "changed_fields": []
+    },
+    {
+      "locale": "en-GB",
+      "changed_fields": []
+    },
+    {
+      "locale": "fr-CA",
+      "changed_fields": []
+    },
+    {
+      "locale": "da",
+      "changed_fields": []
+    },
+    {
+      "locale": "he",
+      "changed_fields": []
+    },
+    {
+      "locale": "ja",
+      "changed_fields": []
+    },
+    {
+      "locale": "cs",
+      "changed_fields": []
+    },
+    {
+      "locale": "zh-Hant",
+      "changed_fields": []
+    },
+    {
+      "locale": "uk",
+      "changed_fields": []
+    },
+    {
+      "locale": "bn-BD",
+      "changed_fields": []
+    },
+    {
+      "locale": "de-DE",
+      "changed_fields": []
+    },
+    {
+      "locale": "nl-NL",
+      "changed_fields": []
+    },
+    {
+      "locale": "tr",
+      "changed_fields": []
+    },
+    {
+      "locale": "id",
+      "changed_fields": []
+    },
+    {
+      "locale": "hr",
+      "changed_fields": []
+    },
+    {
+      "locale": "no",
+      "changed_fields": []
+    },
+    {
+      "locale": "te-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "sv",
+      "changed_fields": []
+    },
+    {
+      "locale": "fi",
+      "changed_fields": []
+    },
+    {
+      "locale": "th",
+      "changed_fields": []
+    },
+    {
+      "locale": "ur-PK",
+      "changed_fields": []
+    },
+    {
+      "locale": "ar-SA",
+      "changed_fields": []
+    },
+    {
+      "locale": "ta-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "pt-BR",
+      "changed_fields": []
+    },
+    {
+      "locale": "pl",
+      "changed_fields": []
+    },
+    {
+      "locale": "en-US",
+      "changed_fields": [
+        "name"
+      ]
+    },
+    {
+      "locale": "es-ES",
+      "changed_fields": []
+    },
+    {
+      "locale": "hi",
+      "changed_fields": []
+    },
+    {
+      "locale": "en-CA",
+      "changed_fields": []
+    },
+    {
+      "locale": "it",
+      "changed_fields": []
+    },
+    {
+      "locale": "vi",
+      "changed_fields": []
+    },
+    {
+      "locale": "pa-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "zh-Hans",
+      "changed_fields": []
+    },
+    {
+      "locale": "ru",
+      "changed_fields": []
+    },
+    {
+      "locale": "pt-PT",
+      "changed_fields": []
+    },
+    {
+      "locale": "ko",
+      "changed_fields": []
+    },
+    {
+      "locale": "gu-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "mr-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "ms",
+      "changed_fields": []
+    },
+    {
+      "locale": "hu",
+      "changed_fields": []
+    },
+    {
+      "locale": "el",
+      "changed_fields": []
+    },
+    {
+      "locale": "kn-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "or-IN",
+      "changed_fields": []
+    },
+    {
+      "locale": "es-MX",
+      "changed_fields": []
+    },
+    {
+      "locale": "ca",
+      "changed_fields": []
+    }
+  ],
+  "version_state": "WAITING_FOR_REVIEW",
+  "release_type": "MANUAL",
+  "published": false
+}
