@@ -700,3 +700,33 @@ func TestSalvageSegments(t *testing.T) {
 		})
 	}
 }
+
+func TestAudioUploadReaderIntegrity(t *testing.T) {
+	r := newAudioUploadReader(strings.NewReader("abc"))
+	if _, err := io.Copy(io.Discard, r); err != nil {
+		t.Fatal(err)
+	}
+	if r.sha256Base64() != "ungWv48Bz+pBQUDeXa4iI7ADYaOWF3qctBD/YfIAFa0=" {
+		t.Fatal("incorrect digest")
+	}
+	size := int64(3)
+	for _, tc := range []struct {
+		name      string
+		source    int64
+		file      *genai.File
+		wantError bool
+	}{
+		{"base64_hex_hash", 3, &genai.File{Sha256Hash: "YmE3ODE2YmY4ZjAxY2ZlYTQxNDE0MGRlNWRhZTIyMjNiMDAzNjFhMzk2MTc3YTljYjQxMGZmNjFmMjAwMTVhZA=="}, false},
+		{"matching", 3, &genai.File{SizeBytes: &size, Sha256Hash: r.sha256Base64()}, false},
+		{"partial_read", 4, &genai.File{}, true},
+		{"gemini_size", 3, &genai.File{SizeBytes: new(int64)}, true},
+		{"gemini_hash", 3, &genai.File{Sha256Hash: "wrong"}, true},
+		{"missing_optional_metadata", 3, &genai.File{}, false},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			if (r.validate(tc.source, tc.file) != nil) != tc.wantError {
+				t.Fatal("unexpected validation result")
+			}
+		})
+	}
+}

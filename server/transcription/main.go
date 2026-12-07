@@ -3,9 +3,14 @@ package main
 import (
 	"bytes"
 	"context"
+	"crypto/sha256"
+	"encoding/base64"
+	"encoding/hex"
 	"encoding/json"
 	"errors"
 	"fmt"
+	"hash"
+	"io"
 	"log"
 	"net"
 	"net/http"
@@ -308,6 +313,8 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 		body.Language = "ja"
 	}
 
+	requestID := uuid.NewString()
+	w.Header().Set("X-Request-ID", requestID)
 	// MIMEタイプ判定
 	ext := body.BlobName[strings.LastIndex(body.BlobName, ".")+1:]
 	mimeType := audioMIMEType(ext)
@@ -326,23 +333,42 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 	}
 	defer reader.Close()
 
-	geminiFile, err := geminiClient.Files.Upload(geminiCtx, reader, &genai.UploadFileConfig{
+	log.Printf("audio_diagnostic request_id=%s stage=gcs size=%d mime=%q", requestID, reader.Attrs.Size, mimeType)
+	if reader.Attrs.Size == 0 {
+		log.Printf("audio_diagnostic request_id=%s stage=rejected reason=empty_audio", requestID)
+		http.Error(w, `{"error":"Empty audio file"}`, http.StatusBadRequest)
+		return
+	}
+	uploadReader := newAudioUploadReader(reader)
+	geminiFile, err := geminiClient.Files.Upload(geminiCtx, uploadReader, &genai.UploadFileConfig{
 		MIMEType: mimeType,
 	})
 	if err != nil {
-		log.Printf("file upload error: %v", err)
+		log.Printf("audio_diagnostic request_id=%s stage=upload_failed source_size=%d read_bytes=%d sha256=%s error=%s", requestID, reader.Attrs.Size, uploadReader.bytesRead, uploadReader.sha256Base64(), sanitizeError(err))
 		notifySlack(fmt.Sprintf(":warning: [VoiLog] Gemini file upload failed\n```%s```", sanitizeError(err)))
 		http.Error(w, `{"error":"File upload failed"}`, http.StatusInternalServerError)
 		return
 	}
-	// GCS の元ファイルとGeminiファイルを後始末
-	go obj.Delete(context.Background())
+	// Geminiファイルは診断結果にかかわらず後始末する。
 	defer func() {
 		// 生成の待ち時間を延ばしても、後始末は従来の120秒以内に収める。
 		cleanupCtx, cancel := context.WithTimeout(context.Background(), 120*time.Second)
 		defer cancel()
 		geminiClient.Files.Delete(cleanupCtx, geminiFile.Name, nil)
 	}()
+
+	geminiSize := int64(-1)
+	if geminiFile.SizeBytes != nil {
+		geminiSize = *geminiFile.SizeBytes
+	}
+	log.Printf("audio_diagnostic request_id=%s stage=uploaded source_size=%d read_bytes=%d sha256=%s gemini_size=%d gemini_sha256=%q gemini_state=%q mime=%q",
+		requestID, reader.Attrs.Size, uploadReader.bytesRead, uploadReader.sha256Base64(), geminiSize, geminiFile.Sha256Hash, geminiFile.State, mimeType)
+	if err := uploadReader.validate(reader.Attrs.Size, geminiFile); err != nil {
+		log.Printf("audio_diagnostic request_id=%s stage=rejected reason=%q", requestID, err.Error())
+		http.Error(w, `{"error":"Audio upload integrity check failed"}`, http.StatusBadGateway)
+		return
+	}
+	go obj.Delete(context.Background())
 
 	// Gemini で文字起こし
 	modelName := getEnv("GEMINI_MODEL", "gemini-2.5-flash")
@@ -382,8 +408,8 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 		return resp.Text(), nil
 	})
 	if err != nil {
-		log.Printf("gemini error: %s", redactAPIKey(err.Error()))
-		notifySlack(fmt.Sprintf(":x: [VoiLog] Transcription failed (Gemini)\n```%s```", sanitizeError(err)))
+		log.Printf("audio_diagnostic request_id=%s stage=generate_failed model=%q error=%s", requestID, modelName, sanitizeError(err))
+		notifySlack(fmt.Sprintf(":x: [VoiLog] Transcription failed (Gemini)\n```%s```", sanitizeError(err)+" request_id="+requestID))
 		http.Error(w, `{"error":"Transcription failed"}`, http.StatusInternalServerError)
 		return
 	}
@@ -393,6 +419,7 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
+	log.Printf("audio_diagnostic request_id=%s stage=completed model=%q", requestID, modelName)
 	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(result)
 }
@@ -767,4 +794,36 @@ func main() {
 	port := getEnv("PORT", "8080")
 	log.Printf("listening on :%s", port)
 	log.Fatal(http.ListenAndServe(":"+port, nil))
+}
+
+// audioUploadReader measures the exact bytes consumed by the Gemini SDK without buffering audio.
+type audioUploadReader struct {
+	reader    io.Reader
+	digest    hash.Hash
+	bytesRead int64
+}
+
+func newAudioUploadReader(r io.Reader) *audioUploadReader {
+	return &audioUploadReader{reader: r, digest: sha256.New()}
+}
+func (r *audioUploadReader) Read(p []byte) (int, error) {
+	n, err := r.reader.Read(p)
+	r.digest.Write(p[:n])
+	r.bytesRead += int64(n)
+	return n, err
+}
+func (r *audioUploadReader) sha256Base64() string {
+	return base64.StdEncoding.EncodeToString(r.digest.Sum(nil))
+}
+func (r *audioUploadReader) validate(sourceSize int64, file *genai.File) error {
+	if r.bytesRead != sourceSize {
+		return fmt.Errorf("source_size_mismatch")
+	}
+	if file.SizeBytes != nil && *file.SizeBytes != r.bytesRead {
+		return fmt.Errorf("gemini_size_mismatch")
+	}
+	if file.Sha256Hash != "" && file.Sha256Hash != r.sha256Base64() && file.Sha256Hash != base64.StdEncoding.EncodeToString([]byte(hex.EncodeToString(r.digest.Sum(nil)))) {
+		return fmt.Errorf("gemini_hash_mismatch")
+	}
+	return nil
 }
