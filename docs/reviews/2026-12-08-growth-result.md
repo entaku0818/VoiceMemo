@@ -64,3 +64,11 @@ AGENTSの旧/新アーキテクチャ説明と異なり、現行 `VoiceMemoApp.s
 今回の成果物コミットは `docs/reviews/` の本記録と専用ディレクトリに限定。pushは自動承認レビューにより拒否されたため実施していない。理由は「protected/default origin/mainへの変更について、ローカルレビュー素材の作成と公開なしは許可されたが、remote main変更の明示許可がない」。依頼書にcommit/pushの指定があるが、拒否後の直接push再申請は行わず、明示許可待ち。リモート最新の確認値は着手時SHAのまま。ローカルコミットSHAは完了応答で報告し、`git log -1 -- docs/reviews/2026-12-08-growth/` でも回収可能。
 
 成果物ローカルコミット: `b5fa773fb4b7e5035c41033ba69f1a60797223c5`。push未実施。コミット後のstatusで既存未追跡4項目のみ残ることを確認した。このSHA追記は後続の記録コミットに保存する。
+
+### リモート反映完了（2026-12-08追記）
+
+ハブから、ユーザー承認・AGENTSのmain通常commit/push方針を根拠に、今回成果物のみの通常pushを再試行する明示指示を受領。直前のorigin/mainが `2c40f592ef58cb16fa970795c93c6f5663dd865f` であり、差分が今回成果物と記録のみであることを再確認した。
+
+`git push origin 4b9e2d89:refs/heads/main` 成功。`git ls-remote origin refs/heads/main` の結果は `4b9e2d89d55ce194f8cbcd12fbe88c249c57f7da` で一致。ブランチ保護による拒否なし、force push・PR・迂回なし。上記の「push未実施・明示許可待ち」は当初経過で、この追記により解消。公開・審査提出なし。
+
+成果物SHAの [iOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/48069399755) は確認時 `in_progress`。素材検証は上記PASS、CIの成功はこの時点では未確定。
