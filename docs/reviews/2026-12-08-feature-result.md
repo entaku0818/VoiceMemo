@@ -49,4 +49,11 @@ Core Dataモデル・iCloudの同期実装・購入条件は変更していな�
 
 ## Git反映
 
-着手ベース/反映直前のorigin/main: `34b1230dca41abc5a17d18b19a9f9b965d41d875`。main上で今回の機能・テスト・専用レビュー資料だけをコミットする。既存4項目は含めない。成果物SHAとリモート一致確認は反映後に追記する。
+着手ベース/反映直前のorigin/main: `34b1230dca41abc5a17d18b19a9f9b965d41d875`。main上で今回の機能・テスト・専用レビュー資料だけをコミット・通常pushした。既存4項目は含めていない。
+
+
+機能・テスト・検証成果物コミット: **`c4286b0145e56fa9a21578e50f1d27ef98ce323a`**。`git push origin HEAD:refs/heads/main` 成功後、`git ls-remote origin refs/heads/main` が同SHAで一致。PR/force push/タグ/ストア提出/公開なし。コミットのローカライズゲートも通常通過。
+
+同SHAの [iOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/48075712159) は読み取り確認時 `in_progress`。ローカルの121件成功と、GitHub上の全体CI成功は区別する。後続の本記録追記コミットのpushでもCIが起動するため、最新状態はmainのActionsで確認可能。
+
+コミット後のstatusは着手時からの未追跡4項目のみ。専用Growth-VoiceMemoシミュレータは回収後shutdownし、他タスクの端末は変更していない。
