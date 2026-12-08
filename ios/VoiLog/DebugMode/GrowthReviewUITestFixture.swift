@@ -56,7 +56,11 @@ enum GrowthReviewUITestFixture {
             $0.userDefaults.playbackVolumeBoost = { 1 }
             $0.userDefaults.bool = { _ in false }
             $0.userDefaults.set = { _, _ in }
-            $0.firebaseAnalytics.logEvent = { _, _ in }
+            if ProcessInfo.processInfo.arguments.contains("--growth-analytics-sdk-probe") {
+                $0.firebaseAnalytics = .live
+            } else {
+                $0.firebaseAnalytics.logEvent = { _, _ in }
+            }
             $0.nowPlayingClient.update = { _ in }
             $0.audioPlayer = AudioPlayerClient(
                 play: { _, _, _, _, _ in

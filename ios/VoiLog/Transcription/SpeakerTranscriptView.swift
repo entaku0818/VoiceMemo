@@ -57,25 +57,56 @@ struct SpeakerReviewFeature {
     struct State: Equatable {
         var result: TranscriptionFeature.State.Result
         var selectedSpeaker: String?
+        var isSharing = false
+        var shareCompletionPending = false
     }
 
     enum Action: Equatable {
         case speakerSelected(String?)
+        case shareStarted
+        case sharePresentationDismissed
+        case shareFinished(RecordingGrowthEvent.ShareOutcome)
         case resultUpdated(TranscriptionFeature.State.Result)
+    }
+
+    @Dependency(\.firebaseAnalytics) var analytics
+
+    private func selection(_ speaker: String?) -> RecordingGrowthEvent.Speaker {
+        guard let speaker else { return .all }
+        return speaker.isEmpty ? .unassigned : .identified
     }
 
     var body: some ReducerOf<Self> {
         Reduce { state, action in
             switch action {
+            case .shareStarted:
+                guard !state.shareCompletionPending else { return .none }
+                state.isSharing = true
+                state.shareCompletionPending = true
+                analytics.recordGrowth(.speakerShareStarted(selection(state.selectedSpeaker)))
+                return .none
+            case .sharePresentationDismissed:
+                state.isSharing = false // Completion handler is authoritative; dismissal is not completion.
+                return .none
+            case let .shareFinished(outcome):
+                guard state.shareCompletionPending else { return .none }
+                state.isSharing = false
+                state.shareCompletionPending = false
+                analytics.recordGrowth(.speakerShareFinished(outcome))
+                return .none
             case let .resultUpdated(result):
                 guard state.result != result else { return .none }
                 state.result = result
                 state.selectedSpeaker = nil
+                state.isSharing = false
+                state.shareCompletionPending = false
                 return .none
             case let .speakerSelected(speaker):
                 // Ignore stale/unknown picker values after a result changes.
                 if let speaker, !state.result.speakers.contains(speaker) { return .none }
+                guard state.selectedSpeaker != speaker else { return .none }
                 state.selectedSpeaker = speaker
+                analytics.recordGrowth(.speakerFilter(selection(speaker)))
                 return .none
             }
         }
@@ -124,7 +155,7 @@ struct SpeakerTranscriptView: View {
                         .foregroundStyle(.secondary)
                 }
 
-                ShareLink(item: store.result.reviewText(speaker: store.selectedSpeaker)) {
+                Button { store.send(.shareStarted) } label: {
                     Label(String(localized: "表示中の文字起こしを共有", table: "Transcription"), systemImage: "square.and.arrow.up")
                 }
                 .accessibilityIdentifier("speakerReview.share")
@@ -155,6 +186,16 @@ struct SpeakerTranscriptView: View {
                 }
             }
             .padding()
+        }
+        .sheet(isPresented: Binding(
+            get: { store.isSharing },
+            set: { if !$0 { store.send(.sharePresentationDismissed) } }
+        )) {
+            ShareSheet(items: [store.result.reviewText(speaker: store.selectedSpeaker)]) { completed, failed in
+                Task { @MainActor in
+                    store.send(.shareFinished(failed ? .failed : (completed ? .completed : .cancelled)))
+                }
+            }
         }
         .onChange(of: result) { _, updatedResult in
             store.send(.resultUpdated(updatedResult))

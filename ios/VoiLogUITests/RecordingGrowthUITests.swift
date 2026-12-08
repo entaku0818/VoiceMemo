@@ -16,6 +16,9 @@ final class RecordingGrowthUITests: XCTestCase {
         continueAfterFailure = false
         let app = XCUIApplication()
         app.launchArguments = ["--growth-review-ui-test", "-AppleLanguages", "(ja)", "-AppleLocale", "ja_JP"]
+        if ProcessInfo.processInfo.environment["GROWTH_ANALYTICS_SDK_PROBE"] == "1" {
+            app.launchArguments += ["--growth-analytics-sdk-probe", "-FIRDebugEnabled", "-FIRAnalyticsDebugEnabled"]
+        }
         app.launch()
         dismissSystemPrompts()
         XCTAssertTrue(app.staticTexts["会議サンプル"].waitForExistence(timeout: 15))
@@ -120,5 +123,8 @@ final class RecordingGrowthUITests: XCTestCase {
         app.buttons["speakerReview.share"].tap()
         XCTAssertTrue(app.otherElements["ActivityListView"].waitForExistence(timeout: 5) || app.buttons["コピー"].exists)
         capture(app, "growth-speaker-share-sheet")
+        if ProcessInfo.processInfo.environment["GROWTH_ANALYTICS_SDK_PROBE"] == "1" {
+            app.cells["コピー"].tap()
+        }
     }
 }

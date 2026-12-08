@@ -1,0 +1,5 @@
+FirebaseAnalytics I-ACS023012: Analytics collection enabled (observed, not changed)
+SDK log observed: speaker_share_finished
+FirebaseAnalytics I-ACS023044: Successful upload; HTTP 204
+SDK log observed: recording_scene_set
+SDK log observed: recording_scene_filtered

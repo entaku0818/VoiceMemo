@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-12-08T23:31:41.833670+09:00",
+  "project": "voilog",
+  "property": "336479548",
+  "probe": "existing FirebaseAnalyticsClient.live; Debug simulator; synthetic UI samples",
+  "sdk_log_codes_observed": [
+    "I-ACS002001",
+    "I-ACS002002",
+    "I-ACS002003",
+    "I-ACS012018",
+    "I-ACS023007",
+    "I-ACS023008",
+    "I-ACS023009",
+    "I-ACS023012",
+    "I-ACS023016",
+    "I-ACS023039",
+    "I-ACS023044",
+    "I-ACS023051",
+    "I-ACS023072",
+    "I-ACS023073",
+    "I-ACS023105",
+    "I-ACS023116",
+    "I-ACS023207",
+    "I-ACS023220",
+    "I-ACS023253",
+    "I-ACS023278",
+    "I-ACS023280",
+    "I-ACS023308",
+    "I-ACS029014",
+    "I-ACS032019",
+    "I-ACS044000",
+    "I-ACS044001",
+    "I-ACS800023",
+    "I-ACS900000",
+    "I-ACS901006"
+  ],
+  "sdk_start_log_observed": true,
+  "debugview_device_count": 0,
+  "debugview_display": "デバッグ イベントの待機中 / 過去30分以内の開発用デバイスなし",
+  "server_receipt_confirmed": false,
+  "http_upload_confirmed": true,
+  "cause": "not determined; no collection/consent setting changed",
+  "sdk_local_event_names_observed": [
+    "recording_scene_set",
+    "recording_scene_filtered",
+    "speaker_share_finished"
+  ],
+  "sdk_upload_attempt_observed": true,
+  "runtime_collection_enabled_log_observed": true,
+  "sdk_upload_response_codes": [
+    204
+  ],
+  "debugview_checks": [
+    "Firebase embedded DebugView",
+    "GA4 property-wide DebugView"
+  ]
+}

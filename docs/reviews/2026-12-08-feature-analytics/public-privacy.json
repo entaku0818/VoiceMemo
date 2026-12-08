@@ -1,0 +1,25 @@
+{
+  "source": "https://apps.apple.com/us/app/simple-voice-recorder-notes/id6443528409",
+  "privacy": [
+    {
+      "type": "DATA_USED_TO_TRACK_YOU",
+      "categories": [
+        {
+          "id": "IDENTIFIERS",
+          "title": "Identifiers"
+        }
+      ],
+      "purposes": []
+    },
+    {
+      "type": "DATA_NOT_LINKED_TO_YOU",
+      "categories": [
+        {
+          "id": "IDENTIFIERS",
+          "title": "Identifiers"
+        }
+      ],
+      "purposes": []
+    }
+  ]
+}

@@ -24,7 +24,13 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         #if DEBUG
-        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled || GrowthReviewUITestFixture.isEnabled { return true }
+        if GrowthReviewUITestFixture.isEnabled {
+            if ProcessInfo.processInfo.arguments.contains("--growth-analytics-sdk-probe"), FirebaseApp.app() == nil {
+                FirebaseApp.configure()
+            }
+            return true
+        }
+        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled { return true }
         #endif
         // アプリ起動回数をインクリメント
         let appUsageCount = UserDefaults.standard.integer(forKey: "appUsageCount") + 1
@@ -103,6 +109,10 @@ struct VoiceMemoApp: App {
         self.playListAdmobUnitId = environmentConfig.playListAdmobKey
 
         #if DEBUG
+        if GrowthReviewUITestFixture.isEnabled,
+           ProcessInfo.processInfo.arguments.contains("--growth-analytics-sdk-probe"), FirebaseApp.app() == nil {
+            FirebaseApp.configure()
+        }
         if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled || GrowthReviewUITestFixture.isEnabled { return }
         #endif
         // 画面から Purchases.shared が参照される前に初期化を完了させる。

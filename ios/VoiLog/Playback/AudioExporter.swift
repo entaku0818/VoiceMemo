@@ -78,8 +78,15 @@ import UIKit
 
 struct ShareSheet: UIViewControllerRepresentable {
     let items: [Any]
+    var onCompletion: ((Bool, Bool) -> Void)?
     func makeUIViewController(context: Context) -> UIActivityViewController {
-        UIActivityViewController(activityItems: items, applicationActivities: nil)
+        let controller = UIActivityViewController(activityItems: items, applicationActivities: nil)
+        if let onCompletion {
+            controller.completionWithItemsHandler = { _, completed, _, error in
+                onCompletion(completed, error != nil)
+            }
+        }
+        return controller
     }
     func updateUIViewController(_ uiViewController: UIActivityViewController, context: Context) {}
 }

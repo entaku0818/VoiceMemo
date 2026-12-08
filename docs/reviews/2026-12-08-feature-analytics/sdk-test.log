@@ -1,0 +1,44 @@
+Test Suite 'Selected tests' started at 2026-12-08 23:27:54.766.
+Test Suite 'VoiLogTests.xctest' started at 2026-12-08 23:27:54.767.
+Test Suite 'RecordingGrowthAnalyticsTests' started at 2026-12-08 23:27:54.767.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testBucketsAndPayloadVocabulary]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testBucketsAndPayloadVocabulary]' passed (0.004 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testOpeningUnsubmittedResultEmitsExecutionBeforeOpenWithoutContent]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testOpeningUnsubmittedResultEmitsExecutionBeforeOpenWithoutContent]' passed (0.066 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testPracticeCompletionDoesNotCountPauseOrRedrawAsAStart]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testPracticeCompletionDoesNotCountPauseOrRedrawAsAStart]' passed (0.063 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testPracticeFailureReportsNoRawErrorAndDoesNotDuplicateRecordingEvents]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testPracticeFailureReportsNoRawErrorAndDoesNotDuplicateRecordingEvents]' passed (0.030 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testReminderOpenOutcomesOnlyOncePerPendingRoute]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testReminderOpenOutcomesOnlyOncePerPendingRoute]' passed (0.096 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testReminderSuccessFailuresAndCancelUseOnlyFixedValues]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testReminderSuccessFailuresAndCancelUseOnlyFixedValues]' passed (0.007 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testSceneAndFilterAreFixedAndNoOpSelectionsAreSuppressed]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testSceneAndFilterAreFixedAndNoOpSelectionsAreSuppressed]' passed (0.031 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testSpeakerFilterAndShareCompletionAreActionBasedAndDeduplicated]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testSpeakerFilterAndShareCompletionAreActionBasedAndDeduplicated]' passed (0.033 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testTypingAndRepeatedSubmitDoNotEmitPerKeyEvents]' started.
+Test Case '-[VoiLogTests.RecordingGrowthAnalyticsTests testTypingAndRepeatedSubmitDoNotEmitPerKeyEvents]' passed (0.033 seconds).
+Test Suite 'RecordingGrowthAnalyticsTests' passed at 2026-12-08 23:27:55.137.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.364 (0.370) seconds
+Test Suite 'VoiLogTests.xctest' passed at 2026-12-08 23:27:55.137.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.364 (0.371) seconds
+Test Suite 'Selected tests' passed at 2026-12-08 23:27:55.137.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.364 (0.371) seconds
+Test Suite 'Selected tests' started at 2026-12-08 23:27:59.631.
+Test Suite 'VoiLogUITests.xctest' started at 2026-12-08 23:27:59.632.
+Test Suite 'RecordingGrowthUITests' started at 2026-12-08 23:27:59.632.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedMinutesSearchAndReminderEditing]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedMinutesSearchAndReminderEditing]' passed (21.398 seconds).
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedSpeakerFilteringAndSharing]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedSpeakerFilteringAndSharing]' passed (21.227 seconds).
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSceneEditingAndPracticePlayback]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSceneEditingAndPracticePlayback]' passed (20.758 seconds).
+Test Suite 'RecordingGrowthUITests' passed at 2026-12-08 23:29:03.022.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 63.383 (63.390) seconds
+Test Suite 'VoiLogUITests.xctest' passed at 2026-12-08 23:29:03.023.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 63.383 (63.390) seconds
+Test Suite 'Selected tests' passed at 2026-12-08 23:29:03.023.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 63.383 (63.392) seconds
+Test session results, code coverage, and logs:
+** TEST SUCCEEDED **

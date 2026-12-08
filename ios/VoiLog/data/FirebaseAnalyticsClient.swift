@@ -46,6 +46,11 @@ extension DependencyValues {
     }
 }
 
+extension FirebaseAnalyticsClient {
+    /// Explicit adapter for opt-in SDK integration checks; does not enable collection.
+    static var live: Self { FirebaseAnalyticsClientKey.liveValue }
+}
+
 // MARK: - Analytics Events
 extension FirebaseAnalyticsClient {
     // Paywall関連のイベント

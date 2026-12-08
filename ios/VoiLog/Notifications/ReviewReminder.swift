@@ -24,6 +24,27 @@ struct ReviewReminderClient {
         }
     }
 
+    func scheduleTracked(_ memoID: UUID, _ date: Date, update: Bool, analytics: FirebaseAnalyticsClient) async throws {
+        do {
+            try await schedule(memoID, date)
+            analytics.recordGrowth(.reminderScheduled(update: update, .success))
+        } catch {
+            let outcome: RecordingGrowthEvent.ReminderOutcome
+            switch error {
+            case Failure.permissionDenied: outcome = .permissionDenied
+            case Failure.pastDate: outcome = .invalidDate
+            default: outcome = .systemFailure
+            }
+            analytics.recordGrowth(.reminderScheduled(update: update, outcome))
+            throw error
+        }
+    }
+
+    func cancelTracked(_ memoID: UUID, analytics: FirebaseAnalyticsClient) {
+        cancel(memoID)
+        analytics.recordGrowth(.reminderCancelled)
+    }
+
     static func identifier(for memoID: UUID) -> String {
         "voilog_review_" + memoID.uuidString
     }
@@ -112,6 +133,7 @@ enum ReviewReminderNavigation {
 struct ReviewReminderView: View {
     let memoID: UUID
     var client: ReviewReminderClient = .live
+    @Dependency(\.firebaseAnalytics) private var analytics
     @Environment(\.dismiss)
     private var dismiss
     @State private var date = Date().addingTimeInterval(3600)
@@ -131,7 +153,7 @@ struct ReviewReminderView: View {
                     Section {
                         LabeledContent(String(localized: "設定済み", table: "ReviewReminder"), value: existingDate.formatted())
                         Button(String(localized: "振り返り通知を解除", table: "ReviewReminder"), role: .destructive) {
-                            client.cancel(memoID)
+                            client.cancelTracked(memoID, analytics: analytics)
                             dismiss()
                         }
                         .accessibilityIdentifier("reviewReminderCancel")
@@ -152,7 +174,7 @@ struct ReviewReminderView: View {
                         errorMessage = nil
                         Task { @MainActor in
                             do {
-                                try await client.schedule(memoID, date)
+                                try await client.scheduleTracked(memoID, date, update: existingDate != nil, analytics: analytics)
                                 dismiss()
                             } catch {
                                 errorMessage = error.localizedDescription

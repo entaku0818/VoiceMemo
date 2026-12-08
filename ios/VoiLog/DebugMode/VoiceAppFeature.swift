@@ -138,6 +138,7 @@ struct VoiceAppFeature {
         switch viewAction {
         case let .openReviewReminder(id):
           if state.recordingFeature.recordingState == .recording || state.recordingFeature.recordingState == .paused || state.recordingFeature.recordingState == .encoding {
+            if state.queuedReviewMemoID != id { analytics.recordGrowth(.reminderOpened(.deferred)) }
             state.queuedReviewMemoID = id
             state.showRecordingLockAlert = true
             return .none

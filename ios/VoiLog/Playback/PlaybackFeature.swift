@@ -15,6 +15,8 @@ struct PlaybackFeature {
   struct State: Equatable {
     var voiceMemos: [VoiceMemo] = []
     var searchQuery: String = ""
+    var lastSubmittedSearch: String?
+    var lastLoggedSceneFilter = "all"
     var isLoading = false
     var currentPlayingMemo: VoiceMemo.ID?
     var playbackState: PlaybackState = .idle
@@ -188,6 +190,8 @@ struct PlaybackFeature {
       case setDurationFilter(DurationFilter)
       case toggleSearchFilters
       case setScene(VoiceMemo.ID, RecordingScene?)
+      case searchSubmitted
+      case searchResultOpened(VoiceMemo.ID, RecordingSearchHit.Source)
       case openReview(VoiceMemo.ID)
 
       // Detail view actions
@@ -261,12 +265,24 @@ struct PlaybackFeature {
   @Dependency(\.nowPlayingClient) var nowPlayingClient
   @Dependency(\.userDefaults) var userDefaults
   @Dependency(\.reviewReminder) var reviewReminder
+  @Dependency(\.firebaseAnalytics) var analytics
 
   var body: some Reducer<State, Action> {
     BindingReducer()
 
     Reduce { state, action in
       switch action {
+      case .binding(\.searchQuery):
+        if state.lastSubmittedSearch != state.searchQuery.trimmingCharacters(in: .whitespacesAndNewlines) {
+          state.lastSubmittedSearch = nil
+        }
+        return .none
+      case .binding(\.sceneFilter):
+        guard state.lastLoggedSceneFilter != state.sceneFilter else { return .none }
+        state.lastLoggedSceneFilter = state.sceneFilter
+        state.lastSubmittedSearch = nil
+        if let filter = RecordingGrowthEvent.Filter(state.sceneFilter) { analytics.recordGrowth(.sceneFilter(filter)) }
+        return .none
       case .binding:
         return .none
 
@@ -303,8 +319,9 @@ struct PlaybackFeature {
             state.abLoopEnd = nil
 
             if let memo = state.voiceMemos.first(where: { $0.id == id }) {
+              recordPracticeRequest(memo)
               publishNowPlayingInfo(memo: memo, elapsedTime: 0, isPlaying: true)
-              return startPlayback(url: memo.url, playSpeed: state.playSpeed, volumeBoost: state.volumeBoost)
+              return startPlayback(url: memo.url, playSpeed: state.playSpeed, volumeBoost: state.volumeBoost, practice: RecordingGrowthEvent.Scene.practice(memo))
             }
           }
           return .none
@@ -321,6 +338,7 @@ struct PlaybackFeature {
               // ロック画面等で一時停止していた場合は、同じ位置から再開する
               state.playbackState = .playing
               if let memo = state.voiceMemos.first(where: { $0.id == id }) {
+                recordPracticeRequest(memo)
                 publishNowPlayingInfo(memo: memo, elapsedTime: state.currentTime, isPlaying: true)
               }
               return .run { _ in await audioPlayer.resume() }
@@ -328,8 +346,9 @@ struct PlaybackFeature {
               // 停止中の場合は再生開始
               state.playbackState = .playing
               if let memo = state.voiceMemos.first(where: { $0.id == id }) {
+                recordPracticeRequest(memo)
                 publishNowPlayingInfo(memo: memo, elapsedTime: 0, isPlaying: true)
-                return startPlayback(url: memo.url, playSpeed: state.playSpeed, volumeBoost: state.volumeBoost)
+                return startPlayback(url: memo.url, playSpeed: state.playSpeed, volumeBoost: state.volumeBoost, practice: RecordingGrowthEvent.Scene.practice(memo))
               }
             }
           } else {
@@ -341,8 +360,9 @@ struct PlaybackFeature {
             state.abLoopEnd = nil
 
             if let memo = state.voiceMemos.first(where: { $0.id == id }) {
+              recordPracticeRequest(memo)
               publishNowPlayingInfo(memo: memo, elapsedTime: 0, isPlaying: true)
-              return startPlayback(url: memo.url, playSpeed: state.playSpeed, volumeBoost: state.volumeBoost)
+              return startPlayback(url: memo.url, playSpeed: state.playSpeed, volumeBoost: state.volumeBoost, practice: RecordingGrowthEvent.Scene.practice(memo))
             }
           }
           return .none
@@ -444,13 +464,28 @@ struct PlaybackFeature {
         case let .setScene(id, scene):
           guard let index = state.voiceMemos.firstIndex(where: { $0.id == id }) else { return .none }
           let tags = RecordingScene.replacingScene(in: state.voiceMemos[index].tags, with: scene)
+          guard tags != state.voiceMemos[index].tags else { return .none }
           state.voiceMemos[index].tags = tags
+          analytics.recordGrowth(.sceneSet(.init(scene)))
           return .run { _ in await voiceMemoRepository.updateTags(id, tags) }
+
+        case .searchSubmitted:
+          recordSearchIfNeeded(&state)
+          return .none
+
+        case let .searchResultOpened(id, source):
+          guard let memo = state.voiceMemos.first(where: { $0.id == id }),
+                memo.searchHits(for: state.searchQuery).contains(where: { $0.source == source }) else { return .none }
+          recordSearchIfNeeded(&state)
+          analytics.recordGrowth(.searchOpened(source))
+          return .none
 
         case let .openReview(id):
           state.pendingReviewMemoID = id
           state.searchQuery = ""
+          state.lastSubmittedSearch = nil
           state.sceneFilter = "all"
+          state.lastLoggedSceneFilter = "all"
           state.durationFilter = .all
           return loadMemos()
 
@@ -459,6 +494,7 @@ struct PlaybackFeature {
           return .none
 
         case let .setDurationFilter(filter):
+          if state.durationFilter != filter { state.lastSubmittedSearch = nil }
           state.durationFilter = filter
           return .none
 
@@ -723,10 +759,12 @@ struct PlaybackFeature {
         if let id = state.pendingReviewMemoID {
           state.pendingReviewMemoID = nil
           if memos.contains(where: { $0.id == id }) {
+            analytics.recordGrowth(.reminderOpened(.success))
             state.selectedMemoForDetails = id
             state.showDetailSheet = true
           } else {
             state.reviewTargetMissing = true
+            analytics.recordGrowth(.reminderOpened(.missing))
           }
         }
 
@@ -769,7 +807,7 @@ struct PlaybackFeature {
         state.currentPlayingMemo = nil
         state.currentTime = 0
         nowPlayingClient.update(nil)
-        return .none
+        return .cancel(id: CancelID.playback)
 
       case .audioPlayerDidFinish:
         if state.isRepeatOne, let memo = state.voiceMemos.first(where: { $0.id == state.currentPlayingMemo }) {
@@ -830,6 +868,20 @@ struct PlaybackFeature {
         return .none
       }
     }
+  }
+
+  private func recordPracticeRequest(_ memo: VoiceMemo) {
+    if let scene = RecordingGrowthEvent.Scene.practice(memo) { analytics.recordGrowth(.practicePlayback(scene, .requested)) }
+  }
+
+  private func recordSearchIfNeeded(_ state: inout State) {
+    let query = state.searchQuery.trimmingCharacters(in: .whitespacesAndNewlines)
+    guard !query.isEmpty, state.lastSubmittedSearch != query else { return }
+    state.lastSubmittedSearch = query // Local-only deduplication; never put this in a payload.
+    let count = state.voiceMemos.filter {
+      $0.matchesSceneFilter(state.sceneFilter) && state.durationFilter.matches(duration: $0.duration) && !$0.searchHits(for: query).isEmpty
+    }.count
+    analytics.recordGrowth(.searchExecuted(.init(count: count)))
   }
 
   private func loadMemos() -> Effect<Action> {
@@ -899,16 +951,20 @@ struct PlaybackFeature {
     return .none
   }
 
-  private func startPlayback(url: URL, startTime: TimeInterval = 0, playSpeed: AudioPlayerClient.PlaybackSpeed = .normal, volumeBoost: Float = 1.0) -> Effect<Action> {
+  private func startPlayback(url: URL, startTime: TimeInterval = 0, playSpeed: AudioPlayerClient.PlaybackSpeed = .normal, volumeBoost: Float = 1.0, practice: RecordingGrowthEvent.Scene? = nil) -> Effect<Action> {
     .run { send in
       // 音声再生開始
       async let playback: Void = {
         do {
-          _ = try await audioPlayer.play(url, startTime, playSpeed, false, volumeBoost)
+          let completed = try await audioPlayer.play(url, startTime, playSpeed, false, volumeBoost)
+          guard !Task.isCancelled else { return }
+          if let practice { analytics.recordGrowth(.practicePlayback(practice, completed ? .completed : .failed)) }
           await send(.audioPlayerDidFinish)
         } catch is CancellationError {
           // A replaced playback session must not reset the new session.
         } catch {
+          guard !Task.isCancelled else { return }
+          if let practice { analytics.recordGrowth(.practicePlayback(practice, .failed)) }
           await send(.playbackFinished)
         }
       }()
@@ -1139,6 +1195,8 @@ struct PlaybackView: View {
 
             TextField(String(localized: "録音を検索..."), text: $store.searchQuery)
                 .textFieldStyle(.roundedBorder)
+                .submitLabel(.search)
+                .onSubmit { send(.searchSubmitted) }
 
             searchFilterToggleButton
         }
@@ -1352,6 +1410,7 @@ struct PlaybackView: View {
         .buttonStyle(.borderless)
         ForEach(memo.searchHits(for: store.searchQuery)) { hit in
           Button {
+            send(.searchResultOpened(memo.id, hit.source))
             if hit.source == .title { send(.showMemoDetails(memo.id)) } else { searchResult = hit }
           } label: {
             VStack(alignment: .leading, spacing: 2) {
