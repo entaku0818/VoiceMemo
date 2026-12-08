@@ -1,0 +1,852 @@
+[
+  {
+    "locale": "cs",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ur-PK",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "no",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ko",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "zh-Hans",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "da",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "pl",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "mr-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "pt-PT",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ca",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "hi",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "fr-CA",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "es-ES",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "sk",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "en-US",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "th",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "hu",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "es-MX",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "pa-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "vi",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ru",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ta-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "tr",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "bn-BD",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "zh-Hant",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "te-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "or-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "sv",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "hr",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "pt-BR",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ml-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "kn-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "el",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ms",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "it",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "uk",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ro",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "fi",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "he",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "en-CA",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ar-SA",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "en-GB",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "id",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "fr-FR",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "nl-NL",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "en-AU",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "sl-SI",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "gu-IN",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      },
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "ja",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  },
+  {
+    "locale": "de-DE",
+    "notes_match": true,
+    "sets": [
+      {
+        "type": "APP_IPAD_PRO_3GEN_129",
+        "count": 7
+      },
+      {
+        "type": "APP_IPHONE_67",
+        "count": 8
+      }
+    ],
+    "asset_states": [
+      "COMPLETE"
+    ]
+  }
+]
