@@ -1,2 +1,2 @@
-1.17.7
-Added a Simplified Chinese App Preview. No changes to in-app functionality.
+1.18.0
+Organize recordings by scene, search saved transcripts and meeting minutes, and review or share text by speaker. Set reminders for selected recordings and find practice recordings to listen again.

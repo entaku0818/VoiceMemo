@@ -1,2 +1,2 @@
-1.17.6
-Uygulama simgesi seçenekleri 14’e çıkarıldı. Premium ile istediğiniz HEX renginde PNG simgesi dışa aktarabilir ve Kestirmeler ile Ana Ekrana elle ekleyebilirsiniz.
+1.18.0
+Kayıtları kullanım alanına göre düzenleme, kaydedilmiş dökümlerde ve toplantı notlarında arama, konuşmacıya göre inceleme ve paylaşma, seçili kayıtlar için hatırlatıcılar ve alıştırma kayıtlarına erişim eklendi.

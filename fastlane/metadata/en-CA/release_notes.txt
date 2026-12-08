@@ -1,2 +1,2 @@
-1.17.6
-Expanded app icons to 14 choices. Premium users can now export an icon PNG in any HEX color for manual use with Shortcuts on the Home Screen.
+1.18.0
+Organize recordings by scene, search saved transcripts and meeting minutes, and review or share text by speaker. Set reminders for selected recordings and find practice recordings to listen again.

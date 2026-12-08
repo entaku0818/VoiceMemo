@@ -1,2 +1,2 @@
-1.17.6
-Izbiro ikon aplikacije smo razširili na 14. S Premium lahko izvozite ikono PNG v poljubni barvi HEX in jo ročno dodate na domači zaslon z aplikacijo Bližnjice.
+1.18.0
+Dodani so razvrščanje posnetkov po uporabi, iskanje po shranjenih prepisih in zapisnikih, pregled in deljenje po govorcu, opomniki za izbrane posnetke ter dostop do posnetkov za vajo.

@@ -1,2 +1,2 @@
-1.17.6
-Am extins selecția la 14 pictograme ale aplicației. Cu Premium puteți exporta o pictogramă PNG în orice culoare HEX pentru a o adăuga manual pe ecranul principal folosind Scurtături.
+1.18.0
+Organizați înregistrările după utilizare, căutați în transcrieri și procese-verbale salvate și revizuiți sau distribuiți textul după vorbitor. Am adăugat mementouri pentru înregistrările selectate și acces la înregistrările de exercițiu.

@@ -1,2 +1,2 @@
-1.17.6
-Pilihan ikon aplikasi ditambah kepada 14. Pengguna Premium kini boleh mengeksport ikon PNG dalam sebarang warna HEX untuk ditambah secara manual ke Skrin Utama menggunakan Pintasan.
+1.18.0
+Susun rakaman mengikut kegunaan, cari transkrip dan minit mesyuarat tersimpan serta semak atau kongsi teks mengikut penutur. Ditambah peringatan rakaman terpilih dan akses kepada rakaman latihan.

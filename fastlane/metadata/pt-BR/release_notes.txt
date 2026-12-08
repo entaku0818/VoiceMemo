@@ -1,2 +1,2 @@
-1.17.6
-Agora você pode escolher entre 14 ícones do app. Com Premium, exporte um ícone PNG em qualquer cor HEX para adicionar manualmente à Tela de Início usando Atalhos.
+1.18.0
+Organize gravações por utilização, pesquise transcrições e atas guardadas e reveja ou partilhe texto por interveniente. Adicionámos lembretes para gravações selecionadas e acesso às gravações de treino.

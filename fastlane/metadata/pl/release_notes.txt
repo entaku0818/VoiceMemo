@@ -1,2 +1,2 @@
-1.17.6
-Rozszerzyliśmy wybór ikon aplikacji do 14. Użytkownicy Premium mogą eksportować ikonę PNG w dowolnym kolorze HEX i ręcznie dodawać ją do ekranu początkowego za pomocą Skrótów.
+1.18.0
+Dodano porządkowanie nagrań według zastosowania, wyszukiwanie w zapisanych transkrypcjach i protokołach, przeglądanie i udostępnianie według mówcy, przypomnienia o wybranych nagraniach i dostęp do nagrań ćwiczeniowych.

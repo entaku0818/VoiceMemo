@@ -1,2 +1,2 @@
-1.17.6
-Tăng lên 14 lựa chọn biểu tượng ứng dụng. Với Premium, bạn có thể xuất biểu tượng PNG theo mã màu HEX bất kỳ để tự thêm vào Màn hình chính bằng Phím tắt.
+1.18.0
+Thêm sắp xếp bản ghi theo mục đích, tìm kiếm bản chép lời và biên bản đã lưu, xem lại và chia sẻ theo người nói, nhắc nhở cho bản ghi đã chọn và lối vào bản ghi luyện tập.

@@ -1,2 +1,2 @@
-1.17.6
-Výběr ikon aplikace jsme rozšířili na 14. S Premium můžete exportovat ikonu PNG v libovolné barvě HEX a ručně ji přidat na plochu pomocí Zkratek.
+1.18.0
+Přidáno třídění nahrávek podle použití, hledání v uložených přepisech a zápisech, prohlížení a sdílení podle mluvčího, připomínky vybraných nahrávek a přístup k nahrávkám pro cvičení.

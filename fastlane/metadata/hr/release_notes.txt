@@ -1,2 +1,2 @@
-1.17.6
-Izbor ikona aplikacije proširen je na 14. Uz Premium možete izvesti PNG ikonu u bilo kojoj HEX boji i ručno je dodati na početni zaslon putem Prečaca.
+1.18.0
+Dodani su organiziranje snimki prema namjeni, pretraživanje spremljenih prijepisa i zapisnika, pregled i dijeljenje po govorniku, podsjetnici za odabrane snimke i pristup snimkama za vježbu.

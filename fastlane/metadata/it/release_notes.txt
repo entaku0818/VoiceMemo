@@ -1,2 +1,2 @@
-1.17.6
-Ora puoi scegliere tra 14 icone dell’app. Con Premium puoi esportare un’icona PNG in qualsiasi colore HEX da aggiungere manualmente alla schermata Home con Comandi Rapidi.
+1.18.0
+Organizza le registrazioni per utilizzo, cerca nelle trascrizioni e nei verbali salvati e rivedi o condividi il testo per interlocutore. Aggiunti promemoria per le registrazioni selezionate e un accesso alle registrazioni di esercitazione.

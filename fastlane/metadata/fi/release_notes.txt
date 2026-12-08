@@ -1,2 +1,2 @@
-1.17.6
-Sovelluskuvakkeita on nyt 14. Premiumilla voit viedä PNG-kuvakkeen missä tahansa HEX-värissä ja lisätä sen käsin Koti-valikkoon Pikakomentojen avulla.
+1.18.0
+Järjestä tallenteet käyttötarkoituksen mukaan, hae tallennetuista litteroinneista ja muistioista sekä tarkastele tai jaa tekstiä puhujittain. Lisätty muistutukset valituille tallenteille ja pääsy harjoitustallenteisiin.

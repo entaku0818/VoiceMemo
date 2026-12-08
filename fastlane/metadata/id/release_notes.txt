@@ -1,2 +1,2 @@
-1.17.6
-Pilihan ikon aplikasi kini menjadi 14. Dengan Premium, Anda dapat mengekspor ikon PNG dalam warna HEX apa pun untuk ditambahkan secara manual ke Layar Utama menggunakan Pintasan.
+1.18.0
+Atur rekaman berdasarkan penggunaan, cari transkrip dan notulen tersimpan, serta tinjau atau bagikan teks per pembicara. Ditambahkan pengingat rekaman pilihan dan akses ke rekaman latihan.

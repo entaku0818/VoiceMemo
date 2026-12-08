@@ -1,2 +1,2 @@
-1.17.6
-Ahora puedes elegir entre 14 iconos de la app. Con Premium, exporta un icono PNG con cualquier color HEX para añadirlo manualmente a la pantalla de inicio con Atajos.
+1.18.0
+Organiza grabaciones por uso, busca en transcripciones y actas guardadas, y revisa o comparte el texto por hablante. Añadimos recordatorios para grabaciones elegidas y un acceso a las grabaciones de práctica.

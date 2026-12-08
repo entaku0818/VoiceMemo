@@ -1,2 +1,2 @@
-1.17.6
-Die Auswahl umfasst jetzt 14 App-Symbole. Mit Premium können Sie ein Symbol als PNG in einer beliebigen HEX-Farbe exportieren und mit Kurzbefehle manuell zum Home-Bildschirm hinzufügen.
+1.18.0
+Aufnahmen nach Anlass ordnen, gespeicherte Transkripte und Besprechungsnotizen durchsuchen und Texte nach Sprecher ansehen oder teilen. Erinnerungen für ausgewählte Aufnahmen und ein schneller Zugang zu Übungsaufnahmen wurden hinzugefügt.

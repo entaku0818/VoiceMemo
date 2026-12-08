@@ -1,2 +1,2 @@
-1.17.6
-Choisissez parmi 14 icônes d’app. Avec Premium, exportez une icône PNG dans la couleur HEX de votre choix pour l’ajouter manuellement à l’écran d’accueil avec Raccourcis.
+1.18.0
+Classez les enregistrements par usage, recherchez dans les transcriptions et comptes rendus enregistrés, puis relisez ou partagez le texte par intervenant. Ajout de rappels pour les enregistrements choisis et d’un accès aux enregistrements d’entraînement.

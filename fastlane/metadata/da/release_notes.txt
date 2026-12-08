@@ -1,2 +1,2 @@
-1.17.6
-Der er nu 14 appikoner at vælge imellem. Med Premium kan du eksportere et PNG-ikon i en valgfri HEX-farve og manuelt føje det til hjemmeskærmen med Genveje.
+1.18.0
+Organisér optagelser efter brug, søg i gemte transskriptioner og referater, og gennemgå eller del tekst efter taler. Tilføjet påmindelser om valgte optagelser og adgang til øvelsesoptagelser.

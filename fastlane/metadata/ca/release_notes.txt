@@ -1,2 +1,2 @@
-1.17.6
-Ara pots triar entre 14 icones de l’app. Amb Premium pots exportar una icona PNG amb qualsevol color HEX per afegir-la manualment a la pantalla d’inici amb Dreceres.
+1.18.0
+Organitza les gravacions per ús, cerca transcripcions i actes desades i revisa o comparteix el text per parlant. Hem afegit recordatoris per a gravacions seleccionades i accés a les gravacions de pràctica.

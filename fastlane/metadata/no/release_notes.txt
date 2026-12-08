@@ -1,2 +1,2 @@
-1.17.6
-Nå kan du velge mellom 14 appikoner. Med Premium kan du eksportere et PNG-ikon i en valgfri HEX-farge og legge det til manuelt på Hjem-skjermen med Snarveier.
+1.18.0
+Organiser opptak etter bruk, søk i lagrede transkripsjoner og referater, og se gjennom eller del tekst per taler. Lagt til påminnelser for valgte opptak og tilgang til øvingsopptak.

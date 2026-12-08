@@ -1,2 +1,2 @@
-1.17.6
-Az alkalmazásikonok választékát 14-re bővítettük. A Premium segítségével bármilyen HEX-színű PNG-ikont exportálhat, és a Parancsokkal kézzel hozzáadhatja a Főképernyőhöz.
+1.18.0
+Felvételek rendezése felhasználási cél szerint, keresés a mentett átiratokban és jegyzőkönyvekben, szövegek áttekintése és megosztása beszélőnként, emlékeztetők és gyakorlófelvételek gyors elérése.

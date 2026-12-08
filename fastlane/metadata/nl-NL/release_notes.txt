@@ -1,2 +1,2 @@
-1.17.6
-Je kunt nu kiezen uit 14 appiconen. Met Premium kun je een PNG-icoon in elke HEX-kleur exporteren en handmatig aan het beginscherm toevoegen met Opdrachten.
+1.18.0
+Orden opnamen op gebruik, doorzoek opgeslagen transcripties en notulen en bekijk of deel tekst per spreker. Herinneringen voor geselecteerde opnamen en toegang tot oefenopnamen toegevoegd.

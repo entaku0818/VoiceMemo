@@ -1,2 +1,2 @@
-1.17.6
-Nu finns 14 appikoner att välja mellan. Med Premium kan du exportera en PNG-ikon i valfri HEX-färg och manuellt lägga till den på hemskärmen med Genvägar.
+1.18.0
+Ordna inspelningar efter användning, sök i sparade transkriptioner och mötesanteckningar och granska eller dela text per talare. Påminnelser för valda inspelningar och åtkomst till övningsinspelningar har lagts till.
