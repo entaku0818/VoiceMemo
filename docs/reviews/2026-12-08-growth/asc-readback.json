@@ -1,0 +1,629 @@
+{
+  "checked_at": "2026-12-08T13:17:36.786164+00:00",
+  "versions": [
+    {
+      "id": "5451352a-22d9-420c-adf3-f334f7426a88",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.7",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-12-03T06:15:46-08:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "b59e8bde-f370-4aab-b715-c361207454a5",
+          "attributes": {
+            "description": "会議・講義・インタビューを録音して、AIで文字起こし。シンプル録音（VoiLog）は、音声を残す、聞き返す、内容を整理するためのボイスレコーダーです。\n\n【会議の記録を、振り返りやすく】\n1タップで録音を開始。録音後はAI文字起こしで会話をテキストに変換できます。プレミアムでは、文字起こし結果から要約とTODOを含む議事録を作成できます。\n\n【講義の復習や語学学習に】\n聞きたい区間を繰り返すABリピートと、0.5〜2.0倍の再生速度変更に対応。難しい発音をゆっくり確認したり、録音した講義を聞き返したりできます。\n\n【録音と再生】\n・WAV / AAC（M4A）形式で録音\n・バックグラウンド録音・再生\n・波形で録音を確認\n・再生位置の移動、早送り・巻き戻し\n・1曲・全体のリピート再生\n\n【整理と共有】\n・プレイリストで会議や授業ごとに整理\n・ファイル名の変更・並べ替え\n・録音データの共有\n・iCloud同期に対応\n\n【AI機能について】\nAI文字起こしは、広告を視聴して利用する方法とプレミアムで利用する方法があります。議事録の作成はプレミアム機能です。利用条件はアプリ内でご確認ください。\nクラウドAIの利用にはインターネット接続とデータ送信への同意が必要です。文字起こしや要約の結果は、録音した音声とあわせてご確認ください。\n\n日々の音声メモから仕事の打ち合わせ、学習の記録まで。まずは必要な音声を録音して、聞き返してみてください。",
+            "locale": "ja",
+            "keywords": "ボイスメモ,取材,語学,授業,再生,倍速,バックグラウンド,インタビュー",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議や講義を録音して、AIで文字起こし。プレミアムなら要約・TODOを含む議事録も作成できます。語学学習にはABリピートと再生速度変更。録音はプレイリストで整理して、必要な音声をすぐに聞き返せます。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "1.17.7\n中国語（簡体字）のAppプレビューを追加しました。アプリ内の機能変更はありません。"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/b59e8bde-f370-4aab-b715-c361207454a5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7f9067d6-738e-4e2f-a336-0906df531ea5",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.6",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-11-28T23:50:44-08:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "e54766f7-a172-4cfb-8f0f-095ec0cbcf95",
+          "attributes": {
+            "description": "会議・講義・インタビューを録音して、AIで文字起こし。シンプル録音（VoiLog）は、音声を残す、聞き返す、内容を整理するためのボイスレコーダーです。\n\n【会議の記録を、振り返りやすく】\n1タップで録音を開始。録音後はAI文字起こしで会話をテキストに変換できます。プレミアムでは、文字起こし結果から要約とTODOを含む議事録を作成できます。\n\n【講義の復習や語学学習に】\n聞きたい区間を繰り返すABリピートと、0.5〜2.0倍の再生速度変更に対応。難しい発音をゆっくり確認したり、録音した講義を聞き返したりできます。\n\n【録音と再生】\n・WAV / AAC（M4A）形式で録音\n・バックグラウンド録音・再生\n・波形で録音を確認\n・再生位置の移動、早送り・巻き戻し\n・1曲・全体のリピート再生\n\n【整理と共有】\n・プレイリストで会議や授業ごとに整理\n・ファイル名の変更・並べ替え\n・録音データの共有\n・iCloud同期に対応\n\n【AI機能について】\nAI文字起こしは、広告を視聴して利用する方法とプレミアムで利用する方法があります。議事録の作成はプレミアム機能です。利用条件はアプリ内でご確認ください。\nクラウドAIの利用にはインターネット接続とデータ送信への同意が必要です。文字起こしや要約の結果は、録音した音声とあわせてご確認ください。\n\n日々の音声メモから仕事の打ち合わせ、学習の記録まで。まずは必要な音声を録音して、聞き返してみてください。",
+            "locale": "ja",
+            "keywords": "ボイスメモ,取材,語学,授業,再生,倍速,バックグラウンド,インタビュー",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議や講義を録音して、AIで文字起こし。プレミアムなら要約・TODOを含む議事録も作成できます。語学学習にはABリピートと再生速度変更。録音はプレイリストで整理して、必要な音声をすぐに聞き返せます。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "1.17.6\nアプリアイコンを全14種類に増やしました。プレミアムでは、カラーコードで指定した色のアイコンPNG画像を書き出せます。画像はショートカットでホーム画面に追加できます。アプリ本体のアイコンを任意色に変更する機能ではありません。"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/e54766f7-a172-4cfb-8f0f-095ec0cbcf95"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dc70721d-3f3f-4844-a339-ed8fe77af270",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.5",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-11-21T05:34:38-08:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "1eb01b4d-1e0e-4d77-ae30-061088b24317",
+          "attributes": {
+            "description": "会議・講義・インタビューを録音して、AIで文字起こし。シンプル録音（VoiLog）は、音声を残す、聞き返す、内容を整理するためのボイスレコーダーです。\n\n【会議の記録を、振り返りやすく】\n1タップで録音を開始。録音後はAI文字起こしで会話をテキストに変換できます。プレミアムでは、文字起こし結果から要約とTODOを含む議事録を作成できます。\n\n【講義の復習や語学学習に】\n聞きたい区間を繰り返すABリピートと、0.5〜2.0倍の再生速度変更に対応。難しい発音をゆっくり確認したり、録音した講義を聞き返したりできます。\n\n【録音と再生】\n・WAV / AAC（M4A）形式で録音\n・バックグラウンド録音・再生\n・波形で録音を確認\n・再生位置の移動、早送り・巻き戻し\n・1曲・全体のリピート再生\n\n【整理と共有】\n・プレイリストで会議や授業ごとに整理\n・ファイル名の変更・並べ替え\n・録音データの共有\n・iCloud同期に対応\n\n【AI機能について】\nAI文字起こしは、広告を視聴して利用する方法とプレミアムで利用する方法があります。議事録の作成はプレミアム機能です。利用条件はアプリ内でご確認ください。\nクラウドAIの利用にはインターネット接続とデータ送信への同意が必要です。文字起こしや要約の結果は、録音した音声とあわせてご確認ください。\n\n日々の音声メモから仕事の打ち合わせ、学習の記録まで。まずは必要な音声を録音して、聞き返してみてください。",
+            "locale": "ja",
+            "keywords": "ボイスメモ,取材,語学,授業,再生,倍速,バックグラウンド,インタビュー",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議や講義を録音して、AIで文字起こし。プレミアムなら要約・TODOを含む議事録も作成できます。語学学習にはABリピートと再生速度変更。録音はプレイリストで整理して、必要な音声をすぐに聞き返せます。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "1.17.5\n無料版の録音詳細画面にバナー広告を追加しました。広告のプライバシー設定と、プレミアムの購入状態の反映を改善しました。"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/1eb01b4d-1e0e-4d77-ae30-061088b24317"
+          }
+        }
+      ]
+    },
+    {
+      "id": "330f9186-4902-4fec-9b66-602ce95e7f86",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.4",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-11-07T23:10:04-08:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "d06ed80a-0eac-4135-a9bc-3d346517c66e",
+          "attributes": {
+            "description": "会議・講義・インタビューを録音して、AIで文字起こし。シンプル録音（VoiLog）は、音声を残す、聞き返す、内容を整理するためのボイスレコーダーです。\n\n【会議の記録を、振り返りやすく】\n1タップで録音を開始。録音後はAI文字起こしで会話をテキストに変換できます。プレミアムでは、文字起こし結果から要約とTODOを含む議事録を作成できます。\n\n【講義の復習や語学学習に】\n聞きたい区間を繰り返すABリピートと、0.5〜2.0倍の再生速度変更に対応。難しい発音をゆっくり確認したり、録音した講義を聞き返したりできます。\n\n【録音と再生】\n・WAV / AAC（M4A）形式で録音\n・バックグラウンド録音・再生\n・波形で録音を確認\n・再生位置の移動、早送り・巻き戻し\n・1曲・全体のリピート再生\n\n【整理と共有】\n・プレイリストで会議や授業ごとに整理\n・ファイル名の変更・並べ替え\n・録音データの共有\n・iCloud同期に対応\n\n【AI機能について】\nAI文字起こしは、広告を視聴して利用する方法とプレミアムで利用する方法があります。議事録の作成はプレミアム機能です。利用条件はアプリ内でご確認ください。\nクラウドAIの利用にはインターネット接続とデータ送信への同意が必要です。文字起こしや要約の結果は、録音した音声とあわせてご確認ください。\n\n日々の音声メモから仕事の打ち合わせ、学習の記録まで。まずは必要な音声を録音して、聞き返してみてください。",
+            "locale": "ja",
+            "keywords": "ボイスメモ,取材,語学,授業,再生,倍速,バックグラウンド,インタビュー",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議や講義を録音して、AIで文字起こし。プレミアムなら要約・TODOを含む議事録も作成できます。語学学習にはABリピートと再生速度変更。録音はプレイリストで整理して、必要な音声をすぐに聞き返せます。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "1.17.4\nアプリ内ライブラリを更新し、App Storeの紹介文を見直しました。"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d06ed80a-0eac-4135-a9bc-3d346517c66e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eb7bd6c8-93c3-4332-9579-c17103a9901e",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.3",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-10-27T02:13:45-07:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "8cebb175-6fb0-4409-bca2-92f80b2e40b1",
+          "attributes": {
+            "description": "スマホを閉じても止まらないバックグラウンド録音。会議・授業・語学学習まで、1タップで即スタートできるシンプルなボイスレコーダーです。\n\n語学学習のシャドーイング、アイデアのメモ、取材録音まで幅広く活躍。高音質WAV/AACで記録し、プレイリスト管理ですっきり整理できます。\n\n【録音機能】\n・高音質WAV / AAC(M4A)形式での録音\n・波形エディタで録音を可視化\n・バックグラウンド録音\n・1タップでかんたん録音開始\n\n【再生機能】\n・バックグラウンド再生\n・AB区間リピート（任意の区間を繰り返し再生）\n・再生スピード変更（0.5x〜2.0x）\n・10秒/60秒の早送り・巻き戻し\n・リピート再生（1曲・全体）\n・プレイリスト作成・管理\n・ファイル名の変更・並べ替え\n\n【その他】\n・iCloud同期対応\n・録音データの共有\n・シンプルで使いやすいデザイン\n\n【文字起こし — 新機能】\n・Gemini AIによる自動文字起こし\n・広告を見るだけで無料利用\n・プレミアムで回数制限なし\n\n会議の録音から語学学習、アイデアのメモまで、あらゆる場面で活躍します。ぜひお試しください。",
+            "locale": "ja",
+            "keywords": "音声録音,録音アプリ,インタビュー,取材,商談,セミナー,文字起こし,バックグラウンド,ステレオ",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議や講義を録音して、AIで文字起こし。プレミアムなら要約・TODOを含む議事録も作成できます。語学学習にはABリピートと再生速度変更。録音はプレイリストで整理して、必要な音声をすぐに聞き返せます。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "1.17.3\n録音の詳細画面に再生操作を追加しました。再生位置の移動、10秒戻し・送り、倍速選択ができます。一時停止した位置から再開できるよう改善しました。"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/8cebb175-6fb0-4409-bca2-92f80b2e40b1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e953ab92-afcd-4a32-b087-a18f8ca92351",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.2",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-10-23T06:30:39-07:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "29420e23-eac1-4ef3-b57c-ae509939b61d",
+          "attributes": {
+            "description": "スマホを閉じても止まらないバックグラウンド録音。会議・授業・語学学習まで、1タップで即スタートできるシンプルなボイスレコーダーです。\n\n語学学習のシャドーイング、アイデアのメモ、取材録音まで幅広く活躍。高音質WAV/AACで記録し、プレイリスト管理ですっきり整理できます。\n\n【録音機能】\n・高音質WAV / AAC(M4A)形式での録音\n・波形エディタで録音を可視化\n・バックグラウンド録音\n・1タップでかんたん録音開始\n\n【再生機能】\n・バックグラウンド再生\n・AB区間リピート（任意の区間を繰り返し再生）\n・再生スピード変更（0.5x〜2.0x）\n・10秒/60秒の早送り・巻き戻し\n・リピート再生（1曲・全体）\n・プレイリスト作成・管理\n・ファイル名の変更・並べ替え\n\n【その他】\n・iCloud同期対応\n・録音データの共有\n・シンプルで使いやすいデザイン\n\n【文字起こし — 新機能】\n・Gemini AIによる自動文字起こし\n・広告を見るだけで無料利用\n・プレミアムで回数制限なし\n\n会議の録音から語学学習、アイデアのメモまで、あらゆる場面で活躍します。ぜひお試しください。",
+            "locale": "ja",
+            "keywords": "音声録音,録音アプリ,インタビュー,取材,商談,セミナー,文字起こし,バックグラウンド,ステレオ",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": null,
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "1.17.2\niOS 27.1向けにアプリを更新しました。\n起動直後にアプリが終了することがある問題を修正しました。\n起動時の広告読み込み処理を改善しました。"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/29420e23-eac1-4ef3-b57c-ae509939b61d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8fd76324-3c5d-444f-b988-ba3af0662a63",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.1",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "AFTER_APPROVAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-10-20T10:30:24-07:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "cac6a06d-59d4-4ef2-9f9a-c408a56f218b",
+          "attributes": {
+            "description": "スマホを閉じても止まらないバックグラウンド録音。会議・授業・語学学習まで、1タップで即スタートできるシンプルなボイスレコーダーです。\n\n語学学習のシャドーイング、アイデアのメモ、取材録音まで幅広く活躍。高音質WAV/AACで記録し、プレイリスト管理ですっきり整理できます。\n\n【録音機能】\n・高音質WAV / AAC(M4A)形式での録音\n・波形エディタで録音を可視化\n・バックグラウンド録音\n・1タップでかんたん録音開始\n\n【再生機能】\n・バックグラウンド再生\n・AB区間リピート（任意の区間を繰り返し再生）\n・再生スピード変更（0.5x〜2.0x）\n・10秒/60秒の早送り・巻き戻し\n・リピート再生（1曲・全体）\n・プレイリスト作成・管理\n・ファイル名の変更・並べ替え\n\n【その他】\n・iCloud同期対応\n・録音データの共有\n・シンプルで使いやすいデザイン\n\n【文字起こし — 新機能】\n・Gemini AIによる自動文字起こし\n・広告を見るだけで無料利用\n・プレミアムで回数制限なし\n\n会議の録音から語学学習、アイデアのメモまで、あらゆる場面で活躍します。ぜひお試しください。",
+            "locale": "ja",
+            "keywords": "音声録音,録音アプリ,インタビュー,取材,商談,セミナー,文字起こし,バックグラウンド,ステレオ",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議・講義・語学学習まで、シンプルに録音。高音質WAV/AACで記録し、プレイリストで整理。文字起こし利用にも最適。バックグラウンド録音・iCloud同期対応。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "1.17.1\nプレミアム購入画面の読み込みと購入処理の安定性を改善しました。"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/cac6a06d-59d4-4ef2-9f9a-c408a56f218b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1e7f49cf-1fa0-4a0d-ad43-d37fdef296d3",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.17.0",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-10-11T08:35:24-07:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "d21afcab-842d-4aee-b833-dcf614eec7c5",
+          "attributes": {
+            "description": "スマホを閉じても止まらないバックグラウンド録音。会議・授業・語学学習まで、1タップで即スタートできるシンプルなボイスレコーダーです。\n\n語学学習のシャドーイング、アイデアのメモ、取材録音まで幅広く活躍。高音質WAV/AACで記録し、プレイリスト管理ですっきり整理できます。\n\n【録音機能】\n・高音質WAV / AAC(M4A)形式での録音\n・波形エディタで録音を可視化\n・バックグラウンド録音\n・1タップでかんたん録音開始\n\n【再生機能】\n・バックグラウンド再生\n・AB区間リピート（任意の区間を繰り返し再生）\n・再生スピード変更（0.5x〜2.0x）\n・10秒/60秒の早送り・巻き戻し\n・リピート再生（1曲・全体）\n・プレイリスト作成・管理\n・ファイル名の変更・並べ替え\n\n【その他】\n・iCloud同期対応\n・録音データの共有\n・シンプルで使いやすいデザイン\n\n【文字起こし — 新機能】\n・Gemini AIによる自動文字起こし\n・広告を見るだけで無料利用\n・プレミアムで回数制限なし\n\n会議の録音から語学学習、アイデアのメモまで、あらゆる場面で活躍します。ぜひお試しください。",
+            "locale": "ja",
+            "keywords": "音声録音,録音アプリ,インタビュー,取材,商談,セミナー,文字起こし,バックグラウンド,ステレオ",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議・講義・語学学習まで、シンプルに録音。高音質WAV/AACで記録し、プレイリストで整理。文字起こし利用にも最適。バックグラウンド録音・iCloud同期対応。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "バージョン 1.17.0\n\n【改善】\n・AI議事録の画面から、プレミアムプランの案内へ進めるようになりました\n・無料トライアルを利用できる場合は、年額プランにも無料期間を表示するようにしました\n・AI文字起こしとクラウド議事録の送信内容・送信先・目的を明示し、それぞれで許可／拒否を選べるようにしました\n・以前同意済みの方にも、新しい説明を確認していただきます\n・ショートカットからのAI文字起こしでも、事前の同意が必要になりました\n\n【不具合修正】\n・購入をキャンセルしたときに「購入に失敗しました」と表示される問題を修正しました"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d21afcab-842d-4aee-b833-dcf614eec7c5"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2ce892d0-fd9a-4000-aadc-6af604127523",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.16.0",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-10-06T08:31:58-07:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "d75e810f-3b3b-4b06-9e9b-a3e7c28e9442",
+          "attributes": {
+            "description": "スマホを閉じても止まらないバックグラウンド録音。会議・授業・語学学習まで、1タップで即スタートできるシンプルなボイスレコーダーです。\n\n語学学習のシャドーイング、アイデアのメモ、取材録音まで幅広く活躍。高音質WAV/AACで記録し、プレイリスト管理ですっきり整理できます。\n\n【録音機能】\n・高音質WAV / AAC(M4A)形式での録音\n・波形エディタで録音を可視化\n・バックグラウンド録音\n・1タップでかんたん録音開始\n\n【再生機能】\n・バックグラウンド再生\n・AB区間リピート（任意の区間を繰り返し再生）\n・再生スピード変更（0.5x〜2.0x）\n・10秒/60秒の早送り・巻き戻し\n・リピート再生（1曲・全体）\n・プレイリスト作成・管理\n・ファイル名の変更・並べ替え\n\n【その他】\n・iCloud同期対応\n・録音データの共有\n・シンプルで使いやすいデザイン\n\n【文字起こし — 新機能】\n・Gemini AIによる自動文字起こし\n・広告を見るだけで無料利用\n・プレミアムで回数制限なし\n\n会議の録音から語学学習、アイデアのメモまで、あらゆる場面で活躍します。ぜひお試しください。",
+            "locale": "ja",
+            "keywords": "音声録音,録音アプリ,インタビュー,取材,商談,セミナー,文字起こし,バックグラウンド,ステレオ",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議・講義・語学学習まで、シンプルに録音。高音質WAV/AACで記録し、プレイリストで整理。文字起こし利用にも最適。バックグラウンド録音・iCloud同期対応。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "バージョン 1.16.0\n\n【改善】\n・長時間の録音がより安定しました。録音中にアプリが終了しても、次に開いたときに録音が一覧に戻ります\n・電話などで録音が中断されたあと、自動で録音を再開するようになりました。再開できなかったときは通知でお知らせします\n・バックグラウンドで録音しているときの電池の消費を減らしました\n・通知のタイトルとプリセットのタグがお使いの言語で表示されるようになりました\n・アプリ内のアプリ名の表記を「シンプル録音」に統一しました\n\n【不具合修正】\n・イヤホンやBluetooth機器を付け外ししたときに、録音が止まったままになることがある問題を修正しました"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/d75e810f-3b3b-4b06-9e9b-a3e7c28e9442"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e6a1a719-c572-4011-97ed-893539f3c86f",
+      "attributes": {
+        "platform": "IOS",
+        "versionString": "1.15.1",
+        "appStoreState": "READY_FOR_SALE",
+        "appVersionState": "READY_FOR_DISTRIBUTION",
+        "copyright": "2026 Takuya Endo",
+        "reviewType": "APP_STORE",
+        "releaseType": "MANUAL",
+        "earliestReleaseDate": null,
+        "usesIdfa": null,
+        "downloadable": true,
+        "createdDate": "2026-10-02T18:30:00-07:00"
+      },
+      "ja": [
+        {
+          "type": "appStoreVersionLocalizations",
+          "id": "3efa5318-892b-4764-94a4-ed9abc16ff04",
+          "attributes": {
+            "description": "スマホを閉じても止まらないバックグラウンド録音。会議・授業・語学学習まで、1タップで即スタートできるシンプルなボイスレコーダーです。\n\n語学学習のシャドーイング、アイデアのメモ、取材録音まで幅広く活躍。高音質WAV/AACで記録し、プレイリスト管理ですっきり整理できます。\n\n【録音機能】\n・高音質WAV / AAC(M4A)形式での録音\n・波形エディタで録音を可視化\n・バックグラウンド録音\n・1タップでかんたん録音開始\n\n【再生機能】\n・バックグラウンド再生\n・AB区間リピート（任意の区間を繰り返し再生）\n・再生スピード変更（0.5x〜2.0x）\n・10秒/60秒の早送り・巻き戻し\n・リピート再生（1曲・全体）\n・プレイリスト作成・管理\n・ファイル名の変更・並べ替え\n\n【その他】\n・iCloud同期対応\n・録音データの共有\n・シンプルで使いやすいデザイン\n\n【文字起こし — 新機能】\n・Gemini AIによる自動文字起こし\n・広告を見るだけで無料利用\n・プレミアムで回数制限なし\n\n会議の録音から語学学習、アイデアのメモまで、あらゆる場面で活躍します。ぜひお試しください。",
+            "locale": "ja",
+            "keywords": "音声録音,録音アプリ,インタビュー,取材,商談,セミナー,文字起こし,バックグラウンド,ステレオ",
+            "marketingUrl": "https://voilog.web.app",
+            "promotionalText": "会議・講義・語学学習まで、シンプルに録音。高音質WAV/AACで記録し、プレイリストで整理。文字起こし利用にも最適。バックグラウンド録音・iCloud同期対応。",
+            "supportUrl": "https://voilog.web.app/support.html",
+            "whatsNew": "バージョン 1.15.1\n\n【改善】\n・文字起こしの共有テキスト、PDF書き出し、編集履歴、エラーメッセージがお使いの言語で表示されるようになりました\n・初回起動時のチュートリアルがお使いの言語で表示されるようになりました\n\n【不具合修正】\n・一部の画面で無料トライアルが「1ヶ月」と表示されていたのを修正しました（正しくは7日間です）\n・一部の言語で、音声の分割に成功してもエラーと表示されることがあったのを修正しました"
+          },
+          "relationships": {
+            "appScreenshotSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/relationships/appScreenshotSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/appScreenshotSets"
+              }
+            },
+            "appPreviewSets": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/relationships/appPreviewSets",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/appPreviewSets"
+              }
+            },
+            "searchKeywords": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/relationships/searchKeywords",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/searchKeywords"
+              }
+            },
+            "placements": {
+              "links": {
+                "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/relationships/placements",
+                "related": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04/placements"
+              }
+            }
+          },
+          "links": {
+            "self": "https://api.appstoreconnect.apple.com/v1/appStoreVersionLocalizations/3efa5318-892b-4764-94a4-ed9abc16ff04"
+          }
+        }
+      ]
+    }
+  ],
+  "appInfos": [
+    {
+      "attributes": {
+        "appStoreState": "READY_FOR_SALE",
+        "state": "READY_FOR_DISTRIBUTION",
+        "appStoreAgeRating": "FOUR_PLUS",
+        "australiaAgeRating": null,
+        "brazilAgeRating": "L",
+        "brazilAgeRatingV2": "SELF_RATED_L",
+        "franceAgeRating": null,
+        "koreaAgeRating": null
+      },
+      "ja": [
+        {
+          "locale": "ja",
+          "name": "シンプル録音 - ボイスレコーダー・文字起こし",
+          "subtitle": "会議・講義の音声メモ、AI議事録と要約",
+          "privacyPolicyUrl": "https://voilog.web.app/privacy_policy.html",
+          "privacyChoicesUrl": null,
+          "privacyPolicyText": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "scope": "3 JA iPhone review PNGs; no upload",
+  "images": [
+    {
+      "file": "01-record.png",
+      "size": [
+        1320,
+        2868
+      ],
+      "mode": "RGB",
+      "sha256": "15aed746f29259a986e2f55c8d45dc6defa69e36e7b61990b1b837cc777cb540"
+    },
+    {
+      "file": "02-listen.png",
+      "size": [
+        1320,
+        2868
+      ],
+      "mode": "RGB",
+      "sha256": "ddfb701cb85cb34069de26f99fa4ad3ac384a0f57c848cfcb7a42072e2008fd3"
+    },
+    {
+      "file": "03-review.png",
+      "size": [
+        1320,
+        2868
+      ],
+      "mode": "RGB",
+      "sha256": "cc7f3ce11b418db2942723fdc765e0cf6d041d84d77de1d1c50761e3cb7c56cb"
+    }
+  ]
+}
