@@ -1,0 +1,13 @@
+{
+  "version_id": "23ff8010-9174-4903-8e48-db5344a20d0c",
+  "version": "1.18.0",
+  "state": "WAITING_FOR_REVIEW",
+  "releaseType": "MANUAL",
+  "builds": [
+    {
+      "id": "6c43af27-4abb-488c-8beb-009b787a05ff",
+      "version": "37",
+      "processingState": "VALID"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # iOS 1.18.0 (37)
 
-進捗: 本人の「申請して」に基づき機能・計測のiOS申請準備を開始。ベース2335f253、同main CI成功。全50言語リリースノートとバージョンを更新しReleaseビルドを準備。App Privacyの既存不足を照合中。既存未追跡4項目・旧build出力は保全。
+結果: iOS 1.18.0（37）は審査提出済み。独立APIでWAITING_FOR_REVIEW、build37 VALID、releaseType=MANUALを確認。ストア公開はしていない。既存未追跡4項目・旧build出力は保全。
 
 ## 署名ビルド・掲載準備
 - Release archive / export 成功。IPA: `/tmp/voilog-release-1.18.0-37/export/VoiLog.ipa`。
@@ -16,3 +16,9 @@
 - [当該main CI](https://github.com/entaku0818/VoiceMemo/actions/runs/48186990519)は成功。機能・計測コミットの既存CIも成功。
 - 初回`launchpad ios submit --version 1.18.0`はApple 409「関連buildが存在しない」で未受理。アップロード完了後のbuild37処理を待ち、VALID確認後に関連付けて再提出する。
 - [実archiveのSDK privacy manifest](ios-1.18.0-37/sdk-privacy-manifests.json)を保存。App Privacy申告整合は未解消で、申告公開操作はしていない。
+
+## 最終確認
+- Appleのbuild37処理完了（VALID）後、build ID `6c43af27-4abb-488c-8beb-009b787a05ff` を版に関連付け、`launchpad ios submit --version 1.18.0`成功。
+- 独立API再取得: **WAITING_FOR_REVIEW / build37 / MANUAL**。[検証JSON](ios-1.18.0-37/submission.json)。
+- ソースCI `ba7a6b81` は成功。後続は本申請の証跡のみのコミットで、ソース変更なし。
+- 承認・公開は未確認。App Privacyの既存申告不足（上述）は未解消。申請済みであることと申告整合の完了を区別する。
