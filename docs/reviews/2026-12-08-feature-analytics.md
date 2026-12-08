@@ -60,7 +60,7 @@ SDKのcollection/consent設定は変更・強制有効化しない。コード�
 
 ## Git
 
-着手時 main / origin/mainは `c48136d8d1afac50b51744fb576a5496970541c6`。今回差分だけを必要検証後commit/pushする。全体CIは起動/状態を記録し、長時間は無制限に待たない。PR・ストア公開・審査提出なし。
+着手時 main / origin/mainは `c48136d8d1afac50b51744fb576a5496970541c6`。今回差分だけを必要検証後commit/push済み。全体CIは起動/状態を記録し、長時間は無制限に待たない。PR・ストア公開・審査提出なし。
 
 
 ### 最終検証結果と受信の段階
@@ -81,3 +81,8 @@ SwiftLint fix/check実施、重大違反0（既存と同種の警告は残る。
 今回の計測搭載版はストア未配信。一般利用者の利用/成功率/再利用率/DL効果は未観測であり、推測値を置かない。次の配信時にはApp Privacy照合と計測搭載公開版/公開時刻の確定、DebugView等で残るイベントの受信確認を区別して行う。
 
 検証後、専用シミュレータで `-FIRDebugDisabled` / `-noFIRAnalyticsDebugEnabled` を指定して検証モードを解除し、アプリ・端末を停止した。収集/同意設定は変更していない。
+
+
+計測実装/検証成果物コミット: **`61d8e9c5d0c6c16ab51cc9b28d688c829e07a94c`**。通常push成功後 `git ls-remote origin refs/heads/main` が同SHAで一致。既存未追跡4項目だけが残り、今回差分へ含めていない。コミットのローカライズゲートも通常通過。
+
+同SHAの [iOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/48082630798) は確認時 `in_progress`。ユーザー指示に従い、全体CIを無制限に待たず、ローカル成功と区別して結果を返却する。このSHA記録の後続コミットでもCIが起動し得るため、最新mainのActionsを参照する。
