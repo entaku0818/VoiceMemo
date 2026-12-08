@@ -85,7 +85,11 @@ final class TranscriptionFeatureTests: XCTestCase {
         }
         await store.receive(\._transcriptionCompleted) {
             $0.status = .done
-            $0.savedText = "文字起こし結果"
+            $0.savedText = TranscriptionFeature.State.Result(
+                transcription: "文字起こし結果",
+                segments: [.init(time: "0:00", speaker: "A", text: "文字起こし結果")],
+                summary: "要約テスト"
+            ).savedRepresentation
             $0.result = .init(
                 transcription: "文字起こし結果",
                 segments: [.init(time: "0:00", speaker: "A", text: "文字起こし結果")],

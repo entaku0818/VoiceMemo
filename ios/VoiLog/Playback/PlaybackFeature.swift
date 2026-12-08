@@ -28,6 +28,9 @@ struct PlaybackFeature {
     var sortOption: SortOption = .dateDescending
     var durationFilter: DurationFilter = .all
     var showSearchFilters = false
+    var sceneFilter = "all"
+    var pendingReviewMemoID: UUID?
+    var reviewTargetMissing = false
     var selectedMemoForDetails: VoiceMemo.ID?
     var showDetailSheet = false
     var showEnhancedDetailSheet = false
@@ -184,6 +187,8 @@ struct PlaybackFeature {
       case setSortOption(SortOption)
       case setDurationFilter(DurationFilter)
       case toggleSearchFilters
+      case setScene(VoiceMemo.ID, RecordingScene?)
+      case openReview(VoiceMemo.ID)
 
       // Detail view actions
       case showMemoDetails(VoiceMemo.ID)
@@ -255,6 +260,7 @@ struct PlaybackFeature {
   @Dependency(\.rewardedAdClient) var rewardedAdClient
   @Dependency(\.nowPlayingClient) var nowPlayingClient
   @Dependency(\.userDefaults) var userDefaults
+  @Dependency(\.reviewReminder) var reviewReminder
 
   var body: some Reducer<State, Action> {
     BindingReducer()
@@ -381,6 +387,7 @@ struct PlaybackFeature {
             // データベースから削除
             return .run { send in
               await MainActor.run { voiceMemoRepository.delete(id) }
+              reviewReminder.cancel(id)
               await send(.delegate(.memoDeleted(id)))
             }
           }
@@ -434,6 +441,19 @@ struct PlaybackFeature {
           return .none
 
         // Enhanced search actions
+        case let .setScene(id, scene):
+          guard let index = state.voiceMemos.firstIndex(where: { $0.id == id }) else { return .none }
+          let tags = RecordingScene.replacingScene(in: state.voiceMemos[index].tags, with: scene)
+          state.voiceMemos[index].tags = tags
+          return .run { _ in await voiceMemoRepository.updateTags(id, tags) }
+
+        case let .openReview(id):
+          state.pendingReviewMemoID = id
+          state.searchQuery = ""
+          state.sceneFilter = "all"
+          state.durationFilter = .all
+          return loadMemos()
+
         case let .setSortOption(option):
           state.sortOption = option
           return .none
@@ -700,6 +720,16 @@ struct PlaybackFeature {
         }
 
       case let .memosLoaded(memos):
+        if let id = state.pendingReviewMemoID {
+          state.pendingReviewMemoID = nil
+          if memos.contains(where: { $0.id == id }) {
+            state.selectedMemoForDetails = id
+            state.showDetailSheet = true
+          } else {
+            state.reviewTargetMissing = true
+          }
+        }
+
         // 重複チェック
         let ids = memos.map { $0.id }
         let uniqueIds = Set(ids)
@@ -905,7 +935,11 @@ struct PlaybackFeature {
 struct PlaybackView: View {
   @SwiftUI.Bindable var store: StoreOf<PlaybackFeature>
   var detailBannerFallbackUnitId: String?
+  @Dependency(\.reviewReminder) private var reviewReminderClient
   @Environment(\.verticalSizeClass) var verticalSizeClass
+  @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+  @State private var reminderMemo: PlaybackFeature.VoiceMemo?
+  @State private var searchResult: RecordingSearchHit?
 
   private func send(_ action: PlaybackFeature.Action.View) {
     store.send(.view(action))
@@ -920,6 +954,7 @@ struct PlaybackView: View {
       VStack(spacing: 0) {
         // Search Bar
         searchBarView
+        sceneFilterView
 
         // Voice Memos List
         voiceMemosListView
@@ -930,6 +965,11 @@ struct PlaybackView: View {
         }
       }
       .navigationTitle(String(localized: "録音ファイル", table: "Playback"))
+      .alert(String(localized: "Recording unavailable", table: "Growth"), isPresented: $store.reviewTargetMissing) {
+        Button(String(localized: "OK"), role: .cancel) { }
+      } message: {
+        Text(String(localized: "This recording may have been deleted. Choose another recording from the list.", table: "Growth"))
+      }
       .onAppear {
         send(.onAppear)
       }
@@ -1030,6 +1070,29 @@ struct PlaybackView: View {
             onMeetingMinutesSaved: { text in send(.meetingMinutesSaved(memoID, text)) }
           )
         }
+      }
+      .sheet(item: $searchResult) { hit in
+        NavigationStack {
+          ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+              Text(hit.source.label).font(.headline)
+              Text(hit.content).textSelection(.enabled)
+            }.frame(maxWidth: .infinity, alignment: .leading).padding()
+          }
+            .navigationTitle(hit.recordingTitle)
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+              ToolbarItem(placement: .confirmationAction) {
+                Button(String(localized: "閉じる")) { searchResult = nil }
+              }
+              ToolbarItem(placement: .bottomBar) {
+                ShareLink(item: hit.content) { Label(String(localized: "共有"), systemImage: "square.and.arrow.up") }
+              }
+            }
+        }
+      }
+      .sheet(item: $reminderMemo) { memo in
+        ReviewReminderView(memoID: memo.id, client: reviewReminderClient)
       }
       .sheet(isPresented: $store.showTagPicker) {
         if let memoID = store.selectedMemoForTagPicker,
@@ -1187,6 +1250,33 @@ struct PlaybackView: View {
         }
     }
 
+    private var sceneControlsLayout: AnyLayout {
+      dynamicTypeSize.isAccessibilitySize
+        ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12))
+        : AnyLayout(HStackLayout(spacing: 12))
+    }
+
+    private var sceneFilterView: some View {
+      VStack(alignment: .leading, spacing: 6) {
+        sceneControlsLayout {
+          Text(String(localized: "Scene", table: "Growth")).font(.caption)
+          Picker(String(localized: "Scene", table: "Growth"), selection: $store.sceneFilter) {
+            Text(String(localized: "All recordings", table: "Growth")).tag("all")
+            Text(String(localized: "Not set", table: "Growth")).tag("unset")
+            Text(String(localized: "Practice recordings", table: "Growth")).tag("practice")
+            ForEach(RecordingScene.allCases) { scene in Text(scene.title).tag(scene.rawValue) }
+          }
+          .frame(maxWidth: .infinity, alignment: .leading)
+          .accessibilityIdentifier("scene-filter")
+        }
+        if store.sceneFilter == "practice" || RecordingScene(rawValue: store.sceneFilter)?.isPractice == true {
+          Text(String(localized: "Play a recording, then adjust speed or set A and B to repeat a section.", table: "Growth"))
+            .font(.caption).foregroundStyle(.secondary)
+        }
+      }
+      .padding(.horizontal)
+    }
+
     // MARK: - Results Count
     private var resultsCountView: some View {
         Group {
@@ -1201,6 +1291,7 @@ struct PlaybackView: View {
   private var voiceMemosListView: some View {
     List {
       ForEach(filteredMemos) { memo in
+        VStack(alignment: .leading, spacing: 8) {
         VoiceMemoRow(
           memo: memo,
           isPlaying: store.currentPlayingMemo == memo.id && store.playbackState == .playing,
@@ -1234,6 +1325,44 @@ struct PlaybackView: View {
           send(.showAppleTranscription(memo.id))
         } onShowCombinedTranscription: {
           send(.showCombinedTranscription(memo.id))
+        }
+        sceneControlsLayout {
+          Menu {
+            Button(String(localized: "Not set", table: "Growth")) { send(.setScene(memo.id, nil)) }
+            ForEach(RecordingScene.allCases) { scene in
+              Button(scene.title) { send(.setScene(memo.id, scene)) }
+            }
+          } label: {
+            Label(memo.scene?.title ?? String(localized: "Set scene", table: "Growth"), systemImage: "tag")
+              .font(.caption)
+          }
+          .accessibilityIdentifier("scene-" + memo.id.uuidString)
+          if memo.scene?.isPractice == true || memo.tags.contains("練習") {
+            Button { send(.playPauseButtonTapped(memo.id)) } label: {
+              Label(String(localized: "Listen and practice", table: "Growth"), systemImage: "repeat")
+                .font(.caption)
+            }
+          }
+          Button { reminderMemo = memo } label: {
+            Image(systemName: "bell.badge")
+          }
+          .frame(maxWidth: .infinity, alignment: .trailing)
+          .accessibilityLabel(String(localized: "Review reminder", table: "Growth"))
+        }
+        .buttonStyle(.borderless)
+        ForEach(memo.searchHits(for: store.searchQuery)) { hit in
+          Button {
+            if hit.source == .title { send(.showMemoDetails(memo.id)) } else { searchResult = hit }
+          } label: {
+            VStack(alignment: .leading, spacing: 2) {
+              Text(hit.source.label).font(.caption.bold())
+              Text(hit.excerpt).font(.caption).lineLimit(3)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+          }
+          .buttonStyle(.plain)
+          .accessibilityIdentifier("search-hit-" + memo.id.uuidString + "-" + hit.source.rawValue)
+        }
         }
       }
     }
@@ -1462,12 +1591,11 @@ struct PlaybackView: View {
     var memos = store.voiceMemos
 
     // Apply text search filter
-    if !store.searchQuery.isEmpty {
-      memos = memos.filter {
-        $0.title.localizedCaseInsensitiveContains(store.searchQuery) ||
-        $0.text.localizedCaseInsensitiveContains(store.searchQuery)
-      }
+    if !store.searchQuery.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+      memos = memos.filter { !$0.searchHits(for: store.searchQuery).isEmpty }
     }
+
+    memos = memos.filter { $0.matchesSceneFilter(store.sceneFilter) }
 
     // Apply duration filter
     memos = memos.filter { store.durationFilter.matches(duration: $0.duration) }
@@ -1635,6 +1763,7 @@ struct VoiceMemoRow: View {
             .clipShape(Capsule())
           }
           .buttonStyle(.plain)
+          .accessibilityIdentifier("transcript-" + memo.id.uuidString)
         }
 
         // 2行目: 日時 + メモ内容 + アクションボタン

@@ -243,7 +243,7 @@ final class LatestRecordingTranscriptionRunnerTests: XCTestCase {
             try await runner.transcribe(recording) { _ in }
         }
 
-        XCTAssertEqual(saved.value?.aiTranscriptionText, "本文")
+        XCTAssertEqual(TranscriptionFeature.State.Result.restore(from: saved.value?.aiTranscriptionText ?? "").transcription, "本文")
         XCTAssertEqual(saved.value?.aiMeetingMinutesText, "要約")
     }
 

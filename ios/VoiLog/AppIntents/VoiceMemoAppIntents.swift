@@ -182,7 +182,11 @@ struct LatestRecordingTranscriptionRunner {
         to recording: VoiceMemoRepositoryClient.VoiceMemoVoice
     ) -> VoiceMemoRepositoryClient.VoiceMemoVoice {
         var updated = recording
-        updated.aiTranscriptionText = response.transcription
+        updated.aiTranscriptionText = TranscriptionFeature.State.Result(
+            transcription: response.transcription,
+            segments: response.segments ?? [],
+            summary: response.summary ?? ""
+        ).savedRepresentation
         if let summary = response.summary, !summary.isEmpty {
             updated.aiMeetingMinutesText = summary
         }

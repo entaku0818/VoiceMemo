@@ -47,7 +47,7 @@ struct TranscriptionClient {
         let segments: [Segment]?
         let summary: String?
 
-        struct Segment: Decodable, Equatable {
+        struct Segment: Codable, Equatable {
             let time: String
             let speaker: String?
             let text: String
@@ -224,7 +224,7 @@ struct TranscriptionFeature {
             case failed(String)
         }
 
-        struct Result: Equatable {
+        struct Result: Codable, Equatable {
             let transcription: String
             let segments: [TranscriptionClient.TranscriptionResponse.Segment]
             let summary: String
@@ -296,7 +296,7 @@ struct TranscriptionFeature {
             case let ._transcriptionCompleted(result):
                 state.result = result
                 state.status = .done
-                state.savedText = result.transcription
+                state.savedText = result.savedRepresentation
                 return .none
 
             case let ._failed(message):
@@ -380,14 +380,14 @@ struct TranscriptionView: View {
                     } else if case .done = store.status, let result = store.result {
                         HStack(spacing: 16) {
                             Button {
-                                shareText = result.transcription
+                                shareText = result.reviewText(speaker: nil)
                                 showShareSheet = true
                             } label: {
                                 Image(systemName: "square.and.arrow.up")
                             }
                             Button(String(localized: "保存")) {
-                                store.send(.delegate(.transcriptionSaved(text: result.transcription)))
-                                onSaved?(result.transcription)
+                                store.send(.delegate(.transcriptionSaved(text: result.savedRepresentation)))
+                                onSaved?(result.savedRepresentation)
                                 onDismiss?()
                             }
                             .fontWeight(.semibold)
@@ -512,64 +512,8 @@ struct TranscriptionView: View {
     private func resultView(_ result: TranscriptionFeature.State.Result) -> some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                if !result.summary.isEmpty {
-                    VStack(alignment: .leading, spacing: 6) {
-                        HStack(spacing: 6) {
-                            Image(systemName: "sparkles")
-                                .foregroundStyle(.blue)
-                            Text(String(localized: "要約", table: "Transcription"))
-                                .font(.subheadline.bold())
-                                .foregroundStyle(.blue)
-                        }
-                        Text(result.summary)
-                            .font(.subheadline)
-                            .foregroundStyle(.secondary)
-                    }
-                    .padding()
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color.blue.opacity(0.06))
+                SpeakerTranscriptView(result: result)
 
-                    Divider()
-                }
-
-                if result.segments.isEmpty {
-                    Text(result.transcription)
-                        .font(.body)
-                        .textSelection(.enabled)
-                        .padding(.horizontal)
-                        .padding(.vertical, 12)
-                } else {
-                    ForEach(Array(result.segments.enumerated()), id: \.offset) { index, seg in
-                        HStack(alignment: .top, spacing: 12) {
-                            VStack(alignment: .leading, spacing: 3) {
-                                Text(seg.time)
-                                    .font(.subheadline.monospacedDigit())
-                                    .foregroundStyle(.blue)
-                                    .frame(width: 44, alignment: .leading)
-                                if let speaker = seg.speaker, !speaker.isEmpty {
-                                    Text(speaker)
-                                        .font(.caption2.bold())
-                                        .foregroundStyle(speakerColor(speaker))
-                                        .padding(.horizontal, 5)
-                                        .padding(.vertical, 2)
-                                        .background(speakerColor(speaker).opacity(0.12))
-                                        .clipShape(Capsule())
-                                }
-                            }
-                            .padding(.top, 2)
-                            Text(seg.text)
-                                .font(.body)
-                                .textSelection(.enabled)
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                        }
-                        .padding(.horizontal)
-                        .padding(.vertical, 12)
-
-                        if index < result.segments.count - 1 {
-                            Divider().padding(.leading, 68)
-                        }
-                    }
-                }
             }
         }
     }

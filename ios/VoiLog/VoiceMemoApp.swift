@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         #if DEBUG
-        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled { return true }
+        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled || GrowthReviewUITestFixture.isEnabled { return true }
         #endif
         // アプリ起動回数をインクリメント
         let appUsageCount = UserDefaults.standard.integer(forKey: "appUsageCount") + 1
@@ -39,6 +39,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
 
         // ロック画面/コントロールセンターからの再生操作を受け取る
         NowPlayingCommandCenter.shared.configure()
+
+        // Install the delegate before permission callbacks so cold-launch notification taps are handled.
+        UNUserNotificationCenter.current().delegate = self
 
         // 通知許可リクエストを遅延
         DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) {
@@ -67,6 +70,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
     }
 
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse, withCompletionHandler completionHandler: @escaping () -> Void) {
+        ReviewReminderNavigation.receive(userInfo: response.notification.request.content.userInfo)
         completionHandler()
     }
 }
@@ -99,7 +103,7 @@ struct VoiceMemoApp: App {
         self.playListAdmobUnitId = environmentConfig.playListAdmobKey
 
         #if DEBUG
-        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled { return }
+        if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled || GrowthReviewUITestFixture.isEnabled { return }
         #endif
         // 画面から Purchases.shared が参照される前に初期化を完了させる。
         // 遅延すると起動直後のプラン・トライアル取得が SDK のアサーションで落ちる。
@@ -145,9 +149,25 @@ struct VoiceMemoApp: App {
         #endif
     }
 
+    private var isGrowthReviewUITest: Bool {
+        #if DEBUG
+        GrowthReviewUITestFixture.isEnabled
+        #else
+        false
+        #endif
+    }
+
+    @ViewBuilder private var growthReviewUITestView: some View {
+        #if DEBUG
+        GrowthReviewUITestFixture.makeView()
+        #endif
+    }
+
     var body: some Scene {
         WindowGroup {
-            if isAppIconUITest {
+            if isGrowthReviewUITest {
+                growthReviewUITestView
+            } else if isAppIconUITest {
                 appIconUITestView
             } else if isConsentUITest {
                 consentUITestView

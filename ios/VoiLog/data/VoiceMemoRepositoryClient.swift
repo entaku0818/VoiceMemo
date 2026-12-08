@@ -259,6 +259,7 @@ private enum VoiceMemoRepositoryClientKey: DependencyKey {
                         managedContext.delete(myData)
                     }
                     try managedContext.saveIfStoreLoaded()
+                    ReviewReminderClient.live.cancel(id)
                 } catch let error as NSError {
                     AppLogger.data.error("Repository delete failed: \(error), \(error.userInfo)")
                 }

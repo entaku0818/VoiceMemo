@@ -1,0 +1,289 @@
+Test Suite 'Selected tests' started at 2026-12-08 22:51:23.485.
+Test Suite 'VoiLogTests.xctest' started at 2026-12-08 22:51:23.485.
+Test Suite 'AIDataSharingConsentTests' started at 2026-12-08 22:51:23.485.
+Test Case '-[VoiLogTests.AIDataSharingConsentTests testConsentIsPurposeSpecific]' started.
+Test Case '-[VoiLogTests.AIDataSharingConsentTests testConsentIsPurposeSpecific]' passed (0.010 seconds).
+Test Case '-[VoiLogTests.AIDataSharingConsentTests testEveryLiveNetworkEntryRejectsLegacyConsent]' started.
+Test Case '-[VoiLogTests.AIDataSharingConsentTests testEveryLiveNetworkEntryRejectsLegacyConsent]' passed (0.002 seconds).
+Test Suite 'AIDataSharingConsentTests' passed at 2026-12-08 22:51:23.501.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 0.012 (0.016) seconds
+Test Suite 'MeetingMinutesFeatureTests' started at 2026-12-08 22:51:23.502.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testConsentAccepted_savesConsentAndGenerates]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testConsentAccepted_savesConsentAndGenerates]' passed (0.043 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testConsentDeclined_staysIdle]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testConsentDeclined_staysIdle]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_calledTwice_secondCallOverwrites]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_calledTwice_secondCallOverwrites]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_cloudWithConsent_generatesWithoutAsking]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_cloudWithConsent_generatesWithoutAsking]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_cloudWithoutConsent_showsConsentAndSendsNothing]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_cloudWithoutConsent_showsConsentAndSendsNothing]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_emptyText_reachesFailed]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_emptyText_reachesFailed]' passed (0.017 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_failureFlow_reachesFailed]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_failureFlow_reachesFailed]' passed (0.027 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_onDevice_doesNotAskForConsent]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_onDevice_doesNotAskForConsent]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_setsStatusToGenerating]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_setsStatusToGenerating]' passed (0.056 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_successFlow_reachesDone]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testGenerateTapped_successFlow_reachesDone]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testOldOrAudioConsent_doesNotAuthorizeText]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testOldOrAudioConsent_doesNotAuthorizeText]' passed (0.021 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testPaywallDismissed_afterPurchase_unlocksMinutes]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testPaywallDismissed_afterPurchase_unlocksMinutes]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testPaywallDismissed_withoutPurchase_staysLocked]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testPaywallDismissed_withoutPurchase_staysLocked]' passed (0.014 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testSaveTapped_sendsDelegateSaved]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testSaveTapped_sendsDelegateSaved]' passed (0.021 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testSaveTapped_whenNotDone_doesNothing]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testSaveTapped_whenNotDone_doesNothing]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testUpgradeTapped_showsPaywall]' started.
+Test Case '-[VoiLogTests.MeetingMinutesFeatureTests testUpgradeTapped_showsPaywall]' passed (0.012 seconds).
+Test Suite 'MeetingMinutesFeatureTests' passed at 2026-12-08 22:51:23.830.
+	 Executed 16 tests, with 0 failures (0 unexpected) in 0.322 (0.329) seconds
+Test Suite 'PlaybackFeatureTests' started at 2026-12-08 22:51:23.831.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testAudioPlayerDidFinish_repeatOneOff_sendsPlaybackFinished]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testAudioPlayerDidFinish_repeatOneOff_sendsPlaybackFinished]' passed (0.034 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testAudioPlayerDidFinish_repeatOneOn_noCurrentMemo_fallsThrough]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testAudioPlayerDidFinish_repeatOneOn_noCurrentMemo_fallsThrough]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testAudioPlayerDidFinish_repeatOneOn_restartsAtBeginning]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testAudioPlayerDidFinish_repeatOneOn_restartsAtBeginning]' passed (0.031 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testDetailDismissPreservesPlayback]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testDetailDismissPreservesPlayback]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testGeminiTranscriptionSaved_unknownID_doesNothing]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testGeminiTranscriptionSaved_unknownID_doesNothing]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testGeminiTranscriptionSaved_updatesStateAndPersists]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testGeminiTranscriptionSaved_updatesStateAndPersists]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testHideTranscription_clearsSheetState]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testHideTranscription_clearsSheetState]' passed (0.012 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_pause_whileIdle_doesNothing]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_pause_whileIdle_doesNothing]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_pause_whilePlaying_pausesAndUpdatesNowPlaying]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_pause_whilePlaying_pausesAndUpdatesNowPlaying]' passed (0.012 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_play_whileIdle_doesNothing]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_play_whileIdle_doesNothing]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_play_whilePaused_resumesFromSamePosition]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_play_whilePaused_resumesFromSamePosition]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_seek_whileNothingPlaying_doesNothing]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_seek_whileNothingPlaying_doesNothing]' passed (0.012 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_togglePlayPause_whilePaused_sendsPlay]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_togglePlayPause_whilePaused_sendsPlay]' passed (0.017 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_togglePlayPause_whilePlaying_sendsPause]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testNowPlayingCommand_togglePlayPause_whilePlaying_sendsPause]' passed (0.022 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testOnAppear_freeUserAtLimit_doesNotPreloadRewardedAd]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testOnAppear_freeUserAtLimit_doesNotPreloadRewardedAd]' passed (0.020 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testOnAppear_freeUserWithUnlocksRemaining_preloadsRewardedAd]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testOnAppear_freeUserWithUnlocksRemaining_preloadsRewardedAd]' passed (0.018 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testOnAppear_premiumUser_doesNotPreloadRewardedAd]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testOnAppear_premiumUser_doesNotPreloadRewardedAd]' passed (0.028 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testPauseSeekAndSpeedPreserveSession]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testPauseSeekAndSpeedPreserveSession]' passed (0.032 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testPlayPauseButtonTapped_whilePaused_resumesInsteadOfRestarting]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testPlayPauseButtonTapped_whilePaused_resumesInsteadOfRestarting]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAd_duplicateConfirmationAndCallbacksOnlyUnlockOnce]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAd_duplicateConfirmationAndCallbacksOnlyUnlockOnce]' passed (0.041 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAdConfirmation_cancelDoesNotShowAdOrConsumeUnlock]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAdConfirmation_cancelDoesNotShowAdOrConsumeUnlock]' passed (0.028 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAdConfirmation_rechecksFreeLimitBeforeShowingAd]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAdConfirmation_rechecksFreeLimitBeforeShowingAd]' passed (0.017 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAdConfirmation_rechecksPremiumBeforeShowingAd]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testRewardedAdConfirmation_rechecksPremiumBeforeShowingAd]' passed (0.014 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowGeminiTranscriptionFromDetail_freeUser_atLimit_skipsAdAndShowsFreeLimitReachedPrompt]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowGeminiTranscriptionFromDetail_freeUser_atLimit_skipsAdAndShowsFreeLimitReachedPrompt]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowGeminiTranscriptionFromDetail_freeUserRequiresAdConsent]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowGeminiTranscriptionFromDetail_freeUserRequiresAdConsent]' passed (0.022 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_adSkipped_showsPremiumPrompt]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_adSkipped_showsPremiumPrompt]' passed (0.020 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_adWatched_opensSheet]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_adWatched_opensSheet]' passed (0.021 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_atLimit_skipsAdAndShowsFreeLimitReachedPrompt]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_atLimit_skipsAdAndShowsFreeLimitReachedPrompt]' passed (0.014 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_belowLimit_watchesAdAndIncrementsUnlockCount]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_freeUser_belowLimit_watchesAdAndIncrementsUnlockCount]' passed (0.020 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_premiumUser_opensSheetDirectly]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_premiumUser_opensSheetDirectly]' passed (0.012 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_setsSheetState]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testShowTranscription_setsSheetState]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testStopButtonTapped_clearsNowPlayingInfo]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testStopButtonTapped_clearsNowPlayingInfo]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testToggleRepeatOne_falseBecomesTrue]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testToggleRepeatOne_falseBecomesTrue]' passed (0.018 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testToggleRepeatOne_trueBecomeFalse]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testToggleRepeatOne_trueBecomeFalse]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testUpgradeFromTranscriptionPrompt_dismissesAndShowsPaywall]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testUpgradeFromTranscriptionPrompt_dismissesAndShowsPaywall]' passed (0.022 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testVolumeBoostApplied_whenNotPlaying_doesNothing]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testVolumeBoostApplied_whenNotPlaying_doesNothing]' passed (0.014 seconds).
+Test Case '-[VoiLogTests.PlaybackFeatureTests testVolumeBoostChanged_updatesStateAndPersists]' started.
+Test Case '-[VoiLogTests.PlaybackFeatureTests testVolumeBoostChanged_updatesStateAndPersists]' passed (0.014 seconds).
+Test Suite 'PlaybackFeatureTests' passed at 2026-12-08 22:51:24.520.
+	 Executed 37 tests, with 0 failures (0 unexpected) in 0.673 (0.690) seconds
+Test Suite 'PresetTagAndNotificationTitleTests' started at 2026-12-08 22:51:24.521.
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testDisplayName_CustomTag_IsReturnedAsIs]' started.
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testDisplayName_CustomTag_IsReturnedAsIs]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testDisplayName_English_TranslatesEveryPresetTag]' started.
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testDisplayName_English_TranslatesEveryPresetTag]' passed (0.002 seconds).
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testDisplayName_Japanese_ReturnsStoredValue]' started.
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testDisplayName_Japanese_ReturnsStoredValue]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testNotificationTitle_FallsBackToInfoPlistThenBundleName]' started.
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testNotificationTitle_FallsBackToInfoPlistThenBundleName]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testNotificationTitle_PrefersLocalizedDisplayName]' started.
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testNotificationTitle_PrefersLocalizedDisplayName]' passed (0.000 seconds).
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testStoredValues_AreUnchangedJapaneseForCompatibility]' started.
+Test Case '-[VoiLogTests.PresetTagAndNotificationTitleTests testStoredValues_AreUnchangedJapaneseForCompatibility]' passed (0.001 seconds).
+Test Suite 'PresetTagAndNotificationTitleTests' passed at 2026-12-08 22:51:24.529.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.006 (0.009) seconds
+Test Suite 'RecordingGrowthTests' started at 2026-12-08 22:51:24.530.
+Test Case '-[VoiLogTests.RecordingGrowthTests testDeleteCancelsOnlySelectedRecordingReminder]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testDeleteCancelsOnlySelectedRecordingReminder]' passed (0.018 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testDeletedReminderTargetShowsRecoverableAlert]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testDeletedReminderTargetShowsRecoverableAlert]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testEditingScenePersistsThroughExistingTagRepository]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testEditingScenePersistsThroughExistingTagRepository]' passed (0.018 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testNotificationDoesNotInterruptRecording]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testNotificationDoesNotInterruptRecording]' passed (0.037 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testNotificationRoutesToSelectedRecordingWithoutGeneratingContent]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testNotificationRoutesToSelectedRecordingWithoutGeneratingContent]' passed (0.023 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testReminderLoadsAndOpensTargetWithoutStartingPlayback]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testReminderLoadsAndOpensTargetWithoutStartingPlayback]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testSceneFiltersIncludeLegacyPracticeAndUnsetRecordings]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testSceneFiltersIncludeLegacyPracticeAndUnsetRecordings]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testSceneReplacementPreservesCustomAndLegacyTags]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testSceneReplacementPreservesCustomAndLegacyTags]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.RecordingGrowthTests testSearchFindsSavedMinutesAndStructuredAIWithoutGeneration]' started.
+Test Case '-[VoiLogTests.RecordingGrowthTests testSearchFindsSavedMinutesAndStructuredAIWithoutGeneration]' passed (0.005 seconds).
+Test Suite 'RecordingGrowthTests' passed at 2026-12-08 22:51:24.660.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.126 (0.130) seconds
+Test Suite 'ReviewReminderTests' started at 2026-12-08 22:51:24.660.
+Test Case '-[VoiLogTests.ReviewReminderTests testAuthorizedSchedulesSelectedRecordingWithoutReasking]' started.
+Test Case '-[VoiLogTests.ReviewReminderTests testAuthorizedSchedulesSelectedRecordingWithoutReasking]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.ReviewReminderTests testColdLaunchRouteSurvivesUntilConsumedAndInvalidPayloadIsIgnored]' started.
+Test Case '-[VoiLogTests.ReviewReminderTests testColdLaunchRouteSurvivesUntilConsumedAndInvalidPayloadIsIgnored]' passed (0.004 seconds).
+Test Case '-[VoiLogTests.ReviewReminderTests testDeniedPermissionDoesNotScheduleOrRequestAgain]' started.
+Test Case '-[VoiLogTests.ReviewReminderTests testDeniedPermissionDoesNotScheduleOrRequestAgain]' passed (0.003 seconds).
+Test Case '-[VoiLogTests.ReviewReminderTests testFirstPermissionRefusalDoesNotSchedule]' started.
+Test Case '-[VoiLogTests.ReviewReminderTests testFirstPermissionRefusalDoesNotSchedule]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.ReviewReminderTests testPastDateRejected]' started.
+Test Case '-[VoiLogTests.ReviewReminderTests testPastDateRejected]' passed (0.000 seconds).
+Test Case '-[VoiLogTests.ReviewReminderTests testRequestIsPrivateAndDoesNotCollideWithRecordingPrompts]' started.
+Test Case '-[VoiLogTests.ReviewReminderTests testRequestIsPrivateAndDoesNotCollideWithRecordingPrompts]' passed (0.001 seconds).
+Test Suite 'ReviewReminderTests' passed at 2026-12-08 22:51:24.673.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.010 (0.012) seconds
+Test Suite 'SpeakerReviewFeatureTests' started at 2026-12-08 22:51:24.673.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testCompletionAndResetRetainStructuredResultWithoutAnAPIRequest]' started.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testCompletionAndResetRetainStructuredResultWithoutAnAPIRequest]' passed (0.032 seconds).
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testFilteredShareIncludesOnlySelectedSpeakerAndTimestamps]' started.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testFilteredShareIncludesOnlySelectedSpeakerAndTimestamps]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testLegacyTextAndMalformedEnvelopeAreNeverDiscarded]' started.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testLegacyTextAndMalformedEnvelopeAreNeverDiscarded]' passed (0.002 seconds).
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testReplacingResultClearsSelectionAndSharesOnlyNewResult]' started.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testReplacingResultClearsSelectionAndSharesOnlyNewResult]' passed (0.026 seconds).
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testSelectionFiltersWithoutChangingResult]' started.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testSelectionFiltersWithoutChangingResult]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testStructuredResultsRoundTripAndRemainSearchable]' started.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testStructuredResultsRoundTripAndRemainSearchable]' passed (0.001 seconds).
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testUnknownSpeakerCanBeReviewedSeparately]' started.
+Test Case '-[VoiLogTests.SpeakerReviewFeatureTests testUnknownSpeakerCanBeReviewedSeparately]' passed (0.001 seconds).
+Test Suite 'SpeakerReviewFeatureTests' passed at 2026-12-08 22:51:24.755.
+	 Executed 7 tests, with 0 failures (0 unexpected) in 0.079 (0.082) seconds
+Test Suite 'TranscriptionFeatureTests' started at 2026-12-08 22:51:24.756.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testConsentAccepted_savesConsentAndStartsUpload]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testConsentAccepted_savesConsentAndStartsUpload]' passed (0.054 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testConsentDeclined_staysIdleAndDoesNotSaveConsent]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testConsentDeclined_staysIdleAndDoesNotSaveConsent]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testDelegateAction_isPassthrough]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testDelegateAction_isPassthrough]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testOldOrMinutesConsent_doesNotAuthorizeAudio]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testOldOrMinutesConsent_doesNotAuthorizeAudio]' passed (0.019 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testRetry_afterFailure_canRestartFlow]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testRetry_afterFailure_canRestartFlow]' passed (0.018 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_audioUploadFailure_setsStatusFailed]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_audioUploadFailure_setsStatusFailed]' passed (0.019 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_authFailure_setsStatusFailed]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_authFailure_setsStatusFailed]' passed (0.019 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_nilSegmentsAndSummary_defaultsToEmpty]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_nilSegmentsAndSummary_defaultsToEmpty]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_setsStatusToUploading]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_setsStatusToUploading]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_successFlow_reachesDone]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_successFlow_reachesDone]' passed (0.012 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_transcribe401_retriesWithForcedRefreshToken]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_transcribe401_retriesWithForcedRefreshToken]' passed (0.017 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_transcribeFailure_setsStatusFailed]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_transcribeFailure_setsStatusFailed]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_uploadURL401_retriesWithForcedRefreshToken]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_uploadURL401_retriesWithForcedRefreshToken]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_uploadURLFailure_setsStatusFailed]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_uploadURLFailure_setsStatusFailed]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_uploadURLRepeated401_failsAfterSingleRetry]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_uploadURLRepeated401_failsAfterSingleRetry]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_withoutConsent_showsConsentAndSendsNothing]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testStartTapped_withoutConsent_showsConsentAndSendsNothing]' passed (0.011 seconds).
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testUploadCompleted_setsTranscribing]' started.
+Test Case '-[VoiLogTests.TranscriptionFeatureTests testUploadCompleted_setsTranscribing]' passed (0.011 seconds).
+Test Suite 'TranscriptionFeatureTests' passed at 2026-12-08 22:51:25.061.
+	 Executed 17 tests, with 0 failures (0 unexpected) in 0.297 (0.305) seconds
+Test Suite 'VoiceAppFeatureTests' started at 2026-12-08 22:51:25.061.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testDismissPaywallUpdatesPlaylistEntitlementAlongsideOtherFeatures]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testDismissPaywallUpdatesPlaylistEntitlementAlongsideOtherFeatures]' passed (0.010 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testFailedOrInactivePremiumRefreshKeepsExistingUpgradeOffer]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testFailedOrInactivePremiumRefreshKeepsExistingUpgradeOffer]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testLatePremiumRefreshDismissesUpgradeOffersAndRewardedAdConfirmation]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testLatePremiumRefreshDismissesUpgradeOffersAndRewardedAdConfirmation]' passed (0.014 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testPremiumRefreshClearsExpiredEntitlementInAllFeatures]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testPremiumRefreshClearsExpiredEntitlementInAllFeatures]' passed (0.019 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testPremiumRefreshKeepsAllFeaturesUnlockedOnNetworkFailure]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testPremiumRefreshKeepsAllFeaturesUnlockedOnNetworkFailure]' passed (0.013 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testPremiumRefreshUpdatesAllFeaturesForActiveEntitlement]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testPremiumRefreshUpdatesAllFeaturesForActiveEntitlement]' passed (0.014 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRecordingCompleted_SwitchesToPlaybackTab]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRecordingCompleted_SwitchesToPlaybackTab]' passed (0.033 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRecordingWillStart_DoesNothingWhenNotPlaying]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRecordingWillStart_DoesNothingWhenNotPlaying]' passed (0.016 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRecordingWillStart_StopsPlaybackWhenPlaying]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRecordingWillStart_StopsPlaybackWhenPlaying]' passed (0.025 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRestoringPurchasesUpdatesAllFeatures]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testRestoringPurchasesUpdatesAllFeatures]' passed (0.015 seconds).
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testTabSwitching_UpdatesSelectedTab]' started.
+Test Case '-[VoiLogTests.VoiceAppFeatureTests testTabSwitching_UpdatesSelectedTab]' passed (0.047 seconds).
+Test Suite 'VoiceAppFeatureTests' passed at 2026-12-08 22:51:25.288.
+	 Executed 11 tests, with 0 failures (0 unexpected) in 0.223 (0.227) seconds
+Test Suite 'VoiceMemoAppIntentsTests' started at 2026-12-08 22:51:25.288.
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStartRecording_fromIdle_startsRecording]' started.
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStartRecording_fromIdle_startsRecording]' passed (0.116 seconds).
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStartRecording_permissionDenied_staysIdle]' started.
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStartRecording_permissionDenied_staysIdle]' passed (0.112 seconds).
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStartRecording_whileAlreadyRecording_doesNotRestart]' started.
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStartRecording_whileAlreadyRecording_doesNotRestart]' passed (0.006 seconds).
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStopRecording_whileNotRecording_doesNothing]' started.
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStopRecording_whileNotRecording_doesNothing]' passed (0.006 seconds).
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStopRecording_whileRecording_stopsAndSaves]' started.
+Test Case '-[VoiLogTests.VoiceMemoAppIntentsTests testStopRecording_whileRecording_stopsAndSaves]' passed (0.314 seconds).
+Test Suite 'VoiceMemoAppIntentsTests' passed at 2026-12-08 22:51:25.846.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.554 (0.557) seconds
+Test Suite 'VoiLogTests.xctest' passed at 2026-12-08 22:51:25.846.
+	 Executed 116 tests, with 0 failures (0 unexpected) in 2.303 (2.361) seconds
+Test Suite 'Selected tests' passed at 2026-12-08 22:51:25.846.
+	 Executed 116 tests, with 0 failures (0 unexpected) in 2.303 (2.361) seconds
+Test Suite 'Selected tests' started at 2026-12-08 22:51:29.994.
+Test Suite 'VoiLogUITests.xctest' started at 2026-12-08 22:51:29.995.
+Test Suite 'RecordingGrowthUITests' started at 2026-12-08 22:51:29.995.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testLargeTypeAndLandscapeLayout]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testLargeTypeAndLandscapeLayout]' passed (13.593 seconds).
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testReminderPermissionDenialKeepsEditorOpen]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testReminderPermissionDenialKeepsEditorOpen]' passed (13.119 seconds).
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedMinutesSearchAndReminderEditing]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedMinutesSearchAndReminderEditing]' passed (22.444 seconds).
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedSpeakerFilteringAndSharing]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSavedSpeakerFilteringAndSharing]' passed (19.964 seconds).
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSceneEditingAndPracticePlayback]' started.
+Test Case '-[VoiLogUITests.RecordingGrowthUITests testSceneEditingAndPracticePlayback]' passed (21.775 seconds).
+Test Suite 'RecordingGrowthUITests' passed at 2026-12-08 22:53:00.898.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 90.894 (90.903) seconds
+Test Suite 'VoiLogUITests.xctest' passed at 2026-12-08 22:53:00.899.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 90.894 (90.904) seconds
+Test Suite 'Selected tests' passed at 2026-12-08 22:53:00.899.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 90.894 (90.906) seconds
+Test session results, code coverage, and logs:
+** TEST SUCCEEDED **

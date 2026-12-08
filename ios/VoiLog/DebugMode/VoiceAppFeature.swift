@@ -46,6 +46,7 @@ struct VoiceAppFeature {
 
     // Recording lock alert
     var showRecordingLockAlert = false
+    var queuedReviewMemoID: UUID?
 
     // First recording celebration
     var showFirstRecordingCelebration = false
@@ -66,6 +67,7 @@ struct VoiceAppFeature {
     enum View {
       case onAppear
       case refreshPremiumStatus
+      case openReviewReminder(UUID)
       case syncToCloud
       case checkSyncStatus
       case dismissSyncError
@@ -91,6 +93,7 @@ struct VoiceAppFeature {
   @Dependency(\.date.now) var now
   @Dependency(\.firebaseAnalytics) var analytics
   @Dependency(\.purchaseManager) var purchaseManager
+  @Dependency(\.reviewReminder) var reviewReminder
 
   var body: some Reducer<State, Action> {
     BindingReducer()
@@ -133,6 +136,16 @@ struct VoiceAppFeature {
 
       case let .view(viewAction):
         switch viewAction {
+        case let .openReviewReminder(id):
+          if state.recordingFeature.recordingState == .recording || state.recordingFeature.recordingState == .paused || state.recordingFeature.recordingState == .encoding {
+            state.queuedReviewMemoID = id
+            state.showRecordingLockAlert = true
+            return .none
+          }
+          state.queuedReviewMemoID = nil
+          state.selectedTab = 1
+          return .send(.playbackFeature(.view(.openReview(id))))
+
         case .onAppear:
           // 課金状態を更新
           let hasPurchased = userDefaultsClient.hasPurchasedProduct()
@@ -282,6 +295,9 @@ struct VoiceAppFeature {
         return .none
 
       case .recordingFeature(.delegate(.recordingCompleted)):
+        let pendingReview = state.queuedReviewMemoID
+        state.queuedReviewMemoID = nil
+        let pendingReviewEffect: Effect<Action> = pendingReview.map { .send(.view(.openReviewReminder($0))) } ?? .none
         // 録音完了時に再生タブに自動切り替え
         state.selectedTab = 1
 
@@ -289,9 +305,10 @@ struct VoiceAppFeature {
         if state.tutorialFeature.currentStep == .tryRecording {
           state.shouldShowTutorial = false
           return .merge(
+            pendingReviewEffect,
             .send(.tutorialFeature(.view(.complete))),
             .send(.playbackFeature(.view(.reloadData))),
-            .run { _ in NotificationScheduler.shared.cancelRetentionNotifications() }
+            .run { _ in reviewReminder.cancelRecordingPrompts() }
           )
         }
 
@@ -341,9 +358,10 @@ struct VoiceAppFeature {
         return .merge(
           .send(.playbackFeature(.view(.reloadData))),
           reviewEffect,
+          pendingReviewEffect,
           .run { [isFirstRecording] _ in
             if isFirstRecording {
-              NotificationScheduler.shared.cancelRetentionNotifications()
+              reviewReminder.cancelRecordingPrompts()
             }
           }
         )
@@ -593,6 +611,14 @@ struct VoiceAppView: View {
     }
     .onAppear {
       store.send(.view(.onAppear))
+      if let id = ReviewReminderNavigation.takePendingMemoID() {
+        store.send(.view(.openReviewReminder(id)))
+      }
+    }
+    .onReceive(NotificationCenter.default.publisher(for: .reviewReminderOpened)) { _ in
+      if let id = ReviewReminderNavigation.takePendingMemoID() {
+        store.send(.view(.openReviewReminder(id)))
+      }
     }
     .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in
       store.send(.view(.refreshPremiumStatus))
