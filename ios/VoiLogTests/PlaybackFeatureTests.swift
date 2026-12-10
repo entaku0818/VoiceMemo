@@ -36,6 +36,23 @@ private struct NeverClock: Clock {
 @MainActor
 final class PlaybackFeatureTests: XCTestCase {
 
+    func testListPreviewPrefersNoteAndNormalizesWhitespace() {
+        var memo = makeMemo()
+        memo.text = "  Meeting\n  notes  "
+        memo.aiTranscriptionText = "Transcript"
+        XCTAssertEqual(memo.listPreview, "Meeting notes")
+        memo.text = " \n "
+        XCTAssertEqual(memo.listPreview, "Transcript")
+        memo.aiTranscriptionText = ""
+        XCTAssertNil(memo.listPreview)
+    }
+
+    func testListPreviewBoundsLongText() {
+        var memo = makeMemo()
+        memo.text = String(repeating: "あ", count: 500)
+        XCTAssertEqual(memo.listPreview?.count, 180)
+    }
+
     private let testID = UUID()
 
     private func makeMemo(id: UUID? = nil) -> PlaybackFeature.VoiceMemo {

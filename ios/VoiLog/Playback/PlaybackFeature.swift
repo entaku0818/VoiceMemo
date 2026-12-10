@@ -1383,31 +1383,11 @@ struct PlaybackView: View {
           send(.showAppleTranscription(memo.id))
         } onShowCombinedTranscription: {
           send(.showCombinedTranscription(memo.id))
+        } onSetScene: { scene in
+          send(.setScene(memo.id, scene))
+        } onReminder: {
+          reminderMemo = memo
         }
-        sceneControlsLayout {
-          Menu {
-            Button(String(localized: "Not set", table: "Growth")) { send(.setScene(memo.id, nil)) }
-            ForEach(RecordingScene.allCases) { scene in
-              Button(scene.title) { send(.setScene(memo.id, scene)) }
-            }
-          } label: {
-            Label(memo.scene?.title ?? String(localized: "Set scene", table: "Growth"), systemImage: "tag")
-              .font(.caption)
-          }
-          .accessibilityIdentifier("scene-" + memo.id.uuidString)
-          if memo.scene?.isPractice == true || memo.tags.contains("練習") {
-            Button { send(.playPauseButtonTapped(memo.id)) } label: {
-              Label(String(localized: "Listen and practice", table: "Growth"), systemImage: "repeat")
-                .font(.caption)
-            }
-          }
-          Button { reminderMemo = memo } label: {
-            Image(systemName: "bell.badge")
-          }
-          .frame(maxWidth: .infinity, alignment: .trailing)
-          .accessibilityLabel(String(localized: "Review reminder", table: "Growth"))
-        }
-        .buttonStyle(.borderless)
         ForEach(memo.searchHits(for: store.searchQuery)) { hit in
           Button {
             send(.searchResultOpened(memo.id, hit.source))
@@ -1711,6 +1691,9 @@ struct VoiceMemoRow: View {
   let onShowAppleTranscription: (() -> Void)?
   var onShowCombinedTranscription: (() -> Void)?
 
+  var onSetScene: ((RecordingScene?) -> Void)? = nil
+  var onReminder: (() -> Void)? = nil
+
   @State private var convertedURL: URL?
   @State private var showPCShareSheet = false
   @State private var isConverting = false
@@ -1720,11 +1703,12 @@ struct VoiceMemoRow: View {
       // Play/Pause Button
       Button(action: onPlayPause) {
         Image(systemName: playButtonIcon)
-          .font(.title2)
-          .foregroundColor(isPlaying ? .red : .accentColor)
-          .frame(width: 30, height: 30)
+          .font(.system(size: 36))
+          .foregroundColor(.accentColor)
+          .frame(width: 48, height: 48)
       }
       .buttonStyle(.plain)
+      .accessibilityLabel(isPlaying ? String(localized: "一時停止") : String(localized: "再生"))
 
       // Memo Info - 2行レイアウト
       VStack(alignment: .leading, spacing: 6) {
@@ -1761,16 +1745,7 @@ struct VoiceMemoRow: View {
             HStack(spacing: 4) {
               Text(memo.title.isEmpty ? String(localized: "無題の録音") : memo.title)
                 .font(.headline)
-                .lineLimit(1)
-
-              Button {
-                onStartEdit()
-              } label: {
-                Image(systemName: "pencil")
-                  .font(.caption)
-                  .foregroundColor(.secondary)
-              }
-              .buttonStyle(.plain)
+                .lineLimit(2)
             }
 
             Spacer()
@@ -1799,27 +1774,15 @@ struct VoiceMemoRow: View {
           }
         }
 
-        // 文字起こし済みバッジ + ショートカットボタン
-        let hasTranscription = memo.timestampedText != nil || !memo.text.isEmpty || !memo.aiTranscriptionText.isEmpty
-        if hasTranscription {
+        if let preview = memo.listPreview {
           Button {
-            if let handler = onShowCombinedTranscription {
-              handler()
-            } else {
-              onShowAppleTranscription?()
-            }
+            (onShowCombinedTranscription ?? onShowAppleTranscription ?? onInfoTap)()
           } label: {
-            HStack(spacing: 4) {
-              Image(systemName: "text.bubble.fill")
-                .font(.caption2)
-              Text(String(localized: "文字起こし"))
-                .font(.caption2.bold())
-            }
-            .foregroundStyle(.blue)
-            .padding(.horizontal, 8)
-            .padding(.vertical, 4)
-            .background(Color.blue.opacity(0.1))
-            .clipShape(Capsule())
+            Text(preview)
+              .font(.subheadline)
+              .foregroundStyle(.secondary)
+              .lineLimit(2)
+              .frame(maxWidth: .infinity, alignment: .leading)
           }
           .buttonStyle(.plain)
           .accessibilityIdentifier("transcript-" + memo.id.uuidString)
@@ -1838,6 +1801,25 @@ struct VoiceMemoRow: View {
 
           // 右側: メニューボタン
           Menu {
+            Button(action: onStartEdit) {
+              Label(String(localized: "タイトル"), systemImage: "pencil")
+            }
+            if let onSetScene {
+              Menu {
+                Button(String(localized: "Not set", table: "Growth")) { onSetScene(nil) }
+                ForEach(RecordingScene.allCases) { scene in
+                  Button(scene.title) { onSetScene(scene) }
+                }
+              } label: {
+                Label(memo.scene?.title ?? String(localized: "Set scene", table: "Growth"), systemImage: "tag")
+              }
+              .accessibilityIdentifier("scene-" + memo.id.uuidString)
+            }
+            if let onReminder {
+              Button(action: onReminder) {
+                Label(String(localized: "Review reminder", table: "Growth"), systemImage: "bell.badge")
+              }
+            }
             ShareLink(item: memo.url) {
               Label(String(localized: "共有", table: "Playback"), systemImage: "square.and.arrow.up")
             }
@@ -1909,12 +1891,14 @@ struct VoiceMemoRow: View {
 
         // Progress Bar (if playing)
         if isPlaying || isPaused {
-          ProgressView(value: currentTime, total: memo.duration)
+          ProgressView(value: min(max(currentTime, 0), max(memo.duration, 0.01)), total: max(memo.duration, 0.01))
             .progressViewStyle(LinearProgressViewStyle(tint: .accentColor))
         }
       }
     }
-    .padding(.vertical, 6)
+    .padding(.vertical, 10)
+    .padding(.horizontal, 8)
+    .background((isPlaying || isPaused) ? Color.accentColor.opacity(0.08) : Color.clear, in: RoundedRectangle(cornerRadius: 12))
     .contentShape(Rectangle())
     .onTapGesture(perform: onTap)
   }

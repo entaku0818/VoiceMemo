@@ -50,6 +50,17 @@ struct RecordingSearchHit: Equatable, Identifiable {
 }
 
 extension PlaybackFeature.VoiceMemo {
+  /// Prefer the user's note, then a transcript. Keep list rows compact even for long recordings.
+  var listPreview: String? {
+    let candidates = [text, TimestampedTranscription.fromJSON(timestampedText ?? "")?.fullText ?? "",
+                      TranscriptionFeature.State.Result.restore(from: aiTranscriptionText).searchableText]
+    for candidate in candidates {
+      let preview = candidate.split { $0.isWhitespace }.joined(separator: " ")
+      if !preview.isEmpty { return String(preview.prefix(180)) }
+    }
+    return nil
+  }
+
   var scene: RecordingScene? { tags.compactMap(RecordingScene.init(rawValue:)).first }
 
   func matchesSceneFilter(_ filter: String) -> Bool {
