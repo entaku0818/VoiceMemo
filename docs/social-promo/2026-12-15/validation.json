@@ -1,0 +1,6 @@
+{
+  "duration": 24,
+  "frames": "720",
+  "checks": "PASS: 1080x1920, 30fps, H264, yuv420p, AAC, full decode",
+  "sha256": "63a8577e1ca918652e012efcb8d619a31afad4e447caccdb46727bfb3533750c"
+}

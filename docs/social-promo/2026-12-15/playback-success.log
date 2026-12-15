@@ -1,0 +1,2 @@
+ffplay -autoexit -loglevel warning voilog-social-ja.mp4
+Full 24-second playback, exit_code=0. No warnings.
