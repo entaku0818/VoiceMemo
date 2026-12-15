@@ -54,3 +54,5 @@ v2は21秒。元字幕が入らない範囲を実画面から切り抜いて拡�
 ## GitとSNS通知
 
 既存未追跡差分・ローカルmainの未push履歴ffc3fb9aを保全。既存隔離checkout `/tmp/voilog-promo-delivery` のorigin/main最新640ee765から、quality-v2フォルダと親REPORTの案内だけを通常commit/pushする。旧MP4・旧投稿文・旧編集スクリプトは変更しない。SNS w58/social-promo-leadへ絶対パス・公開版照合・検証結果・新SHAを通知する。投稿先/認証は接続待ち、今回通知をキュー差替えの承認とはしない。
+
+成果物コミット `2178058a97d234c82fca797dd1d7a1425f9ed816` をorigin/mainへpush成功。ls-remoteで同SHAを確認。映像SHA256はevidence/validation.json。反映結果のこの追記は後続docsコミットで保存。CIは未確認（アプリコード変更なし）。
