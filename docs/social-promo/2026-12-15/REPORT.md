@@ -41,3 +41,5 @@ Chrome接続ホストとQuickTimeは利用不可。sandbox内ffplayは表示初�
 ## Gitと引き渡し条件
 
 既存未追跡ファイルとローカルmainの未pushコミットffc3fb9aを保全。origin/main=d0fcfd6bを取得確認。今回フォルダだけをそのリモートmainに積む隔離checkoutを使用し、今回分だけmainに通常pushする。ローカルmainの既存コミットは送らない。PR・投稿・アプリソース変更なし。
+
+反映結果: 成果物コミット `ec1c393a1baefbbd06e3005223627bf7440feafb` をorigin/mainへpush成功。`git ls-remote origin refs/heads/main` で一致確認。既存ローカルmainは未変更。CI結果は未確認（アプリコード変更なし、動画検証は上記の通り）。この反映記録のみ後続docsコミットで保存する。
