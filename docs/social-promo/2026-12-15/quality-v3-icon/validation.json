@@ -1,0 +1,8 @@
+{
+  "sha256": "7ebbbb4aaad612201cce85a4401cee0ef40519dfb8986d3f6b33930d401a9cba",
+  "frames": 630,
+  "duration": 21,
+  "full_decode": "PASS",
+  "icon_frame_interval": "[480,630)",
+  "icon_source": "ios/VoiLog/Assets.xcassets/AppIcon.appiconset/1024.png"
+}
