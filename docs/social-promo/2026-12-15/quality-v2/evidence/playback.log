@@ -1,0 +1,3 @@
+Final MP4: ffplay -autoexit -loglevel warning
+Full 21s playback completed; exit_code=0; no warnings.
+Continuous UI observation unavailable; visual evidence is extracted frames.
