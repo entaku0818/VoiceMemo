@@ -1,0 +1,37 @@
+[
+  {
+    "start": 0,
+    "slot": 3,
+    "text": "忘れる前に、声でメモ。",
+    "raw_duration": 1.882494,
+    "tempo": 1
+  },
+  {
+    "start": 3,
+    "slot": 4,
+    "text": "思いついたことを、話して残す。",
+    "raw_duration": 2.346213,
+    "tempo": 1
+  },
+  {
+    "start": 7,
+    "slot": 4,
+    "text": "名前を付けて保存。",
+    "raw_duration": 1.413379,
+    "tempo": 1
+  },
+  {
+    "start": 11,
+    "slot": 5,
+    "text": "あとから、すぐに聴き返せます。",
+    "raw_duration": 2.196236,
+    "tempo": 1
+  },
+  {
+    "start": 16,
+    "slot": 5,
+    "text": "シンプル録音。アップストアで検索。",
+    "raw_duration": 2.697732,
+    "tempo": 1
+  }
+]
