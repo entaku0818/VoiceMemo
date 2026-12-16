@@ -1,0 +1,42 @@
+[
+  {
+    "start": 0,
+    "slot": 3,
+    "text": "忘れる前に、声でメモ。",
+    "duration": 4.48,
+    "generation_seconds": 9.856,
+    "path": "natural-0.wav"
+  },
+  {
+    "start": 3,
+    "slot": 4,
+    "text": "思いついたことを、話して残す。",
+    "duration": 3.36,
+    "generation_seconds": 3.265,
+    "path": "natural-1.wav"
+  },
+  {
+    "start": 7,
+    "slot": 4,
+    "text": "名前を付けて、保存。",
+    "duration": 2.56,
+    "generation_seconds": 3.098,
+    "path": "natural-2.wav"
+  },
+  {
+    "start": 11,
+    "slot": 5,
+    "text": "あとから、すぐに聴き返せます。",
+    "duration": 3.68,
+    "generation_seconds": 3.907,
+    "path": "natural-3.wav"
+  },
+  {
+    "start": 16,
+    "slot": 5,
+    "text": "アップストアで、シンプル録音と検索。",
+    "duration": 4.0,
+    "generation_seconds": 6.203,
+    "path": "natural-4.wav"
+  }
+]
