@@ -135,25 +135,8 @@ func geminiGenerationConfig(maxOutputTokens int32) *genai.GenerateContentConfig 
 	return cfg
 }
 
-// 出力トークンの上限。
-//
-// transcribe は「モデルの outputTokenLimit そのもの」を入れる。当初 32768 にしていたが、
-// 2026-08-08 に35分の実録音（音声52,859トークン）で本当に打ち切られた。
-// このプロンプトは transcription（全文）と segments[].text（同じ内容の分割）を
-// **両方**返させるので、出力トークンは音声の長さのおよそ2倍で伸びる。
-// 2分で約1,100トークンだったから1時間でも余裕、という見積もりはこの二重出力を
-// 数え落としていた。65536 は gemini-2.5-flash / gemini-3.1-flash-lite 共通の上限で、
-// これ以上は上げられない（models.get の outputTokenLimit で確認できる）。
-//
-// 上限に当たると transcribeWithRetry がもう一度モデルを呼ぶため、打ち切りは
-// 「ユーザーの文字起こしが欠ける」だけでなく出力トークンを二重に課金する。
-// 暴走の歯止めとしては thinking 無効化＋この上限で足り、ここを絞ることではない。
-//
-// なお 65536 でも約25〜30分を超える録音は構造的に収まらない。恒久対策は
-// transcription フィールドをモデルに出させず segments[].text をサーバ側で連結すること
-// （出力が半分になり、コストも収容時間も倍改善する）。
-//
-// 議事録は summary + todos だけの短い出力（実測168〜239トークン）なので 2048 で十分。
+// Model maximum is already 65,536. Long audio is physically windowed;
+// MAX_TOKENS triggers bounded smaller-window recovery, never prefix salvage.
 const (
 	defaultTranscribeMaxOutputTokens = 65536
 	defaultMinutesMaxOutputTokens    = 2048
@@ -163,15 +146,16 @@ const (
 // thoughts が 0 でない場合は thinking 無効化が効いていない（モデルが thinkingBudget を
 // 無視した等）ことを意味するので、コスト回帰にすぐ気づけるようにしている。
 // finishReason が MAX_TOKENS の場合は出力が途中で打ち切られており、
-// 文字起こしが欠けたまま返っているので上限の見直しが必要。
+// 成功扱いせず、小さい音声区間での復旧が必要。
 func logGeminiUsage(endpoint, model string, resp *genai.GenerateContentResponse) {
-	if resp == nil || resp.UsageMetadata == nil {
+	if resp == nil {
 		return
 	}
-	u := resp.UsageMetadata
-	log.Printf("gemini usage endpoint=%s model=%s prompt=%d thoughts=%d candidates=%d total=%d",
-		endpoint, model, u.PromptTokenCount, u.ThoughtsTokenCount, u.CandidatesTokenCount, u.TotalTokenCount)
-	if len(resp.Candidates) > 0 && resp.Candidates[0].FinishReason == genai.FinishReasonMaxTokens {
+	if u := resp.UsageMetadata; u != nil {
+		log.Printf("gemini usage endpoint=%s model=%s prompt=%d thoughts=%d candidates=%d total=%d",
+			endpoint, model, u.PromptTokenCount, u.ThoughtsTokenCount, u.CandidatesTokenCount, u.TotalTokenCount)
+	}
+	if len(resp.Candidates) > 0 && resp.Candidates[0] != nil && resp.Candidates[0].FinishReason == genai.FinishReasonMaxTokens {
 		log.Printf("gemini output truncated by maxOutputTokens endpoint=%s model=%s", endpoint, model)
 		notifySlack(fmt.Sprintf(":warning: [VoiLog] Gemini output hit maxOutputTokens (endpoint=%s, model=%s) — 出力が途中で切れています", endpoint, model))
 	}
@@ -339,7 +323,19 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, `{"error":"Empty audio file"}`, http.StatusBadRequest)
 		return
 	}
-	uploadReader := newAudioUploadReader(reader)
+	source, err := os.CreateTemp("", "voilog-audio-*")
+	if err != nil {
+		http.Error(w, `{"error":"Audio preparation failed"}`, http.StatusInternalServerError)
+		return
+	}
+	defer os.Remove(source.Name())
+	defer source.Close()
+	// Bound request-local disk usage; never log the path or audio contents.
+	if reader.Attrs.Size > maxRecoveryAudioBytes {
+		http.Error(w, `{"error":"Audio file too large"}`, http.StatusRequestEntityTooLarge)
+		return
+	}
+	uploadReader := newAudioUploadReader(io.TeeReader(reader, source))
 	geminiFile, err := geminiClient.Files.Upload(geminiCtx, uploadReader, &genai.UploadFileConfig{
 		MIMEType: mimeType,
 	})
@@ -368,7 +364,12 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 		http.Error(w, `{"error":"Audio upload integrity check failed"}`, http.StatusBadGateway)
 		return
 	}
-	go obj.Delete(context.Background())
+	// Keep the source on failure so retrying the same blob is possible.
+	duration, err := probeAudioDuration(geminiCtx, source.Name())
+	if err != nil {
+		http.Error(w, `{"error":"Audio preparation failed; original audio retained"}`, http.StatusBadGateway)
+		return
+	}
 
 	// Gemini で文字起こし
 	modelName := getEnv("GEMINI_MODEL", "gemini-2.5-flash")
@@ -397,31 +398,61 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 	genConfig.ResponseMIMEType = "application/json"
 	genConfig.ResponseSchema = transcribeResponseSchema()
 
-	result, err := transcribeWithRetry(body.Language, func() (string, error) {
-		resp, err := generateContentWithRetry(geminiCtx, generateContentAttemptTimeout, func(attemptCtx context.Context) (*genai.GenerateContentResponse, error) {
-			return geminiClient.Models.GenerateContent(attemptCtx, modelName, contents, genConfig)
-		})
-		if err != nil {
-			return "", err
+	generationCalls := 0
+	result, err := transcribeAudioWindows(geminiCtx, duration, body.Language, func(start, length float64) (*transcriptionResult, error) {
+		log.Printf("audio_diagnostic request_id=%s stage=window start_seconds=%.3f duration_seconds=%.3f", requestID, start, length)
+		windowContents := contents
+		if duration > transcriptionWindowSeconds || start != 0 || length != duration {
+			pcm, err := extractAudioWindow(geminiCtx, source.Name(), start, length)
+			if err != nil {
+				return nil, err
+			}
+			windowContents = []*genai.Content{{Role: genai.RoleUser, Parts: []*genai.Part{
+				{InlineData: &genai.Blob{MIMEType: "audio/wav", Data: pcm}},
+				{Text: prompt + "\n時刻はこの音声クリップの先頭を0:00としてください。"},
+			}}}
 		}
-		logGeminiUsage("transcribe", modelName, resp)
-		return resp.Text(), nil
+		return transcribeWithRetry(body.Language, func() (string, error) {
+			resp, err := generateContentWithRetry(geminiCtx, generateContentAttemptTimeout, func(attemptCtx context.Context) (*genai.GenerateContentResponse, error) {
+				generationCalls++
+				if generationCalls > maxTranscriptionCalls {
+					return nil, errRecoveryBudget
+				}
+				return geminiClient.Models.GenerateContent(attemptCtx, modelName, windowContents, genConfig)
+			})
+			if err != nil {
+				return "", err
+			}
+			logGeminiUsage("transcribe", modelName, resp)
+			if err := requireCompleteGeneration(resp); err != nil {
+				return "", err
+			}
+			return resp.Text(), nil
+		})
 	})
 	if err != nil {
-		log.Printf("audio_diagnostic request_id=%s stage=generate_failed model=%q error=%s", requestID, modelName, sanitizeError(err))
-		notifySlack(fmt.Sprintf(":x: [VoiLog] Transcription failed (Gemini)\n```%s```", sanitizeError(err)+" request_id="+requestID))
-		http.Error(w, `{"error":"Transcription failed"}`, http.StatusInternalServerError)
+		log.Printf("audio_diagnostic request_id=%s stage=generate_failed model=%q", requestID, modelName)
+		notifySlack(fmt.Sprintf(":x: [VoiLog] Transcription incomplete; original audio retained request_id=%s", requestID))
+		http.Error(w, `{"error":"Transcription incomplete; retry with shorter audio. Original audio retained","code":"TRANSCRIPTION_INCOMPLETE"}`, http.StatusBadGateway)
 		return
 	}
 	if result == nil {
-		notifySlack(":x: [VoiLog] Transcription JSON unrecoverable after retry (no salvageable segments)")
+		notifySlack(":x: [VoiLog] Transcription incomplete (no complete result)")
 		http.Error(w, `{"error":"Transcription failed"}`, http.StatusInternalServerError)
 		return
 	}
 
+	if err := writeTranscriptionResult(w, result, func() {
+		cleanupCtx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+		defer cancel()
+		if err := obj.Delete(cleanupCtx); err != nil {
+			log.Printf("audio_diagnostic request_id=%s stage=source_cleanup_failed", requestID)
+		}
+	}); err != nil {
+		log.Printf("audio_diagnostic request_id=%s stage=response_failed", requestID)
+		return
+	}
 	log.Printf("audio_diagnostic request_id=%s stage=completed model=%q", requestID, modelName)
-	w.Header().Set("Content-Type", "application/json")
-	json.NewEncoder(w).Encode(result)
 }
 
 const generateContentAttemptTimeout = 240 * time.Second
@@ -549,13 +580,8 @@ func newTranscriptionResult(segments []transcriptionSegment, summary, language s
 	}
 }
 
-// transcribeWithRetry は fetchText で Gemini の生レスポンスを取得し、JSON としてパースする。
-// パースに失敗した場合（出力が maxOutputTokens で途切れるなど）は fetchText をもう一度だけ呼び直す。
-// リトライしてもパースできない場合は、壊れた JSON から完結している segment だけを
-// 可能な範囲でサルベージする。サルベージもできない場合は nil, nil を返す
-// （呼び出し元でエラー応答にする）。
+// Only complete JSON may become a successful transcript. Never salvage a prefix.
 func transcribeWithRetry(language string, fetchText func() (string, error)) (*transcriptionResult, error) {
-	var lastBroken string
 	for attempt := 1; attempt <= 2; attempt++ {
 		raw, err := fetchText()
 		if err != nil {
@@ -564,44 +590,20 @@ func transcribeWithRetry(language string, fetchText func() (string, error)) (*tr
 		text := extractJSON(raw)
 		var parsed struct {
 			Segments []transcriptionSegment `json:"segments"`
-			Summary  string                 `json:"summary"`
+			Summary  *string                `json:"summary"`
 		}
-		if err := json.Unmarshal([]byte(text), &parsed); err == nil && len(parsed.Segments) > 0 {
-			return newTranscriptionResult(parsed.Segments, parsed.Summary, language), nil
+		if err := json.Unmarshal([]byte(text), &parsed); err == nil && parsed.Summary != nil && len(parsed.Segments) > 0 {
+			return newTranscriptionResult(parsed.Segments, *parsed.Summary, language), nil
 		} else if err != nil {
 			// 生テキストはユーザーの録音内容そのものなのでログに出さない。
-			// 切り分けに要るのは「どこで壊れたか」だけなので長さと末尾の形だけ残す。
-			log.Printf("json parse error (attempt %d/2): %v (len=%d, endsWithBrace=%t)",
-				attempt, err, len(text), strings.HasSuffix(strings.TrimSpace(text), "}"))
-			lastBroken = text
+			// 型エラーにも本文が混ざり得るため、試行回数と長さだけ残す。
+			log.Printf("transcription JSON invalid attempt=%d bytes=%d", attempt, len(text))
 		} else {
 			log.Printf("json parsed but had no segments (attempt %d/2, len=%d)", attempt, len(text))
-			lastBroken = text
 		}
 	}
 
-	salvaged := salvageSegments(lastBroken)
-	if len(salvaged) == 0 {
-		return nil, nil
-	}
-	log.Printf("salvaged %d segments from broken JSON", len(salvaged))
-	return newTranscriptionResult(salvaged, "", language), nil
-}
-
-// segmentObjectPattern は途切れた JSON の中から「閉じている」segment オブジェクトだけを拾う。
-// 出力が途中で切れた場合、最後の不完全なオブジェクトはマッチしないので自然に捨てられる。
-var segmentObjectPattern = regexp.MustCompile(`\{[^{}]*"text"\s*:\s*"(?:[^"\\]|\\.)*"[^{}]*\}`)
-
-// salvageSegments は壊れた JSON から復元できる segment を順に取り出す。
-func salvageSegments(broken string) []transcriptionSegment {
-	var out []transcriptionSegment
-	for _, m := range segmentObjectPattern.FindAllString(broken, -1) {
-		var s transcriptionSegment
-		if err := json.Unmarshal([]byte(m), &s); err == nil && strings.TrimSpace(s.Text) != "" {
-			out = append(out, s)
-		}
-	}
-	return out
+	return nil, errInvalidTranscription
 }
 
 // 議事録生成: 文字起こし済みテキストから要約とTODOを生成する

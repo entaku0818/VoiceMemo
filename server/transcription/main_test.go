@@ -226,33 +226,15 @@ func TestTranscribeWithRetry_PropagatesFetchError(t *testing.T) {
 	}
 }
 
-// maxOutputTokens で出力が切れた場合、完結している segment までは返す。
-// ここが効かないとユーザーには一切結果が返らない。
-func TestTranscribeWithRetry_SalvagesCompletedSegments(t *testing.T) {
+// Broken JSON must never become a successful prefix transcript.
+func TestTranscribeWithRetry_RejectsCompletedPrefix(t *testing.T) {
 	calls := 0
-	fetch := func() (string, error) {
+	result, err := transcribeWithRetry("ja", func() (string, error) {
 		calls++
-		return `{"segments":[` +
-			`{"time":"0:00","speaker":"A","text":"最初の発言です。"},` +
-			`{"time":"0:20","speaker":"B","text":"二つ目の発言です。"},` +
-			`{"time":"0:40","speaker":"A","text":"ここで切れ`, nil
-	}
-	result, err := transcribeWithRetry("ja", fetch)
-	if err != nil {
-		t.Fatalf("unexpected error: %v", err)
-	}
-	if calls != 2 {
-		t.Errorf("calls = %d, want 2", calls)
-	}
-	if len(result.Segments) != 2 {
-		t.Fatalf("salvaged %d segments, want 2 (the incomplete one must be dropped)", len(result.Segments))
-	}
-	want := "最初の発言です。二つ目の発言です。"
-	if result.Transcription != want {
-		t.Errorf("transcription = %q, want %q", result.Transcription, want)
-	}
-	if strings.ContainsAny(result.Transcription, "{}") || strings.Contains(result.Transcription, `"text"`) {
-		t.Errorf("transcription leaked raw JSON syntax: %q", result.Transcription)
+		return `{"segments":[{"time":"0:00","speaker":"A","text":"prefix"},{"text":"cut`, nil
+	})
+	if result != nil || !errors.Is(err, errInvalidTranscription) || calls != 2 {
+		t.Fatalf("result=%v err=%v calls=%d", result, err, calls)
 	}
 }
 
@@ -261,7 +243,7 @@ func TestTranscribeWithRetry_UnrecoverableWhenNoSegments(t *testing.T) {
 		return `{"summary": "要約だけ壊れ`, nil
 	}
 	result, err := transcribeWithRetry("ja", fetch)
-	if err != nil {
+	if !errors.Is(err, errInvalidTranscription) {
 		t.Fatalf("unexpected error: %v", err)
 	}
 	if result != nil {
@@ -277,7 +259,7 @@ func TestTranscribeWithRetry_EmptySegmentsIsNotSuccess(t *testing.T) {
 		return `{"segments":[],"summary":"要約だけ"}`, nil
 	}
 	result, err := transcribeWithRetry("ja", fetch)
-	if err != nil {
+	if !errors.Is(err, errInvalidTranscription) {
 		t.Fatalf("unexpected error: %v", err)
 	}
 	if calls != 2 {
@@ -654,48 +636,6 @@ func TestParseIntEnv(t *testing.T) {
 			}
 			if got := parseIntEnv("TEST_PARSE_INT_ENV", tt.fallback); got != tt.want {
 				t.Errorf("parseIntEnv() = %d, want %d", got, tt.want)
-			}
-		})
-	}
-}
-
-func TestSalvageSegments(t *testing.T) {
-	tests := []struct {
-		name   string
-		broken string
-		want   []string // 復元される text の並び
-	}{
-		{
-			name:   "drops the truncated trailing object",
-			broken: `{"segments":[{"time":"0:00","speaker":"A","text":"完全な発言"},{"time":"0:20","speaker":"B","text":"途中で切`,
-			want:   []string{"完全な発言"},
-		},
-		{
-			name:   "resolves escape sequences",
-			broken: `{"segments":[{"time":"0:00","speaker":"","text":"line1\nline2 and \"quoted\""},{"time":"0:20"`,
-			want:   []string{"line1\nline2 and \"quoted\""},
-		},
-		{
-			name:   "no segments present",
-			broken: `{"summary": "壊れて`,
-			want:   nil,
-		},
-		{
-			name:   "skips blank text",
-			broken: `{"segments":[{"time":"0:00","speaker":"","text":"   "},{"time":"0:10","speaker":"","text":"有効"}]}`,
-			want:   []string{"有効"},
-		},
-	}
-	for _, tt := range tests {
-		t.Run(tt.name, func(t *testing.T) {
-			got := salvageSegments(tt.broken)
-			if len(got) != len(tt.want) {
-				t.Fatalf("salvageSegments() returned %d segments, want %d (%+v)", len(got), len(tt.want), got)
-			}
-			for i := range tt.want {
-				if got[i].Text != tt.want[i] {
-					t.Errorf("segment[%d].Text = %q, want %q", i, got[i].Text, tt.want[i])
-				}
 			}
 		})
 	}
