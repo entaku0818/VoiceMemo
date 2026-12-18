@@ -59,3 +59,7 @@
 モデルがSTOPで意味的に聞き落とすことまでは検出できない。物理分割にsample欠落がないことと、単語が境界をまたぐ場合の認識品質は別。空segmentsは誤って無音と判定して内容を落とすことを避けるため成功にせず、復旧不能なら明示失敗になる（長い無音を含む録音はstagingで要確認）。長時間処理は同期480秒内に収まらなければ全文成功を返さない。実際の35分等でのレイテンシ/品質/課金、本番2警告の入力条件、公開API挙動、実機UI操作、コンテナ実行、Cloud Run稼働確認は未実施。
 
 振り返りcontextの「同じエラー再現と本番原因特定を区別」「SDK呼出し・送信応答・分析等の受信を分離」「main今回分のみ通常push」を適用。参照した共有学びは `/Users/entaku/repository/memo/retrospective/memory.json` の関連項目と注入context。共有メモリへの追記はしていない。
+
+## Git反映
+
+修正コミット `4b3b4ade7b5dc983356b48e9b30910b0cd434999` をorigin/mainへpushし、ls-remoteの一致を確認。[当該SHAのiOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/50200755247)は確認時in_progress、最終結果は未確認。サーバーのGo回帰テスト/vet/Linuxビルドは上記ローカル結果であり、iOS CI完了と混同しない。この反映記録だけ後続docsコミットで保存する。
