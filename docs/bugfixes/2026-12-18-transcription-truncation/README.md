@@ -63,3 +63,15 @@
 ## Git反映
 
 修正コミット `4b3b4ade7b5dc983356b48e9b30910b0cd434999` をorigin/mainへpushし、ls-remoteの一致を確認。[当該SHAのiOS CI](https://github.com/entaku0818/VoiceMemo/actions/runs/50200755247)は確認時in_progress、最終結果は未確認。サーバーのGo回帰テスト/vet/Linuxビルドは上記ローカル結果であり、iOS CI完了と混同しない。この反映記録だけ後続docsコミットで保存する。
+
+## 2026-12-19 本番デプロイ
+
+本人承認済み依頼書 `/Users/entaku/repository/memo/orchestration/tasks/2026-12-19-voilog-truncation-deploy.md` に基づき実施。3d95ab6d（修正4b3b4adeを含む）のgit archiveを/tmpへ展開し、通常checkoutの差分を保全した。
+
+- project `voilog` / region `asia-northeast1` / service `voilog-transcription`。
+- Cloud Build `b0c8ab68-af0c-4d74-a6df-9501539d9bf9` 成功。Dockerfileのffmpeg/CA導入と非rootイメージのビルド成功。image digest `sha256:1dce39a71c31ef872c170068abf50d217af9138524cd3791a12f6215f59ca637`。
+- 旧revision `voilog-transcription-00027-sfs` → 新 `voilog-transcription-00028-pab`。無配信で起動後、health 200 / 未認証transcribe 401を確認し、新revisionへ100%移行。公開URLのhealthも200、latestReadyとtrafficを再読取確認。
+- IAM/既存Secret参照/モデル維持。timeout600秒維持。memory512Mi→1Gi、concurrency80→1。128MiB元ファイルと分割PCM等の同時メモリ消費を抑えるため。
+- 分離ソースの `go test ./...` PASS。初回sandboxではlocalhost bind制約で失敗、制限外再実行で成功。
+- 未確認: 安全な既存Firebase認証付き検証経路が見つからず、実APIダミー音声/分割経路/認識品質は未検証。ffmpeg/ffprobeのコンテナ内コマンド実行・実分割も未検証。ビルドと起動成功を文字起こし成功とは扱わない。
+- rollback: `gcloud run services update-traffic voilog-transcription --project voilog --region asia-northeast1 --to-revisions voilog-transcription-00027-sfs=100`。旧版の部分結果成功問題が戻る点に注意。現revisionのmemory/concurrency設定は次回deploy時に再評価。
