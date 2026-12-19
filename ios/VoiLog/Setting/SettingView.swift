@@ -263,14 +263,13 @@ struct SettingReducer {
 
 struct SettingView: View {
     @SwiftUI.Bindable var store: StoreOf<SettingReducer>
-    @Environment(\.colorScheme) var colorScheme
     let admobUnitId: String
     @State private var showAdPrivacyError = false
 
     var body: some View {
         VStack {
             if !store.hasPurchasedPremium {
-                PremiumBannerView(colorScheme: colorScheme)
+                PremiumBannerView()
             }
 
             List {
@@ -666,48 +665,29 @@ struct SettingView: View {
 // MARK: - PremiumBannerView
 
 private struct PremiumBannerView: View {
-    let colorScheme: ColorScheme
     /// 年額のトライアル。対象外・判定前は nil で、無料表記を出さない。issue #233
     @State private var annualTrial: IntroTrial?
 
     var body: some View {
         NavigationLink(destination: PaywallView(purchaseManager: PurchaseManager.shared, source: PaywallSource.settings.rawValue)) {
-            HStack {
-                Image(systemName: "music.mic.circle.fill")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 40, height: 40)
-                    .symbolRenderingMode(.palette)
-                    .foregroundStyle(.white, .purple)
-                VStack(alignment: .leading) {
-                    if let badge = PaywallCopy.trialBadge(annualTrial) {
-                        Text(badge)
-                            .font(.caption)
-                            .fontWeight(.bold)
-                            .foregroundColor(.white)
-                    }
-                    Text(String(localized: "プレミアムサービス", table: "Settings"))
-                        .fontWeight(.bold)
-                        .foregroundColor(.white)
+            HStack(spacing: 12) {
+                PremiumMark()
+                VStack(alignment: .leading, spacing: 5) {
+                    PremiumWordmark(compact: true)
+                    Text(PaywallCopy.trialBadge(annualTrial) ?? String(localized: "AI文字起こし無制限", table: "Premium"))
+                        .font(.footnote)
+                        .foregroundStyle(.white.opacity(0.85))
                 }
-                Spacer()
-                Text(String(localized: "詳細をタップ", table: "Settings"))
-                    .font(.caption2)
-                    .fontWeight(.bold)
-                    .foregroundColor(.white)
+                Spacer(minLength: 4)
+                Image(systemName: "chevron.right")
+                    .font(.footnote)
+                    .foregroundStyle(PremiumStyle.gold)
             }
-            .padding()
-            .background(
-                Rectangle()
-                    .fill(Color.black)
-                    .cornerRadius(16)
-                    .overlay(
-                        RoundedRectangle(cornerRadius: 16)
-                            .stroke(colorScheme == .dark ? Color.white : Color.clear, lineWidth: 1)
-                    )
-            )
+            .padding(18)
+            .background(PremiumStyle.background, in: RoundedRectangle(cornerRadius: 16))
             .padding(.horizontal, 20)
         }
+        .buttonStyle(.plain)
         .task {
             annualTrial = await PurchaseManager.shared.fetchIntroTrial(isAnnual: true)
         }

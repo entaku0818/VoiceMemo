@@ -177,6 +177,16 @@
         }
       }
     },
+    "Search filters": {
+      "localizations": {
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "検索条件"
+          }
+        }
+      }
+    },
     "Set scene": {
       "localizations": {
         "en": {

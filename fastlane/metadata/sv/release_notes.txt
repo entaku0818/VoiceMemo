@@ -1,2 +1,3 @@
-1.18.0
-Ordna inspelningar efter användning, sök i sparade transkriptioner och mötesanteckningar och granska eller dela text per talare. Påminnelser för valda inspelningar och åtkomst till övningsinspelningar har lagts till.
+1.18.1
+
+Vi har förbättrat inspelningslistan och tidslinjen och förnyat Premium-vyn.

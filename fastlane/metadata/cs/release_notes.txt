@@ -1,2 +1,3 @@
-1.18.0
-Přidáno třídění nahrávek podle použití, hledání v uložených přepisech a zápisech, prohlížení a sdílení podle mluvčího, připomínky vybraných nahrávek a přístup k nahrávkám pro cvičení.
+1.18.1
+
+Vylepšili jsme seznam nahrávek, časovou osu a obrazovku Premium.

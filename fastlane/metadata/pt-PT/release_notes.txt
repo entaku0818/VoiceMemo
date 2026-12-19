@@ -1,2 +1,3 @@
-1.18.0
-Organize gravações por utilização, pesquise transcrições e atas guardadas e reveja ou partilhe texto por interveniente. Adicionámos lembretes para gravações selecionadas e acesso às gravações de treino.
+1.18.1
+
+Melhorámos a lista de gravações e a linha temporal e renovámos o ecrã Premium.

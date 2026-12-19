@@ -1,2 +1,3 @@
-1.18.0
-Organiser opptak etter bruk, søk i lagrede transkripsjoner og referater, og se gjennom eller del tekst per taler. Lagt til påminnelser for valgte opptak og tilgang til øvingsopptak.
+1.18.1
+
+Vi har forbedret opptakslisten og tidslinjen og fornyet Premium-skjermen.

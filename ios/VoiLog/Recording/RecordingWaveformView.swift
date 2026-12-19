@@ -23,28 +23,38 @@ struct RecordingWaveformView: View {
     private let playheadRatio: CGFloat = 0.5
 
     /// 最後にサンプルが増えた時刻（スクロールの補間の起点）
-    @State private var lastSampleDate = Date()
+    @State private var anchor: (duration: TimeInterval, date: Date, minimum: TimeInterval)?
 
     private var step: CGFloat { barWidth + barSpacing }
 
     var body: some View {
         TimelineView(.animation(paused: !isRecording)) { timeline in
-            let progress = isRecording
-                ? RecordingWaveform.scrollProgress(
-                    sinceLastSample: timeline.date.timeIntervalSince(lastSampleDate),
-                    interval: sampleInterval
-                )
-                : 0
-            canvas(progress: CGFloat(progress))
+            let progress = isRecording ? progress(at: timeline.date) : 0
+            let rulerTime = isRecording
+                ? max(anchor?.minimum ?? duration, (anchor?.duration ?? duration) + progress * sampleInterval)
+                : duration
+            canvas(progress: CGFloat(progress), rulerTime: rulerTime)
         }
-        .onChange(of: samples.count) { _, _ in
-            lastSampleDate = Date()
+        .onChange(of: duration, initial: true) { previous, current in
+            let now = Date()
+            // 更新直前に描いた時刻を下限にし、タイマーの到着間隔が揺れても目盛りを逆走させない。
+            let projected = (anchor?.duration ?? previous) + progress(at: now) * sampleInterval
+            let minimum = isRecording && current > previous ? max(anchor?.minimum ?? previous, projected) : current
+            anchor = (current, now, minimum)
+        }
+        .onChange(of: isRecording) { _, _ in
+            anchor = (duration, Date(), duration)
         }
         .accessibilityHidden(true)
     }
 
+    private func progress(at date: Date) -> Double {
+        guard let anchor, !samples.isEmpty else { return 0 }
+        return RecordingWaveform.scrollProgress(sinceLastSample: date.timeIntervalSince(anchor.date), interval: sampleInterval)
+    }
+
     /// - Parameter progress: 次のサンプルまでの進み具合（0...1）。この割合ぶん波形と目盛りを左へずらす。
-    private func canvas(progress: CGFloat) -> some View {
+    private func canvas(progress: CGFloat, rulerTime: TimeInterval) -> some View {
         Canvas { context, size in
             let playheadX = (size.width * playheadRatio).rounded()
             let waveTop = rulerHeight
@@ -68,7 +78,7 @@ struct RecordingWaveformView: View {
                 context.fill(Path(recorded), with: .color(Color(uiColor: .systemGray5)))
             }
 
-            drawRuler(in: &context, size: size, playheadX: playheadX, time: duration + Double(progress) * sampleInterval)
+            drawRuler(in: &context, size: size, playheadX: playheadX, time: rulerTime)
 
             // 未来側（再生ヘッドより右）の点線基準線
             var baseline = Path()

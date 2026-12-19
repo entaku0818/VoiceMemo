@@ -32,12 +32,21 @@ final class RecordingGrowthUITests: XCTestCase {
         add(attachment)
     }
 
+    private func openMeetingDetails(_ app: XCUIApplication) {
+        app.buttons["memo-menu-" + meetingID].tap()
+        app.buttons["詳細情報"].tap()
+    }
+
     func testSceneEditingAndPracticePlayback() {
         let app = launch()
         capture(app, "growth-list-before-edit")
+        openMeetingDetails(app)
         app.buttons["scene-" + meetingID].tap()
         app.buttons["会議"].tap()
         XCTAssertTrue(app.buttons["scene-" + meetingID].label.contains("会議"))
+        app.buttons["閉じる"].tap()
+        XCTAssertFalse(app.buttons["scene-filter"].exists)
+        app.buttons["search-filter-toggle"].tap()
         app.buttons["scene-filter"].tap()
         app.buttons["練習録音"].tap()
         XCTAssertTrue(app.staticTexts["プレゼン練習サンプル"].exists)
@@ -64,6 +73,7 @@ final class RecordingGrowthUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "十二万円")).firstMatch.waitForExistence(timeout: 5))
         capture(app, "growth-search-result-content")
         app.buttons["閉じる"].tap()
+        openMeetingDetails(app)
         app.buttons["振り返り通知"].tap()
         XCTAssertTrue(app.buttons["reviewReminderSave"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.staticTexts["通知に録音名や会話の内容は表示しません。"].exists)
@@ -82,7 +92,9 @@ final class RecordingGrowthUITests: XCTestCase {
         app.launchArguments = ["--growth-review-ui-test", "--growth-large-type", "-AppleLanguages", "(ja)", "-AppleLocale", "ja_JP"]
         app.launch()
         dismissSystemPrompts()
-        XCTAssertTrue(app.buttons["scene-filter"].waitForExistence(timeout: 15))
+        XCTAssertTrue(app.buttons["search-filter-toggle"].waitForExistence(timeout: 15))
+        app.buttons["search-filter-toggle"].tap()
+        XCTAssertTrue(app.buttons["scene-filter"].exists)
         capture(app, "growth-large-type-list")
         XCUIDevice.shared.orientation = .landscapeLeft
         let landscape = XCTNSPredicateExpectation(predicate: NSPredicate { _, _ in
@@ -102,6 +114,7 @@ final class RecordingGrowthUITests: XCTestCase {
         app.launch()
         dismissSystemPrompts()
         XCTAssertTrue(app.staticTexts["会議サンプル"].waitForExistence(timeout: 15))
+        openMeetingDetails(app)
         app.buttons.matching(identifier: "振り返り通知").firstMatch.tap()
         app.buttons["reviewReminderSave"].tap()
         XCTAssertTrue(app.staticTexts["通知が許可されていません。設定アプリで通知を許可してください。"].waitForExistence(timeout: 5))

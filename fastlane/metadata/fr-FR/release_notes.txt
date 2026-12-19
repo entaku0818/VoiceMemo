@@ -1,2 +1,3 @@
-1.18.0
-Classez les enregistrements par usage, recherchez dans les transcriptions et comptes rendus enregistrés, puis relisez ou partagez le texte par intervenant. Ajout de rappels pour les enregistrements choisis et d’un accès aux enregistrements d’entraînement.
+1.18.1
+
+Nous avons amélioré la liste des enregistrements et la stabilité de la graduation du temps, et repensé l’écran Premium.

@@ -1,2 +1,3 @@
-1.18.0
-Dodani su organiziranje snimki prema namjeni, pretraživanje spremljenih prijepisa i zapisnika, pregled i dijeljenje po govorniku, podsjetnici za odabrane snimke i pristup snimkama za vježbu.
+1.18.1
+
+Poboljšali smo popis snimki i vremensku crtu te osvježili zaslon Premium.

@@ -1,2 +1,3 @@
-1.18.0
-Organizați înregistrările după utilizare, căutați în transcrieri și procese-verbale salvate și revizuiți sau distribuiți textul după vorbitor. Am adăugat mementouri pentru înregistrările selectate și acces la înregistrările de exercițiu.
+1.18.1
+
+Am îmbunătățit lista înregistrărilor și cronologia și am actualizat ecranul Premium.

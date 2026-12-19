@@ -1,2 +1,3 @@
-1.18.0
-Susun rakaman mengikut kegunaan, cari transkrip dan minit mesyuarat tersimpan serta semak atau kongsi teks mengikut penutur. Ditambah peringatan rakaman terpilih dan akses kepada rakaman latihan.
+1.18.1
+
+Kami menambah baik senarai rakaman dan garis masa serta mengemas kini skrin Premium.

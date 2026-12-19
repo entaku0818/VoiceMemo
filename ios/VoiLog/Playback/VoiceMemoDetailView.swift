@@ -14,6 +14,9 @@ struct VoiceMemoDetailView: View {
   var onPlayPause: () -> Void = {}
   var onSeek: (TimeInterval) -> Void = { _ in }
   var onSpeedChange: (AudioPlayerClient.PlaybackSpeed) -> Void = { _ in }
+  var onSetScene: (RecordingScene?) -> Void = { _ in }
+  @Dependency(\.reviewReminder) private var reviewReminderClient
+  @State private var showReminder = false
   @State private var scrubPosition: TimeInterval?
   @State private var selectedTab = 0
 
@@ -40,6 +43,9 @@ struct VoiceMemoDetailView: View {
         }
         .tabViewStyle(.page(indexDisplayMode: .never))
         .animation(.easeInOut(duration: 0.2), value: selectedTab)
+      }
+      .sheet(isPresented: $showReminder) {
+        ReviewReminderView(memoID: memo.id, client: reviewReminderClient)
       }
       .navigationTitle(memo.title.isEmpty ? String(localized: "詳細情報", table: "Playback") : memo.title)
       .navigationBarTitleDisplayMode(.inline)
@@ -110,6 +116,18 @@ struct VoiceMemoDetailView: View {
     ScrollView {
       VStack(alignment: .leading, spacing: 20) {
         detailSection(title: String(localized: "基本情報", table: "Playback")) {
+          Menu {
+            Button(String(localized: "Not set", table: "Growth")) { onSetScene(nil) }
+            ForEach(RecordingScene.allCases) { scene in
+              Button(scene.title) { onSetScene(scene) }
+            }
+          } label: {
+            Label(memo.scene?.title ?? String(localized: "Set scene", table: "Growth"), systemImage: "tag")
+          }
+          .accessibilityIdentifier("scene-" + memo.id.uuidString)
+          Button { showReminder = true } label: {
+            Label(String(localized: "Review reminder", table: "Growth"), systemImage: "bell.badge")
+          }
           detailRow(label: String(localized: "タイトル"), value: memo.title)
           detailRow(label: String(localized: "録音日時", table: "Playback"), value: DateFormatter.dateTimeFormatter.string(from: memo.date))
           detailRow(label: String(localized: "再生時間", table: "Playback"), value: formatDuration(memo.duration))

@@ -1,2 +1,3 @@
-1.18.0
-Organiza grabaciones por uso, busca en transcripciones y actas guardadas, y revisa o comparte el texto por hablante. Añadimos recordatorios para grabaciones elegidas y un acceso a las grabaciones de práctica.
+1.18.1
+
+Hemos mejorado la lista de grabaciones y la escala de tiempo y renovado la pantalla Premium.

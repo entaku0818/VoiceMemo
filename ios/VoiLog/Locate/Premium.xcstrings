@@ -1,6 +1,16 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "Recorder" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "レコーダー"
+          }
+        }
+      }
+    },
     "/ 年" : {
       "localizations" : {
         "ar" : {

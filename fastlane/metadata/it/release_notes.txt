@@ -1,2 +1,3 @@
-1.18.0
-Organizza le registrazioni per utilizzo, cerca nelle trascrizioni e nei verbali salvati e rivedi o condividi il testo per interlocutore. Aggiunti promemoria per le registrazioni selezionate e un accesso alle registrazioni di esercitazione.
+1.18.1
+
+Abbiamo migliorato l’elenco delle registrazioni e la linea temporale e rinnovato la schermata Premium.

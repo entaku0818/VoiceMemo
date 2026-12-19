@@ -991,10 +991,8 @@ struct PlaybackFeature {
 struct PlaybackView: View {
   @SwiftUI.Bindable var store: StoreOf<PlaybackFeature>
   var detailBannerFallbackUnitId: String?
-  @Dependency(\.reviewReminder) private var reviewReminderClient
   @Environment(\.verticalSizeClass) var verticalSizeClass
   @Environment(\.dynamicTypeSize) private var dynamicTypeSize
-  @State private var reminderMemo: PlaybackFeature.VoiceMemo?
   @State private var searchResult: RecordingSearchHit?
 
   private func send(_ action: PlaybackFeature.Action.View) {
@@ -1010,7 +1008,6 @@ struct PlaybackView: View {
       VStack(spacing: 0) {
         // Search Bar
         searchBarView
-        sceneFilterView
 
         // Voice Memos List
         voiceMemosListView
@@ -1090,8 +1087,8 @@ struct PlaybackView: View {
             playSpeed: store.playSpeed,
             onPlayPause: { send(.playPauseButtonTapped(selectedId)) },
             onSeek: { if store.currentPlayingMemo == selectedId { send(.seekTo($0)) } },
-            onSpeedChange: { send(.setPlaySpeed($0)) }
-
+            onSpeedChange: { send(.setPlaySpeed($0)) },
+            onSetScene: { send(.setScene(selectedId, $0)) }
           )
         }
       }
@@ -1146,9 +1143,6 @@ struct PlaybackView: View {
               }
             }
         }
-      }
-      .sheet(item: $reminderMemo) { memo in
-        ReviewReminderView(memoID: memo.id, client: reviewReminderClient)
       }
       .sheet(isPresented: $store.showTagPicker) {
         if let memoID = store.selectedMemoForTagPicker,
@@ -1212,6 +1206,8 @@ struct PlaybackView: View {
                 .foregroundColor(.accentColor)
                 .font(.title2)
         }
+        .accessibilityLabel(String(localized: "Search filters", table: "Growth"))
+        .accessibilityIdentifier("search-filter-toggle")
     }
 
     // MARK: - Search Filters Section
@@ -1219,6 +1215,7 @@ struct PlaybackView: View {
         VStack(spacing: 12) {
             sortOptionsSection
             filterOptionsRow
+            sceneFilterView
             resultsCountView
         }
         .padding(.horizontal, 4)
@@ -1332,7 +1329,6 @@ struct PlaybackView: View {
             .font(.caption).foregroundStyle(.secondary)
         }
       }
-      .padding(.horizontal)
     }
 
     // MARK: - Results Count
@@ -1383,10 +1379,6 @@ struct PlaybackView: View {
           send(.showAppleTranscription(memo.id))
         } onShowCombinedTranscription: {
           send(.showCombinedTranscription(memo.id))
-        } onSetScene: { scene in
-          send(.setScene(memo.id, scene))
-        } onReminder: {
-          reminderMemo = memo
         }
         ForEach(memo.searchHits(for: store.searchQuery)) { hit in
           Button {
@@ -1691,9 +1683,6 @@ struct VoiceMemoRow: View {
   let onShowAppleTranscription: (() -> Void)?
   var onShowCombinedTranscription: (() -> Void)?
 
-  var onSetScene: ((RecordingScene?) -> Void)? = nil
-  var onReminder: (() -> Void)? = nil
-
   @State private var convertedURL: URL?
   @State private var showPCShareSheet = false
   @State private var isConverting = false
@@ -1804,22 +1793,6 @@ struct VoiceMemoRow: View {
             Button(action: onStartEdit) {
               Label(String(localized: "タイトル"), systemImage: "pencil")
             }
-            if let onSetScene {
-              Menu {
-                Button(String(localized: "Not set", table: "Growth")) { onSetScene(nil) }
-                ForEach(RecordingScene.allCases) { scene in
-                  Button(scene.title) { onSetScene(scene) }
-                }
-              } label: {
-                Label(memo.scene?.title ?? String(localized: "Set scene", table: "Growth"), systemImage: "tag")
-              }
-              .accessibilityIdentifier("scene-" + memo.id.uuidString)
-            }
-            if let onReminder {
-              Button(action: onReminder) {
-                Label(String(localized: "Review reminder", table: "Growth"), systemImage: "bell.badge")
-              }
-            }
             ShareLink(item: memo.url) {
               Label(String(localized: "共有", table: "Playback"), systemImage: "square.and.arrow.up")
             }
@@ -1882,6 +1855,7 @@ struct VoiceMemoRow: View {
               .frame(width: 44, height: 44)
               .contentShape(Rectangle())
           }
+          .accessibilityIdentifier("memo-menu-" + memo.id.uuidString)
           .sheet(isPresented: $showPCShareSheet) {
             if let url = convertedURL {
               ShareSheet(items: [url])

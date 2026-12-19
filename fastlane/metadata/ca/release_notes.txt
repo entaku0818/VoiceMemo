@@ -1,2 +1,3 @@
-1.18.0
-Organitza les gravacions per ús, cerca transcripcions i actes desades i revisa o comparteix el text per parlant. Hem afegit recordatoris per a gravacions seleccionades i accés a les gravacions de pràctica.
+1.18.1
+
+Hem millorat la llista d’enregistraments i l’escala de temps i hem renovat la pantalla Premium.

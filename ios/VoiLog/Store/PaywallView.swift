@@ -2,6 +2,44 @@ import SwiftUI
 import RevenueCat
 import Dependencies
 
+enum PremiumStyle {
+    static let ink = Color(red: 0.035, green: 0.095, blue: 0.09)
+    static let gold = Color(red: 0.91, green: 0.80, blue: 0.61)
+    static let background = LinearGradient(
+        colors: [Color(red: 0.10, green: 0.22, blue: 0.20), ink],
+        startPoint: .topLeading, endPoint: .bottomTrailing
+    )
+}
+
+struct PremiumWordmark: View {
+    let compact: Bool
+
+    var body: some View {
+        let size: CGFloat = compact ? 23 : 36
+        let style: Font.TextStyle = compact ? .title2 : .largeTitle
+        let name = String(localized: "Recorder", table: "Premium")
+        let recorder = Text(verbatim: name)
+            .font(.custom("HiraMinProN-W3", size: compact ? 18 : 28, relativeTo: style))
+        let premium = Text(verbatim: "Premium")
+            .font(.custom("Didot-Italic", size: size, relativeTo: style))
+        Text("\(recorder) \(premium)")
+            .foregroundStyle(PremiumStyle.gold)
+            .accessibilityLabel(Text(verbatim: "\(name) Premium"))
+    }
+}
+
+struct PremiumMark: View {
+    var body: some View {
+        Image(systemName: "waveform")
+            .font(.title2.weight(.light))
+            .frame(width: 48, height: 48)
+            .overlay(Circle().stroke(lineWidth: 0.8))
+            .overlay(Circle().inset(by: 4).stroke(lineWidth: 0.4))
+            .foregroundStyle(PremiumStyle.gold)
+            .accessibilityHidden(true)
+    }
+}
+
 struct PaywallView: View {
     @State private var productName: String = ""
     @State private var productPrice: String = ""
@@ -22,7 +60,6 @@ struct PaywallView: View {
     private var selectedTrial: IntroTrial? { isAnnualSelected ? annualTrial : monthlyTrial }
     private var selectedPrice: String { isAnnualSelected ? annualPrice : productPrice }
 
-    @Environment(\.colorScheme) var colorScheme
     @Environment(\.presentationMode) var presentationMode
     @Dependency(\.firebaseAnalytics) var analytics
 
@@ -45,191 +82,94 @@ struct PaywallView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                // ヘッダー部分をよりモダンなデザインに
-                ZStack {
-                    LinearGradient(
-                        gradient: Gradient(colors: [Color.blue.opacity(0.7), Color.purple.opacity(0.7)]),
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    )
-                    .frame(height: 200)
-                    .cornerRadius(12)
-                    .padding(.horizontal)
-
-                    VStack(alignment: .center, spacing: 12) {
-                        Text("Premium")
-                            .font(.system(size: 24, weight: .bold, design: .rounded))
-                            .foregroundColor(.white)
-
-                        Text(String(localized: "AI文字起こしを使いこなす", table: "Premium"))
-                            .font(.system(size: 32, weight: .bold, design: .rounded))
-                            .foregroundColor(.white)
-                            .multilineTextAlignment(.center)
-                            .lineLimit(2)
-                            .minimumScaleFactor(0.6)
-                            .padding(.bottom, 4)
-
-                        Text(headerPriceLine)
-                            .font(.system(size: 18, weight: .medium, design: .rounded))
-                            .foregroundColor(.white.opacity(0.9))
-                            .multilineTextAlignment(.center)
-                    }
-                    .padding(.vertical, 30)
-                    // 文字がグラデーションのカードからはみ出さないよう、カードの内側に収める
-                    .padding(.horizontal, 36)
-                }
-                .padding(.top, 20)
-
-                // プレミアム機能のヘッダー
-                HStack {
-                    Spacer()
-                    Image(systemName: "crown.fill")
-                        .resizable()
-                        .scaledToFit()
-                        .frame(width: 30, height: 30)
-                        .foregroundColor(.yellow)
-
-                    Text(String(localized: "プレミアム特典", table: "Premium"))
-                        .font(.system(size: 22, weight: .bold, design: .rounded))
-                        .foregroundColor(colorScheme == .dark ? .white : .black)
-
-                    Spacer()
-                }
-                .padding(.vertical, 20)
-
-                // プラン選択
-                HStack(spacing: 12) {
-                    // 年額の商品が取れないとき（ストア側で未承認など）は "-" のカードを出さず月額だけにする
-                    if isAnnualAvailable {
-                        planButton(
-                            title: String(localized: "年額", table: "Premium"),
-                            price: annualPrice.isEmpty ? "-" : annualPrice,
-                            unit: planUnit(String(localized: "/ 年", table: "Premium"), trial: annualTrial),
-                            badge: String(localized: "お得", table: "Premium"),
-                            isSelected: isAnnualSelected
-                        ) {
-                            isAnnualSelected = true
-                        }
-                        .disabled(isLoadingProducts || isProcessingPurchase || annualPrice.isEmpty)
-                    }
-                    planButton(
-                        title: String(localized: "月額", table: "Premium"),
-                        price: productPrice.isEmpty ? "-" : productPrice,
-                        unit: planUnit(String(localized: "/ 月", table: "Premium"), trial: monthlyTrial),
-                        badge: nil,
-                        isSelected: !isAnnualSelected
-                    ) {
-                        isAnnualSelected = false
-                    }
-                    .disabled(isLoadingProducts || isProcessingPurchase || productPrice.isEmpty)
-                }
-                .padding(.horizontal)
-                .padding(.bottom, 8)
-
-                // 機能リスト
-                VStack(spacing: 24) {
-                    // AI文字起こし機能
-                    featureRow(
-                        systemName: "sparkles",
-                        title: String(localized: "AI文字起こし無制限", table: "Premium"),
-                        description: String(localized: "高精度なAI文字起こしが無制限で使い放題！", table: "Premium"),
-                        systemImage: true
-                    )
-
-                    // 広告非表示機能
-                    featureRow(
-                        systemName: "rectangle.slash",
-                        title: String(localized: "広告なしの使用体験", table: "Premium"),
-                        description: String(localized: "全ての広告が非表示に！", table: "Premium"),
-                        systemImage: true
-                    )
-
-                    // iCloud同期機能
-                    featureRow(
-                        systemName: "icloud.and.arrow.up",
-                        title: String(localized: "iCloud同期機能", table: "Premium"),
-                        description: String(localized: "すべてのデータがiCloudで同期され、複数デバイスでの使用が可能に！", table: "Premium"),
-                        systemImage: true
-                    )
-
-                    // 音声編集機能
-                    featureRow(
-                        systemName: "waveform",
-                        title: String(localized: "音声編集機能", table: "Premium"),
-                        description: String(localized: "音声の分割編集ができ、使いやすく整理できます！", table: "Premium"),
-                        systemImage: true
-                    )
-
-                    // プレイリスト機能
-                    featureRow(
-                        systemName: "music.note.list",
-                        title: String(localized: "プレイリストを無制限に作成", table: "Premium"),
-                        description: String(localized: "通常3つまでのプレイリストを好きなだけ作成して、音声を整理できます！", table: "Premium"),
-                        systemImage: true
-                    )
-
-                    // アイコンカスタマイズ機能
-                    featureRow(
-                        systemName: "app.badge",
-                        title: String(localized: "アイコンカスタマイズ", table: "Premium"),
-                        description: String(localized: "13色のカラーバリエーションからお気に入りのアイコンに変更できます！", table: "Premium"),
-                        systemImage: true
-                    )
-
-                }
-                .padding(.horizontal)
-
-                Spacer().frame(minHeight: 30)
-
-                // 購入ボタン
-                Button(action: {
-                    Task {
-                        await purchaseProduct()
-                    }
-                }) {
-                    VStack(spacing: 4) {
-                        Text(PaywallCopy.ctaTitle(isAnnual: isAnnualSelected, trial: selectedTrial))
-                            .font(.system(size: 20, weight: .bold, design: .rounded))
-                            .foregroundColor(.white)
-                        Text(ctaSubtitle)
-                            .font(.system(size: 15, weight: .medium, design: .rounded))
-                            .foregroundColor(.white.opacity(0.9))
-                    }
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 16)
-                    .background(
-                        LinearGradient(
-                            gradient: Gradient(colors: [Color.blue, Color.purple.opacity(0.8)]),
-                            startPoint: .leading,
-                            endPoint: .trailing
-                        )
-                    )
-                    .cornerRadius(16)
-                    .shadow(color: Color.black.opacity(0.1), radius: 10, x: 0, y: 5)
-                }
-                .padding(.horizontal)
-                .padding(.top, 10)
-                .disabled(isLoadingProducts || isProcessingPurchase || selectedPrice.isEmpty)
-                .overlay {
-                    if isLoadingProducts || isProcessingPurchase {
-                        ProgressView()
+                VStack(spacing: 12) {
+                    PremiumMark()
+                    PremiumWordmark(compact: false)
+                    Text(String(localized: "AI文字起こし無制限", table: "Premium"))
+                        .font(.custom("HiraMinProN-W6", size: 18, relativeTo: .headline))
+                        .tracking(1.2)
+                    if !headerPriceLine.isEmpty {
+                        Text(headerPriceLine).font(.subheadline).foregroundStyle(.secondary)
                     }
                 }
+                .multilineTextAlignment(.center)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 28)
 
-                if !isLoadingProducts && !isProcessingPurchase && selectedPrice.isEmpty {
+                if isLoadingProducts {
+                    ProgressView().frame(maxWidth: .infinity)
+                } else if selectedPrice.isEmpty {
                     Button(String(localized: "再試行", table: "MeetingMinutes")) {
                         Task { await fetchProductInfo() }
                     }
-                    .padding(.top, 8)
-                }
+                    .frame(maxWidth: .infinity, minHeight: 48)
+                    .foregroundStyle(PremiumStyle.gold)
+                } else {
+                    // プラン選択
+                    VStack(spacing: 8) {
+                        // 年額の商品が取れないとき（ストア側で未承認など）は "-" のカードを出さず月額だけにする
+                        if isAnnualAvailable {
+                            planButton(
+                                title: String(localized: "年額", table: "Premium"),
+                                price: annualPrice.isEmpty ? "-" : annualPrice,
+                                unit: planUnit(String(localized: "/ 年", table: "Premium"), trial: annualTrial),
+                                isSelected: isAnnualSelected
+                            ) {
+                                isAnnualSelected = true
+                            }
+                            .disabled(isLoadingProducts || isProcessingPurchase || annualPrice.isEmpty)
+                        }
+                        planButton(
+                            title: String(localized: "月額", table: "Premium"),
+                            price: productPrice.isEmpty ? "-" : productPrice,
+                            unit: planUnit(String(localized: "/ 月", table: "Premium"), trial: monthlyTrial),
+                            isSelected: !isAnnualSelected
+                        ) {
+                            isAnnualSelected = false
+                        }
+                        .disabled(isLoadingProducts || isProcessingPurchase || productPrice.isEmpty)
+                    }
+                    .padding(.horizontal)
+                    .padding(.bottom, 8)
 
-                // サブスクリプション条件の説明（Guideline 3.1.2 対応）
-                Text(PaywallCopy.disclosure(price: selectedPrice, isAnnual: isAnnualSelected, trial: selectedTrial))
-                    .font(.system(size: 12, weight: .regular))
-                    .foregroundColor(.secondary)
-                    .multilineTextAlignment(.center)
-                    .padding(.horizontal, 24)
-                    .padding(.top, 8)
+                    // 購入ボタン
+                    Button(action: {
+                        Task {
+                            await purchaseProduct()
+                        }
+                    }) {
+                        VStack(spacing: 4) {
+                            Text(PaywallCopy.ctaTitle(isAnnual: isAnnualSelected, trial: selectedTrial))
+                                .font(.headline)
+                                .tracking(0.8)
+                                .foregroundStyle(PremiumStyle.ink)
+                            Text(ctaSubtitle)
+                                .font(.footnote)
+                                .foregroundStyle(PremiumStyle.ink)
+                        }
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 16)
+                        .background(PremiumStyle.gold, in: RoundedRectangle(cornerRadius: 12))
+                    }
+                    .padding(.horizontal)
+                    .padding(.top, 10)
+                    .disabled(isLoadingProducts || isProcessingPurchase || selectedPrice.isEmpty)
+                    .overlay {
+                        if isLoadingProducts || isProcessingPurchase {
+                            ProgressView()
+                        }
+                    }
+
+                    // サブスクリプション条件の説明（Guideline 3.1.2 対応）
+                    Text(PaywallCopy.disclosure(price: selectedPrice, isAnnual: isAnnualSelected, trial: selectedTrial))
+                        .font(.caption)
+                        .lineSpacing(3)
+                        .foregroundColor(.secondary)
+                        .multilineTextAlignment(.center)
+                        .padding(.horizontal, 24)
+                        .padding(.top, 8)
+
+                }
 
                 // リストアボタン
                 Button(String(localized: "リストア購入", table: "Premium")) {
@@ -237,30 +177,80 @@ struct PaywallView: View {
                         await restorePurchases()
                     }
                 }
-                .font(.system(size: 18, weight: .medium, design: .rounded))
+                .font(.subheadline)
                 .padding(.vertical, 14)
                 .frame(maxWidth: .infinity)
-                .background(Color.gray.opacity(0.2))
-                .foregroundColor(colorScheme == .dark ? .white : .black)
-                .cornerRadius(16)
-                .overlay(
-                    RoundedRectangle(cornerRadius: 16)
-                        .stroke(colorScheme == .dark ? Color.white.opacity(0.2) : Color.gray.opacity(0.3), lineWidth: 1)
-                )
+                .foregroundStyle(.secondary)
                 .padding(.horizontal)
                 .padding(.top, 12)
                 .disabled(isProcessingPurchase)
+
+                Text(String(localized: "プレミアム特典", table: "Premium"))
+                    .font(.custom("HiraMinProN-W6", size: 20, relativeTo: .title3))
+                    .tracking(1.2)
+                    .foregroundStyle(PremiumStyle.gold)
+                    .padding(.horizontal)
+                    .padding(.vertical, 16)
+
+                // 機能リスト
+                VStack(spacing: 14) {
+                    // AI文字起こし機能
+                    featureRow(
+                        systemName: "sparkles",
+                        title: String(localized: "AI文字起こし無制限", table: "Premium"),
+                        description: String(localized: "高精度なAI文字起こしが無制限で使い放題！", table: "Premium")
+                    )
+
+                    // 広告非表示機能
+                    featureRow(
+                        systemName: "rectangle.slash",
+                        title: String(localized: "広告なしの使用体験", table: "Premium"),
+                        description: String(localized: "全ての広告が非表示に！", table: "Premium")
+                    )
+
+                    // iCloud同期機能
+                    featureRow(
+                        systemName: "icloud.and.arrow.up",
+                        title: String(localized: "iCloud同期機能", table: "Premium"),
+                        description: String(localized: "すべてのデータがiCloudで同期され、複数デバイスでの使用が可能に！", table: "Premium")
+                    )
+
+                    // 音声編集機能
+                    featureRow(
+                        systemName: "waveform",
+                        title: String(localized: "音声編集機能", table: "Premium"),
+                        description: String(localized: "音声の分割編集ができ、使いやすく整理できます！", table: "Premium")
+                    )
+
+                    // プレイリスト機能
+                    featureRow(
+                        systemName: "music.note.list",
+                        title: String(localized: "プレイリストを無制限に作成", table: "Premium"),
+                        description: String(localized: "通常3つまでのプレイリストを好きなだけ作成して、音声を整理できます！", table: "Premium")
+                    )
+
+                    // アイコンカスタマイズ機能
+                    featureRow(
+                        systemName: "app.badge",
+                        title: String(localized: "アイコンカスタマイズ", table: "Premium"),
+                        description: String(localized: "13色のカラーバリエーションからお気に入りのアイコンに変更できます！", table: "Premium")
+                    )
+
+                }
+                .padding(.horizontal)
+
+                Spacer().frame(minHeight: 30)
 
                 // フッター
                 VStack(alignment: .center) {
                     HStack(alignment: .center, spacing: 20) {
                         Spacer()
                         Link(String(localized: "利用規約", table: "Premium"), destination: URL(string: "https://voilog.web.app/terms_of_service.html")!)
-                            .font(.system(size: 14, weight: .regular, design: .rounded))
-                            .foregroundColor(.blue)
+                            .font(.footnote)
+                            .foregroundStyle(PremiumStyle.gold)
                         Link(String(localized: "プライバシーポリシー", table: "Premium"), destination: URL(string: "https://voilog.web.app/privacy_policy.html")!)
-                            .font(.system(size: 14, weight: .regular, design: .rounded))
-                            .foregroundColor(.blue)
+                            .font(.footnote)
+                            .foregroundStyle(PremiumStyle.gold)
                         Spacer()
                     }
                 }
@@ -288,6 +278,10 @@ struct PaywallView: View {
                 ])
             }
         }
+        .background(PremiumStyle.background.ignoresSafeArea())
+        .environment(\.colorScheme, .dark)
+        .toolbarColorScheme(.dark, for: .navigationBar)
+        .toolbar(.hidden, for: .tabBar)
         .alert(isPresented: $showAlert) {
             Alert(title: Text(""), message: Text(alertMessage), dismissButton: .default(Text("OK")))
         }
@@ -504,84 +498,41 @@ struct PaywallView: View {
     }
 
     // プラン選択ボタン
-    @ViewBuilder
-    private func planButton(title: String, price: String, unit: String, badge: String?, isSelected: Bool, action: @escaping () -> Void) -> some View {
+    private func planButton(title: String, price: String, unit: String, isSelected: Bool, action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            VStack(spacing: 4) {
-                if let badge = badge {
-                    Text(badge)
-                        .font(.system(size: 11, weight: .bold))
-                        .foregroundColor(.white)
-                        .padding(.horizontal, 8)
-                        .padding(.vertical, 2)
-                        .background(Color.orange)
-                        .cornerRadius(8)
-                } else {
-                    Spacer().frame(height: 18)
+            HStack(spacing: 12) {
+                Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
+                    .foregroundStyle(isSelected ? PremiumStyle.gold : Color.secondary)
+                    .accessibilityHidden(true)
+                Text(title).font(.headline)
+                Spacer()
+                VStack(alignment: .trailing, spacing: 2) {
+                    Text(price).font(.custom("Baskerville-SemiBold", size: 24, relativeTo: .title3))
+                    Text(unit).font(.caption).foregroundStyle(.secondary)
                 }
-                Text(title)
-                    .font(.system(size: 14, weight: .semibold))
-                    .foregroundColor(isSelected ? .white : (colorScheme == .dark ? .white : .black))
-                Text(price)
-                    .font(.system(size: 18, weight: .bold))
-                    .foregroundColor(isSelected ? .white : (colorScheme == .dark ? .white : .black))
-                Text(unit)
-                    .font(.system(size: 12, weight: .regular))
-                    .multilineTextAlignment(.center)
-                    .foregroundColor(isSelected ? .white.opacity(0.8) : .secondary)
             }
-            .frame(maxWidth: .infinity)
-            .padding(.vertical, 12)
-            .background(isSelected
-                        ? LinearGradient(colors: [Color.blue, Color.purple.opacity(0.8)], startPoint: .leading, endPoint: .trailing)
-                        : LinearGradient(colors: [Color.gray.opacity(0.1), Color.gray.opacity(0.1)], startPoint: .leading, endPoint: .trailing))
-            .cornerRadius(12)
-            .overlay(
+            .padding()
+            .background(Color.white.opacity(isSelected ? 0.09 : 0.035), in: RoundedRectangle(cornerRadius: 12))
+            .overlay {
                 RoundedRectangle(cornerRadius: 12)
-                    .stroke(isSelected ? Color.clear : Color.gray.opacity(0.3), lineWidth: 1)
-            )
+                    .strokeBorder(isSelected ? PremiumStyle.gold : Color.secondary.opacity(0.25))
+            }
         }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(isSelected ? .isSelected : [])
     }
 
-    // 機能行の共通コンポーネント
-    @ViewBuilder
-    private func featureRow(image: Image? = nil, systemName: String? = nil, title: String, description: String, systemImage: Bool) -> some View {
-        HStack(spacing: 16) {
-            ZStack {
-                Circle()
-                    .fill(LinearGradient(
-                        gradient: Gradient(colors: [Color.blue.opacity(0.2), Color.purple.opacity(0.2)]),
-                        startPoint: .topLeading,
-                        endPoint: .bottomTrailing
-                    ))
-                    .frame(width: 56, height: 56)
-
-                if systemImage, let systemName = systemName {
-                    Image(systemName: systemName)
-                        .resizable().scaledToFit()
-                        .frame(width: 30, height: 30)
-                        .foregroundColor(Color.blue)
-                } else if let image = image {
-                    image
-                        .resizable().scaledToFit()
-                        .frame(width: 30, height: 30)
-                }
+    private func featureRow(systemName: String, title: String, description: String) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 14) {
+            Image(systemName: systemName)
+                .foregroundStyle(PremiumStyle.gold)
+                .frame(width: 24)
+            VStack(alignment: .leading, spacing: 4) {
+                Text(title).font(.headline)
+                Text(description).font(.subheadline).foregroundStyle(.secondary)
             }
-
-            VStack(alignment: .leading, spacing: 6) {
-                Text(title)
-                    .font(.system(size: 20, weight: .semibold, design: .rounded))
-                    .foregroundColor(colorScheme == .dark ? .white : .black)
-
-                Text(description)
-                    .font(.system(size: 16, weight: .regular, design: .rounded))
-                    .foregroundColor(.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
-            }
-
-            Spacer()
+            Spacer(minLength: 0)
         }
-        .padding(.vertical, 8)
     }
 }
 
