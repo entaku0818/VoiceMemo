@@ -75,3 +75,5 @@
 - 分離ソースの `go test ./...` PASS。初回sandboxではlocalhost bind制約で失敗、制限外再実行で成功。
 - 未確認: 安全な既存Firebase認証付き検証経路が見つからず、実APIダミー音声/分割経路/認識品質は未検証。ffmpeg/ffprobeのコンテナ内コマンド実行・実分割も未検証。ビルドと起動成功を文字起こし成功とは扱わない。
 - rollback: `gcloud run services update-traffic voilog-transcription --project voilog --region asia-northeast1 --to-revisions voilog-transcription-00027-sfs=100`。旧版の部分結果成功問題が戻る点に注意。現revisionのmemory/concurrency設定は次回deploy時に再評価。
+
+デプロイ追記のGit反映コミット: `b748895274012be9413178b10559c8d1ae7071f7`。最新origin/mainから隔離checkoutでREADMEだけを反映。後続コミットはこのSHAの記録のみ。
