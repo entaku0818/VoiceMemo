@@ -21,7 +21,7 @@ final class PaywallExperimentTests: XCTestCase {
         let name = UUID().uuidString
         let defaults = UserDefaults(suiteName: name)!
         defer { defaults.removePersistentDomain(forName: name) }
-        for language in ["en", "fr", nil] {
+        for language in ["fr", "zh", "zh-CN", "english", nil] {
             let excluded = PaywallExperiment.resolve(enabled: true, language: language, defaults: defaults)
             XCTAssertEqual(excluded, PaywallExperiment(variant: .a, mode: .excluded))
         }
@@ -35,11 +35,30 @@ final class PaywallExperimentTests: XCTestCase {
         XCTAssertEqual(fields["has_trial"] as? Bool, true)
     }
 
-    @MainActor
+    func testAllSupportedLanguagesKeepOneAssignment() {
+        let name = UUID().uuidString
+        let defaults = UserDefaults(suiteName: name)!
+        defer { defaults.removePersistentDomain(forName: name) }
+        for language in ["ja", "en", "en-GB", "zh-Hans", "zh-Hans-CN", "zh-Hant", "zh-Hant-TW"] {
+            let group = PaywallExperiment.resolve(enabled: true, language: language, defaults: defaults) { language == "ja" }
+            XCTAssertEqual(group, PaywallExperiment(variant: .b, mode: .live))
+            let stopped = PaywallExperiment.resolve(enabled: false, language: language, defaults: defaults)
+            XCTAssertEqual(stopped, PaywallExperiment(variant: .a, mode: .off))
+        }
+    }
+
     func testSavingsOnlyWhenComparable() {
-        XCTAssertEqual(ComparisonPaywall.saving(annual: "¥9,000", monthly: "￥1,000"), 25)
-        XCTAssertNil(ComparisonPaywall.saving(annual: "$9", monthly: "¥1,000"))
-        XCTAssertNil(ComparisonPaywall.saving(annual: "¥12,000", monthly: "¥1,000"))
-        XCTAssertNil(ComparisonPaywall.saving(annual: "", monthly: "¥0"))
+        func plan(_ amount: Decimal?, _ currency: String?) -> PaywallPlan {
+            PaywallPlan(name: "", price: "¥1,000", amount: amount, currency: currency)
+        }
+        XCTAssertEqual(plan(9000, "JPY").savings(over: plan(1000, "JPY")), 25)
+        XCTAssertEqual(plan(89.99, "USD").savings(over: plan(9.99, "USD")), 24)
+        XCTAssertEqual(plan(328, "CNY").savings(over: plan(38, "CNY")), 28)
+        XCTAssertEqual(plan(2690, "TWD").savings(over: plan(290, "TWD")), 22)
+        XCTAssertNil(plan(9000, "JPY").savings(over: plan(1000, "CNY")))
+        XCTAssertNil(plan(1, nil).savings(over: plan(1, nil)))
+        XCTAssertNil(plan(nil, "USD").savings(over: plan(1, "USD")))
+        XCTAssertNil(plan(12, "USD").savings(over: plan(1, "USD")))
+        XCTAssertNil(plan(1, "USD").savings(over: plan(0, "USD")))
     }
 }

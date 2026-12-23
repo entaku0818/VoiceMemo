@@ -14,6 +14,8 @@ class MockPurchaseManager: PurchaseManagerProtocol {
     var shouldThrowError: Bool
     var introTrial: IntroTrial?
     var premiumStatus: Bool?
+    var annualDisplayPrice = "¥9,000"
+    var previewAmounts: (monthly: Decimal, annual: Decimal, currency: String)?
 
     init(productName: String = "Premium Plan",
          productPrice: String = "¥1200",
@@ -37,18 +39,20 @@ class MockPurchaseManager: PurchaseManagerProtocol {
         shouldThrowError ? nil : introTrial
     }
 
-    func fetchProPlan() async throws -> (name: String, price: String) {
+    func fetchProPlan() async throws -> PaywallPlan {
         if shouldThrowError {
             throw PurchaseError.productNotFound
         }
-        return (name: productName, price: productPrice)
+        return PaywallPlan(name: productName, price: productPrice,
+                           amount: previewAmounts?.monthly, currency: previewAmounts?.currency)
     }
 
-    func fetchAnnualPlan() async throws -> (name: String, price: String) {
+    func fetchAnnualPlan() async throws -> PaywallPlan {
         if shouldThrowError {
             throw PurchaseError.productNotFound
         }
-        return (name: productName, price: "¥9,000")
+        return PaywallPlan(name: productName, price: annualDisplayPrice,
+                           amount: previewAmounts?.annual, currency: previewAmounts?.currency)
     }
 
     func purchasePro() async throws {
@@ -99,3 +103,29 @@ extension MockPurchaseManager {
         case noEntitlements
     }
 }
+
+#if DEBUG
+extension MockPurchaseManager {
+    static func comparisonPreview() -> MockPurchaseManager {
+        let mock = MockPurchaseManager(productPrice: "¥1,000")
+        if ProcessInfo.processInfo.arguments.contains("--no-trial") { mock.introTrial = nil }
+        switch Bundle.main.preferredLocalizations.first {
+        case "en":
+            mock.productPrice = "$9.99"
+            mock.annualDisplayPrice = "$89.99"
+            mock.previewAmounts = (9.99, 89.99, "USD")
+        case "zh-Hans":
+            mock.productPrice = "¥38.00"
+            mock.annualDisplayPrice = "¥328.00"
+            mock.previewAmounts = (38, 328, "CNY")
+        case "zh-Hant":
+            mock.productPrice = "NT$290"
+            mock.annualDisplayPrice = "NT$2,690"
+            mock.previewAmounts = (290, 2690, "TWD")
+        default:
+            mock.previewAmounts = (1000, 9000, "JPY")
+        }
+        return mock
+    }
+}
+#endif

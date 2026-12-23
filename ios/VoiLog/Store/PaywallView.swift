@@ -41,9 +41,10 @@ struct PremiumMark: View {
 }
 
 struct PaywallView: View {
-    @State private var productName: String = ""
-    @State private var productPrice: String = ""
-    @State private var annualPrice: String = ""
+    @State private var monthlyPlan: PaywallPlan?
+    @State private var annualPlan: PaywallPlan?
+    private var productPrice: String { monthlyPlan?.price ?? "" }
+    private var annualPrice: String { annualPlan?.price ?? "" }
     @State private var isAnnualSelected = true
     /// 年額プランの商品を取得できたか。取得に失敗したら年額のカードを隠し、月額を選択状態にする
     @State private var isAnnualAvailable = true
@@ -277,6 +278,7 @@ struct PaywallView: View {
                 ComparisonPaywall(
                     annual: $isAnnualSelected, annualAvailable: isAnnualAvailable,
                     annualPrice: annualPrice, monthlyPrice: productPrice, trial: selectedTrial,
+                    saving: annualPlan?.savings(over: monthlyPlan),
                     loading: isLoadingProducts, processing: isProcessingPurchase,
                     buy: { Task { await purchaseProduct() } },
                     restore: { Task { await restorePurchases() } }
@@ -378,27 +380,26 @@ struct PaywallView: View {
             annualTrial = fetchedAnnualTrial
         }
         do {
-            let (name, price) = try await monthly
+            let plan = try await monthly
             await MainActor.run {
-                productName = name
-                productPrice = price
+                monthlyPlan = plan
             }
         } catch {
             logProductLoadFailure(error, plan: "pro")
             await MainActor.run {
-                productPrice = ""
+                monthlyPlan = nil
             }
         }
         do {
-            let (_, price) = try await annual
+            let plan = try await annual
             await MainActor.run {
-                annualPrice = price
+                annualPlan = plan
                 isAnnualAvailable = true
             }
         } catch {
             logProductLoadFailure(error, plan: "annual")
             await MainActor.run {
-                annualPrice = ""
+                annualPlan = nil
                 isAnnualAvailable = false
                 isAnnualSelected = false
                 if productPrice.isEmpty {

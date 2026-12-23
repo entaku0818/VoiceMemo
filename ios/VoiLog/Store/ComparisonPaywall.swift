@@ -6,6 +6,7 @@ struct ComparisonPaywall: View {
     let annualPrice: String
     let monthlyPrice: String
     let trial: IntroTrial?
+    let saving: Int?
     let loading: Bool
     let processing: Bool
     let buy: () -> Void
@@ -34,11 +35,11 @@ struct ComparisonPaywall: View {
                     .foregroundStyle(gradient)
                     .padding(.top, 6)
                     HStack(spacing: 5) {
-                        Text(verbatim: "レコーダー").font(.system(size: 21, weight: .heavy))
+                        Text(String(localized: "Recorder", table: "Comparison")).font(.system(size: 21, weight: .heavy))
                         Text(verbatim: "Premium").font(.system(size: 24, weight: .heavy)).foregroundStyle(purple)
                     }
                     .padding(.top, 5)
-                    Text(verbatim: "無料版と、どう違う？")
+                    Text(String(localized: "Free vs. Premium", table: "Comparison"))
                         .font(.system(size: 35, weight: .heavy))
                         .lineLimit(1).minimumScaleFactor(0.75)
                         .padding(.vertical, 33 * scale)
@@ -65,17 +66,18 @@ struct ComparisonPaywall: View {
                     Text(PaywallCopy.disclosure(price: price, isAnnual: annual, trial: trial))
                         .font(.footnote.weight(.medium)).multilineTextAlignment(.center)
                         .padding(.horizontal, 8).padding(.top, 14)
-                    HStack(spacing: 22) {
-                        Button(action: restore) { Text(verbatim: "購入を復元").underline() }
+                    HStack(spacing: 16) {
+                        Button(action: restore) { Text(String(localized: "Restore purchases", table: "Comparison")).underline() }
                             .disabled(processing)
                         Link(destination: URL(string: "https://voilog.web.app/terms_of_service.html")!) {
-                            Text(verbatim: "利用規約").underline()
+                            Text(String(localized: "Terms", table: "Comparison")).underline()
                         }
                         Link(destination: URL(string: "https://voilog.web.app/privacy_policy.html")!) {
-                            Text(verbatim: "プライバシー").underline()
+                            Text(String(localized: "Privacy", table: "Comparison")).underline()
                         }
                     }
-                    .font(.subheadline).foregroundStyle(.secondary).tint(Color.secondary)
+                    .font(.subheadline).lineLimit(1).minimumScaleFactor(0.75)
+                    .foregroundStyle(.secondary).tint(Color.secondary)
                     .frame(minHeight: 44).padding(.top, 5)
                 }
                 .padding(.horizontal, 10)
@@ -87,11 +89,18 @@ struct ComparisonPaywall: View {
 
     private func table(_ scale: CGFloat) -> some View {
         VStack(spacing: 0) {
-            row("", "機能", "無料", "Premium", scale)
-            row("mic", "録音", "✓", "✓", scale)
-            row("text.bubble", "AI文字起こし", "広告視聴で\(UserDefaultsClient.freeAdBasedTranscriptionLimit)回", "無制限", scale)
-            row("play.rectangle", "広告", "あり", "なし", scale)
-            row("waveform", "音声編集", "—", "✓", scale)
+            row("", String(localized: "Feature", table: "Comparison"),
+                String(localized: "Free", table: "Comparison"), "Premium", scale)
+            row("mic", String(localized: "Recording", table: "Comparison"), "✓", "✓", scale)
+            row("text.bubble",
+                String(localized: "AI transcription", table: "Comparison"),
+                String(localized: "\(UserDefaultsClient.freeAdBasedTranscriptionLimit) uses with ads", table: "Comparison"),
+                String(localized: "Unlimited", table: "Comparison"), scale)
+            row("play.rectangle",
+                String(localized: "Ads", table: "Comparison"),
+                String(localized: "Yes", table: "Comparison"),
+                String(localized: "No", table: "Comparison"), scale)
+            row("waveform", String(localized: "Audio editing", table: "Comparison"), "—", "✓", scale)
         }
         .clipShape(RoundedRectangle(cornerRadius: 11))
         .overlay(RoundedRectangle(cornerRadius: 11).stroke(rule))
@@ -102,12 +111,12 @@ struct ComparisonPaywall: View {
             HStack(spacing: 0) {
                 HStack(spacing: 7) {
                     if !icon.isEmpty { Image(systemName: icon).font(.title3).frame(width: 23) }
-                    Text(verbatim: title).fontWeight(.bold)
+                    Text(verbatim: title).fontWeight(.bold).lineLimit(2)
                 }
                 .padding(.horizontal, 8)
                 .frame(width: geometry.size.width * 0.38, alignment: .leading)
                 Divider()
-                Text(verbatim: free).fontWeight(icon.isEmpty ? .bold : .regular)
+                Text(verbatim: free).lineLimit(2).multilineTextAlignment(.center).fontWeight(icon.isEmpty ? .bold : .regular)
                     .padding(.horizontal, 5).frame(maxWidth: .infinity)
                 Divider()
                 Text(verbatim: paid).bold().foregroundStyle(purple)
@@ -130,13 +139,16 @@ struct ComparisonPaywall: View {
                 HStack(spacing: 12) {
                     Image(systemName: selected ? "checkmark.circle.fill" : "circle")
                         .foregroundStyle(selected ? blue : .gray).font(.system(size: 25))
-                    Text(verbatim: yearly ? "年額" : "月額").font(.title3.bold())
+                    Text(yearly ? String(localized: "Annual", table: "Comparison")
+                         : String(localized: "Monthly", table: "Comparison"))
+                        .font(.title3.bold()).lineLimit(1).minimumScaleFactor(0.75)
                     Spacer(minLength: 0)
                 }
-                Text(verbatim: amount.isEmpty ? "—" : amount + (yearly ? " / 年" : " / 月"))
+                let unit = yearly ? String(localized: "/ 年", table: "Premium") : String(localized: "/ 月", table: "Premium")
+                Text(verbatim: amount.isEmpty ? "—" : amount + " " + unit)
                     .font(.title3).lineLimit(1).minimumScaleFactor(0.65)
-                if yearly, let saving = Self.saving(annual: annualPrice, monthly: monthlyPrice) {
-                    Text(verbatim: "\(saving)%お得").font(.subheadline.bold()).foregroundStyle(purple)
+                if yearly, let saving {
+                    Text(String(localized: "Save \(saving)%", table: "Comparison")).font(.subheadline.bold()).foregroundStyle(purple)
                         .padding(.horizontal, 16).padding(.vertical, 3)
                         .background(purple.opacity(0.1), in: Capsule())
                 }
@@ -149,17 +161,5 @@ struct ComparisonPaywall: View {
         .buttonStyle(.plain)
         .disabled(loading || processing || amount.isEmpty)
         .accessibilityAddTraits(selected ? .isSelected : [])
-    }
-
-    static func saving(annual: String, monthly: String) -> Int? {
-        func yen(_ value: String) -> Int? {
-            guard value.range(of: #"^[¥￥]([0-9]{1,3}(,[0-9]{3})+|[0-9]+)$"#, options: .regularExpression) != nil,
-                  let amount = Int(value.dropFirst().replacingOccurrences(of: ",", with: "")),
-                  (1...100_000_000).contains(amount) else { return nil }
-            return amount
-        }
-        guard let year = yen(annual), let month = yen(monthly) else { return nil }
-        let saving = (month * 12 - year) * 100 / (month * 12)
-        return saving > 0 ? saving : nil
     }
 }

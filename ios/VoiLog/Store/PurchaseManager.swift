@@ -4,8 +4,8 @@ import os.log
 import Dependencies
 
 protocol PurchaseManagerProtocol {
-    func fetchProPlan() async throws -> (name: String, price: String)
-    func fetchAnnualPlan() async throws -> (name: String, price: String)
+    func fetchProPlan() async throws -> PaywallPlan
+    func fetchAnnualPlan() async throws -> PaywallPlan
     func purchasePro() async throws
     func purchaseAnnual() async throws
     func restorePurchases() async throws
@@ -102,7 +102,7 @@ class PurchaseManager: PurchaseManagerProtocol {
         return "unknown"
     }
 
-    func fetchProPlan() async throws -> (name: String, price: String) {
+    func fetchProPlan() async throws -> PaywallPlan {
         os_log("=== Fetch Pro Plan Start ===", log: logger, type: .debug)
         let offerings = try await Purchases.shared.offerings()
 
@@ -125,18 +125,24 @@ class PurchaseManager: PurchaseManagerProtocol {
         os_log("Found pro package: %{public}@", log: logger, type: .debug, package.identifier)
         os_log("=== Fetch Pro Plan End ===", log: logger, type: .debug)
 
-        return (name: package.storeProduct.localizedTitle,
-                price: package.localizedPriceString)
+        let product = package.storeProduct
+        let period = product.subscriptionPeriod
+        return PaywallPlan(name: product.localizedTitle, price: package.localizedPriceString,
+                           amount: period?.unit == .month && period?.value == 1 ? product.price : nil,
+                           currency: product.currencyCode)
     }
 
-    func fetchAnnualPlan() async throws -> (name: String, price: String) {
+    func fetchAnnualPlan() async throws -> PaywallPlan {
         let offerings = try await Purchases.shared.offerings()
         guard let offering = offerings.current,
               let package = offering.availablePackages.first(where: { $0.identifier == Package.annual }) else {
             throw PurchaseError.productNotFound
         }
-        return (name: package.storeProduct.localizedTitle,
-                price: package.localizedPriceString)
+        let product = package.storeProduct
+        let period = product.subscriptionPeriod
+        return PaywallPlan(name: product.localizedTitle, price: package.localizedPriceString,
+                           amount: period?.unit == .year && period?.value == 1 ? product.price : nil,
+                           currency: product.currencyCode)
     }
 
     func fetchIntroTrial(isAnnual: Bool) async -> IntroTrial? {

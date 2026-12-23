@@ -22,7 +22,9 @@ struct PaywallExperiment: Equatable {
     static func resolve(enabled: Bool, language: String?, defaults: UserDefaults,
                         draw: () -> Bool = { Bool.random() }) -> Self {
         guard enabled else { return Self(variant: .a, mode: .off) }
-        guard language?.split(separator: "-").first == "ja" else {
+        guard let language, ["ja", "en", "zh-Hans", "zh-Hant"].contains(where: {
+            language == $0 || language.hasPrefix($0 + "-")
+        }) else {
             return Self(variant: .a, mode: .excluded)
         }
         let variant = defaults.string(forKey: key).flatMap(Variant.init(rawValue:)) ?? (draw() ? .b : .a)
@@ -32,6 +34,7 @@ struct PaywallExperiment: Equatable {
 
     func parameters(_ fields: [String: Any], source: String) -> [String: Any] {
         fields.merging(["experiment_id": Self.key, "variant": variant.rawValue,
-                        "experiment_mode": mode.rawValue, "source": source]) { _, new in new }
+                        "experiment_mode": mode.rawValue, "source": source,
+                        "paywall_language": Bundle.main.preferredLocalizations.first ?? "unknown"]) { _, new in new }
     }
 }
