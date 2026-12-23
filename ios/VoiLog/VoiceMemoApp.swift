@@ -169,7 +169,13 @@ struct VoiceMemoApp: App {
 
     @ViewBuilder private var growthReviewUITestView: some View {
         #if DEBUG
-        GrowthReviewUITestFixture.makeView()
+        if ProcessInfo.processInfo.arguments.contains("--paywall-preview") {
+            PaywallView(purchaseManager: MockPurchaseManager(productPrice: "¥1,000"),
+                        showsCloseButton: true, source: "preview")
+                .allowsHitTesting(false)
+        } else {
+            GrowthReviewUITestFixture.makeView()
+        }
         #endif
     }
 

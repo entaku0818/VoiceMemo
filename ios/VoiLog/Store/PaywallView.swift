@@ -79,7 +79,16 @@ struct PaywallView: View {
         self.source = source.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? "unknown" : source
     }
 
-    var body: some View {
+    @State private var experiment = PaywallExperiment.current()
+
+    private func track(_ name: String, _ parameters: [String: Any]) {
+        #if DEBUG
+        if GrowthReviewUITestFixture.isEnabled { return }
+        #endif
+        analytics.logEvent(name, experiment.parameters(parameters, source: source))
+    }
+
+    private var original: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
                 VStack(spacing: 12) {
@@ -258,29 +267,50 @@ struct PaywallView: View {
 
                 Spacer()
             }
-            .onAppear {
-                // PaywallViewが表示されたことをAnalyticsに記録
-                analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallViewed, [
-                    "timestamp": Date().timeIntervalSince1970,
-                    "source": source
-                ])
+        }
+    }
 
-                Task {
-                    await fetchProductInfo()
-                }
-            }
-            .onDisappear {
-                // 購入完了によるdismissはdismissedとして記録しない
-                guard !purchaseCompleted else { return }
-                analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallDismissed, [
-                    "source": source,
-                    "timestamp": Date().timeIntervalSince1970
-                ])
+    var body: some View {
+        let comparison = experiment.variant == .b
+        Group {
+            if comparison {
+                ComparisonPaywall(
+                    annual: $isAnnualSelected, annualAvailable: isAnnualAvailable,
+                    annualPrice: annualPrice, monthlyPrice: productPrice, trial: selectedTrial,
+                    loading: isLoadingProducts, processing: isProcessingPurchase,
+                    buy: { Task { await purchaseProduct() } },
+                    restore: { Task { await restorePurchases() } }
+                )
+            } else {
+                original
             }
         }
-        .background(PremiumStyle.background.ignoresSafeArea())
-        .environment(\.colorScheme, .dark)
-        .toolbarColorScheme(.dark, for: .navigationBar)
+        .onAppear {
+            if experiment.mode == .live, Purchases.isConfigured {
+                Purchases.shared.attribution.setAttributes([PaywallExperiment.key: experiment.variant.rawValue])
+            }
+            track(FirebaseAnalyticsClient.PaywallEvent.paywallViewed, [
+                "timestamp": Date().timeIntervalSince1970,
+                "source": source
+            ])
+
+            Task {
+                await fetchProductInfo()
+            }
+        }
+        .onDisappear {
+            // 購入完了によるdismissはdismissedとして記録しない
+            guard !purchaseCompleted else { return }
+            track(FirebaseAnalyticsClient.PaywallEvent.paywallDismissed, [
+                "source": source,
+                "timestamp": Date().timeIntervalSince1970
+            ])
+        }
+        .background {
+            if comparison { Color.white.ignoresSafeArea() } else { PremiumStyle.background.ignoresSafeArea() }
+        }
+        .environment(\.colorScheme, comparison ? .light : .dark)
+        .toolbarColorScheme(comparison ? .light : .dark, for: .navigationBar)
         .toolbar(.hidden, for: .tabBar)
         .alert(isPresented: $showAlert) {
             Alert(title: Text(""), message: Text(alertMessage), dismissButton: .default(Text("OK")))
@@ -332,7 +362,7 @@ struct PaywallView: View {
         isLoadingProducts = true
         defer {
             isLoadingProducts = false
-            analytics.logEvent("paywall_products_loaded", [
+            track("paywall_products_loaded", [
                 "source": source,
                 "monthly_available": !productPrice.isEmpty,
                 "annual_available": !annualPrice.isEmpty
@@ -380,7 +410,7 @@ struct PaywallView: View {
     }
 
     private func logProductLoadFailure(_ error: Error, plan: String) {
-        analytics.logEvent("paywall_products_failed", [
+        track("paywall_products_failed", [
             "source": source,
             "product_name": plan,
             "error_code": PurchaseManager.analyticsErrorCode(error)
@@ -399,7 +429,7 @@ struct PaywallView: View {
         let price = isAnnualSelected ? annualPrice : productPrice
 
         await MainActor.run {
-            analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseAttempted, [
+            track(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseAttempted, [
                 "product_name": name,
                 "product_price": price,
                 "has_trial": hasTrial,
@@ -416,7 +446,7 @@ struct PaywallView: View {
             }
 
             await MainActor.run {
-                analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseCompleted, [
+                track(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseCompleted, [
                     "product_name": name,
                     "product_price": price,
                     "has_trial": hasTrial,
@@ -432,7 +462,7 @@ struct PaywallView: View {
             let isCancelled = PurchaseManager.isCancellation(error)
             await MainActor.run {
                 if isCancelled {
-                    analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseCancelled, [
+                    track(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseCancelled, [
                         "product_name": name,
                         "product_price": price,
                         "has_trial": hasTrial,
@@ -440,7 +470,7 @@ struct PaywallView: View {
                         "timestamp": Date().timeIntervalSince1970
                     ])
                 } else {
-                    analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseFailed, [
+                    track(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseFailed, [
                         "product_name": name,
                         "product_price": price,
                         "has_trial": hasTrial,
@@ -462,7 +492,7 @@ struct PaywallView: View {
         isProcessingPurchase = true
         defer { isProcessingPurchase = false }
         await MainActor.run {
-            analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallRestoreAttempted, [
+            track(FirebaseAnalyticsClient.PaywallEvent.paywallRestoreAttempted, [
                 "source": source,
                 "product_name": "unknown",
                 "timestamp": Date().timeIntervalSince1970
@@ -473,7 +503,7 @@ struct PaywallView: View {
             try await purchaseManager.restorePurchases()
 
             await MainActor.run {
-                analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallRestoreCompleted, [
+                track(FirebaseAnalyticsClient.PaywallEvent.paywallRestoreCompleted, [
                     "source": source,
                     "product_name": "unknown",
                     "timestamp": Date().timeIntervalSince1970
@@ -485,7 +515,7 @@ struct PaywallView: View {
             }
         } catch {
             await MainActor.run {
-                analytics.logEvent(FirebaseAnalyticsClient.PaywallEvent.paywallRestoreFailed, [
+                track(FirebaseAnalyticsClient.PaywallEvent.paywallRestoreFailed, [
                     "source": source,
                     "product_name": "unknown",
                     "error_code": PurchaseManager.analyticsErrorCode(error),
