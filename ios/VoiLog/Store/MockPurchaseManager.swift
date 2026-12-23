@@ -39,6 +39,18 @@ class MockPurchaseManager: PurchaseManagerProtocol {
         shouldThrowError ? nil : introTrial
     }
 
+    var currentOffering: String? = PaywallExperiment.baseline
+
+    func paywallCatalog(language: String) async throws -> PaywallCatalog {
+        let experiment = PaywallExperiment.resolve(current: currentOffering, language: language,
+                                                   validPair: true, override: PaywallExperiment.forced)
+        let month = PaywallCatalog.Item(plan: try await fetchProPlan(), trial: introTrial,
+                                        packageID: "$rc_monthly", productID: "pro", purchase: purchasePro)
+        let year = PaywallCatalog.Item(plan: try await fetchAnnualPlan(), trial: introTrial,
+                                       packageID: "$rc_annual", productID: "annual", purchase: purchaseAnnual)
+        return PaywallCatalog(experiment: experiment, monthly: month, annual: year)
+    }
+
     func fetchProPlan() async throws -> PaywallPlan {
         if shouldThrowError {
             throw PurchaseError.productNotFound

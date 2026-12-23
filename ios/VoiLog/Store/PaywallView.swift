@@ -1,5 +1,4 @@
 import SwiftUI
-import RevenueCat
 import Dependencies
 
 enum PremiumStyle {
@@ -41,22 +40,22 @@ struct PremiumMark: View {
 }
 
 struct PaywallView: View {
-    @State private var monthlyPlan: PaywallPlan?
-    @State private var annualPlan: PaywallPlan?
+    @State private var catalog: PaywallCatalog?
+    private var monthlyPlan: PaywallPlan? { catalog?.monthly?.plan }
+    private var annualPlan: PaywallPlan? { catalog?.annual?.plan }
     private var productPrice: String { monthlyPlan?.price ?? "" }
     private var annualPrice: String { annualPlan?.price ?? "" }
     @State private var isAnnualSelected = true
     /// 年額プランの商品を取得できたか。取得に失敗したら年額のカードを隠し、月額を選択状態にする
-    @State private var isAnnualAvailable = true
+    private var isAnnualAvailable: Bool { annualPlan != nil }
     @State private var showAlert = false
     @State private var alertMessage: String = ""
-    @State private var offering: Offering?
     @State private var purchaseCompleted = false
-    @State private var isLoadingProducts = true
+    private var isLoadingProducts: Bool { catalog == nil }
     @State private var isProcessingPurchase = false
     /// StoreKit の introductory offer と適格判定から決めた無料トライアル（issue #232）
-    @State private var monthlyTrial: IntroTrial?
-    @State private var annualTrial: IntroTrial?
+    private var monthlyTrial: IntroTrial? { catalog?.monthly?.trial }
+    private var annualTrial: IntroTrial? { catalog?.annual?.trial }
 
     private var selectedTrial: IntroTrial? { isAnnualSelected ? annualTrial : monthlyTrial }
     private var selectedPrice: String { isAnnualSelected ? annualPrice : productPrice }
@@ -80,13 +79,17 @@ struct PaywallView: View {
         self.source = source.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? "unknown" : source
     }
 
-    @State private var experiment = PaywallExperiment.current()
-
     private func track(_ name: String, _ parameters: [String: Any]) {
         #if DEBUG
         if GrowthReviewUITestFixture.isEnabled { return }
         #endif
-        analytics.logEvent(name, experiment.parameters(parameters, source: source))
+        guard let catalog else { return }
+        var fields = catalog.experiment.parameters(parameters, source: source)
+        if let selected = catalog.selected(annual: isAnnualSelected) {
+            fields["package_id"] = selected.packageID
+            fields["store_product_id"] = selected.productID
+        }
+        analytics.logEvent(name, fields)
     }
 
     private var original: some View {
@@ -272,9 +275,11 @@ struct PaywallView: View {
     }
 
     var body: some View {
-        let comparison = experiment.variant == .b
-        Group {
-            if comparison {
+        let comparison = catalog?.experiment.variant == .b
+        ZStack {
+            if catalog == nil {
+                ProgressView()
+            } else if comparison {
                 ComparisonPaywall(
                     annual: $isAnnualSelected, annualAvailable: isAnnualAvailable,
                     annualPrice: annualPrice, monthlyPrice: productPrice, trial: selectedTrial,
@@ -287,19 +292,7 @@ struct PaywallView: View {
                 original
             }
         }
-        .onAppear {
-            if experiment.mode == .live, Purchases.isConfigured {
-                Purchases.shared.attribution.setAttributes([PaywallExperiment.key: experiment.variant.rawValue])
-            }
-            track(FirebaseAnalyticsClient.PaywallEvent.paywallViewed, [
-                "timestamp": Date().timeIntervalSince1970,
-                "source": source
-            ])
-
-            Task {
-                await fetchProductInfo()
-            }
-        }
+        .task { await fetchProductInfo() }
         .onDisappear {
             // 購入完了によるdismissはdismissedとして記録しない
             guard !purchaseCompleted else { return }
@@ -360,54 +353,33 @@ struct PaywallView: View {
     // RevenueCat用の商品情報取得処理
     @MainActor
     func fetchProductInfo() async {
-        guard !isProcessingPurchase else { return }
-        isLoadingProducts = true
-        defer {
-            isLoadingProducts = false
-            track("paywall_products_loaded", [
-                "source": source,
-                "monthly_available": !productPrice.isEmpty,
-                "annual_available": !annualPrice.isEmpty
-            ])
-        }
-        async let monthlyTrialResult = purchaseManager.fetchIntroTrial(isAnnual: false)
-        async let annualTrialResult = purchaseManager.fetchIntroTrial(isAnnual: true)
-        async let monthly = purchaseManager.fetchProPlan()
-        async let annual = purchaseManager.fetchAnnualPlan()
-        let (fetchedMonthlyTrial, fetchedAnnualTrial) = await (monthlyTrialResult, annualTrialResult)
-        await MainActor.run {
-            monthlyTrial = fetchedMonthlyTrial
-            annualTrial = fetchedAnnualTrial
-        }
+        guard catalog == nil else { return }
+        let language = PaywallExperiment.normalized(Bundle.main.preferredLocalizations.first)
+        let snapshot: PaywallCatalog
+        let failure: Error
         do {
-            let plan = try await monthly
-            await MainActor.run {
-                monthlyPlan = plan
-            }
+            snapshot = try await purchaseManager.paywallCatalog(language: language)
+            failure = PurchaseManager.PurchaseError.productNotFound
         } catch {
-            logProductLoadFailure(error, plan: "pro")
-            await MainActor.run {
-                monthlyPlan = nil
-            }
+            let fallback = PaywallExperiment(variant: .a, mode: .fallback, offering: "unavailable", language: language)
+            snapshot = PaywallCatalog(experiment: fallback, monthly: nil, annual: nil)
+            failure = error
         }
-        do {
-            let plan = try await annual
-            await MainActor.run {
-                annualPlan = plan
-                isAnnualAvailable = true
-            }
-        } catch {
-            logProductLoadFailure(error, plan: "annual")
-            await MainActor.run {
-                annualPlan = nil
-                isAnnualAvailable = false
-                isAnnualSelected = false
-                if productPrice.isEmpty {
-                    showAlert = true
-                    alertMessage = String(localized: "製品情報の取得に失敗しました", table: "Premium")
-                }
-            }
+        guard !Task.isCancelled, catalog == nil else { return }
+        catalog = snapshot
+        isAnnualSelected = snapshot.annual != nil
+        track(FirebaseAnalyticsClient.PaywallEvent.paywallViewed, ["timestamp": Date().timeIntervalSince1970])
+        if snapshot.monthly == nil { logProductLoadFailure(failure, plan: "pro") }
+        if snapshot.annual == nil { logProductLoadFailure(failure, plan: "annual") }
+        guard snapshot.monthly != nil || snapshot.annual != nil else {
+            showAlert = true
+            alertMessage = String(localized: "製品情報の取得に失敗しました", table: "Premium")
+            return
         }
+        track("paywall_products_loaded", [
+            "monthly_available": snapshot.monthly != nil,
+            "annual_available": snapshot.annual != nil
+        ])
     }
 
     private func logProductLoadFailure(_ error: Error, plan: String) {
@@ -421,13 +393,13 @@ struct PaywallView: View {
     // RevenueCat用の購入処理
     @MainActor
     func purchaseProduct() async {
-        guard !isLoadingProducts, !isProcessingPurchase, !selectedPrice.isEmpty else { return }
+        guard !isProcessingPurchase, let item = catalog?.selected(annual: isAnnualSelected),
+              !item.plan.price.isEmpty else { return }
         isProcessingPurchase = true
         defer { isProcessingPurchase = false }
-        // 以前は常に月額の商品名（多くは空）を送っていて、年額/月額の比率が見えなかった（issue #232）
-        let name = isAnnualSelected ? "annual" : "pro"
-        let hasTrial = selectedTrial != nil
-        let price = isAnnualSelected ? annualPrice : productPrice
+        let name = item.productID
+        let hasTrial = item.trial != nil
+        let price = item.plan.price
 
         await MainActor.run {
             track(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseAttempted, [
@@ -440,11 +412,7 @@ struct PaywallView: View {
         }
 
         do {
-            if isAnnualSelected {
-                try await purchaseManager.purchaseAnnual()
-            } else {
-                try await purchaseManager.purchasePro()
-            }
+            try await item.purchase()
 
             await MainActor.run {
                 track(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseCompleted, [

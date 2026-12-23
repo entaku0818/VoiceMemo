@@ -4,10 +4,7 @@ import os.log
 import Dependencies
 
 protocol PurchaseManagerProtocol {
-    func fetchProPlan() async throws -> PaywallPlan
-    func fetchAnnualPlan() async throws -> PaywallPlan
-    func purchasePro() async throws
-    func purchaseAnnual() async throws
+    func paywallCatalog(language: String) async throws -> PaywallCatalog
     func restorePurchases() async throws
     func startOneTimePurchase() async throws
     /// 最新の権利を保存する。取得失敗時は保存済みの権利を変更せず nil を返す。
@@ -102,47 +99,60 @@ class PurchaseManager: PurchaseManagerProtocol {
         return "unknown"
     }
 
-    func fetchProPlan() async throws -> PaywallPlan {
-        os_log("=== Fetch Pro Plan Start ===", log: logger, type: .debug)
-        let offerings = try await Purchases.shared.offerings()
-
-        os_log("Current Offering ID: %{public}@", log: logger, type: .debug, offerings.current?.identifier ?? "nil")
-
-        if let current = offerings.current {
-            os_log("Packages in offering:", log: logger, type: .debug)
-            current.availablePackages.forEach { package in
-                os_log("- ID: %{public}@, Product: %{public}@", log: logger, type: .debug,
-                       package.identifier, package.storeProduct.productIdentifier)
+    func paywallCatalog(language: String) async throws -> PaywallCatalog {
+        let sdk = Purchases.shared
+        let offerings: Offerings
+        let current: Offering?
+        if PaywallExperiment.forced != nil {
+            offerings = try await sdk.offerings()
+            current = nil
+        } else {
+            sdk.attribution.setAttributes([PaywallExperiment.languageKey: language])
+            // On sync errors the cached catalog may still supply default, never assign a cached B.
+            if let synced = try? await sdk.syncAttributesAndOfferingsIfNeeded() {
+                offerings = synced
+                current = synced.current
+            } else {
+                offerings = try await sdk.offerings()
+                current = nil
             }
         }
 
-        guard let offering = offerings.current,
-              let package = offering.availablePackages.first(where: { $0.identifier == Package.pro }) else {
-            os_log("Pro package not found", log: logger, type: .error)
-            throw PurchaseError.productNotFound
-        }
-
-        os_log("Found pro package: %{public}@", log: logger, type: .debug, package.identifier)
-        os_log("=== Fetch Pro Plan End ===", log: logger, type: .debug)
-
-        let product = package.storeProduct
-        let period = product.subscriptionPeriod
-        return PaywallPlan(name: product.localizedTitle, price: package.localizedPriceString,
-                           amount: period?.unit == .month && period?.value == 1 ? product.price : nil,
-                           currency: product.currencyCode)
+        let monthly = verifiedPackage(current, annual: false)
+        let annual = verifiedPackage(current, annual: true)
+        let experiment = PaywallExperiment.resolve(
+            current: current?.identifier, language: language,
+            validPair: monthly != nil && annual != nil, override: PaywallExperiment.forced
+        )
+        let selected = experiment.mode == .live ? current : offerings.all[PaywallExperiment.baseline]
+        guard let selected, selected.identifier == experiment.offering else { throw PurchaseError.productNotFound }
+        async let month = item(verifiedPackage(selected, annual: false))
+        async let year = item(verifiedPackage(selected, annual: true))
+        return await PaywallCatalog(experiment: experiment, monthly: month, annual: year)
     }
 
-    func fetchAnnualPlan() async throws -> PaywallPlan {
-        let offerings = try await Purchases.shared.offerings()
-        guard let offering = offerings.current,
-              let package = offering.availablePackages.first(where: { $0.identifier == Package.annual }) else {
-            throw PurchaseError.productNotFound
-        }
+    private func verifiedPackage(_ offering: Offering?, annual: Bool) -> RevenueCat.Package? {
+        guard let offering,
+              let package = offering.availablePackages.first(where: {
+                  $0.identifier == (annual ? Package.annual : Package.pro)
+              }),
+              package.presentedOfferingContext.offeringIdentifier == offering.identifier,
+              package.storeProduct.productIdentifier == (annual ? "annual" : "pro"),
+              let period = package.storeProduct.subscriptionPeriod, period.value == 1,
+              period.unit == (annual ? .year : .month),
+              !package.localizedPriceString.isEmpty else { return nil }
+        return package
+    }
+
+    private func item(_ package: RevenueCat.Package?) async -> PaywallCatalog.Item? {
+        guard let package else { return nil }
         let product = package.storeProduct
-        let period = product.subscriptionPeriod
-        return PaywallPlan(name: product.localizedTitle, price: package.localizedPriceString,
-                           amount: period?.unit == .year && period?.value == 1 ? product.price : nil,
-                           currency: product.currencyCode)
+        let plan = PaywallPlan(name: product.localizedTitle, price: package.localizedPriceString,
+                               amount: product.price, currency: product.currencyCode)
+        return PaywallCatalog.Item(plan: plan, trial: await trial(for: product),
+                                   packageID: package.identifier, productID: product.productIdentifier) {
+            try await self.purchase(package)
+        }
     }
 
     func fetchIntroTrial(isAnnual: Bool) async -> IntroTrial? {
@@ -152,7 +162,10 @@ class PurchaseManager: PurchaseManagerProtocol {
               }) else {
             return nil
         }
-        let product = package.storeProduct
+        return await trial(for: package.storeProduct)
+    }
+
+    private func trial(for product: StoreProduct) async -> IntroTrial? {
         guard let discount = product.introductoryDiscount else { return nil }
         let eligibility = await Purchases.shared.checkTrialOrIntroDiscountEligibility(product: product)
         return IntroTrial.make(
@@ -163,43 +176,7 @@ class PurchaseManager: PurchaseManagerProtocol {
         )
     }
 
-    func purchasePro() async throws {
-        os_log("=== Purchase Pro Start ===", log: logger, type: .debug)
-        let offerings = try await Purchases.shared.offerings()
-
-        guard let offering = offerings.current,
-              let package = offering.availablePackages.first(where: { $0.identifier == Package.pro }) else {
-            os_log("Pro package not found", log: logger, type: .error)
-            throw PurchaseError.productNotFound
-        }
-
-        do {
-            os_log("Starting pro purchase for package: %{public}@", log: logger, type: .debug, package.identifier)
-            let (_, customerInfo, userCancelled) = try await Purchases.shared.purchase(package: package)
-            if userCancelled { throw PurchaseError.cancelled }
-
-            if customerInfo.entitlements["premium"]?.isActive == true {
-                await recordActivePremiumEntitlement()
-                os_log("Pro purchase successful", log: logger, type: .debug)
-            } else {
-                os_log("Pro purchase failed: premium not active", log: logger, type: .error)
-                throw PurchaseError.purchaseFailed
-            }
-        } catch {
-            if Self.isCancellation(error) { throw PurchaseError.cancelled }
-            os_log("Pro purchase failed: %{public}@", log: logger, type: .error, error.localizedDescription)
-            throw error
-        }
-        os_log("=== Purchase Pro End ===", log: logger, type: .debug)
-    }
-
-    func purchaseAnnual() async throws {
-        os_log("=== Purchase Annual Start ===", log: logger, type: .debug)
-        let offerings = try await Purchases.shared.offerings()
-        guard let offering = offerings.current,
-              let package = offering.availablePackages.first(where: { $0.identifier == Package.annual }) else {
-            throw PurchaseError.productNotFound
-        }
+    private func purchase(_ package: RevenueCat.Package) async throws {
         do {
             let (_, customerInfo, userCancelled) = try await Purchases.shared.purchase(package: package)
             if userCancelled { throw PurchaseError.cancelled }
@@ -212,7 +189,6 @@ class PurchaseManager: PurchaseManagerProtocol {
             if Self.isCancellation(error) { throw PurchaseError.cancelled }
             throw error
         }
-        os_log("=== Purchase Annual End ===", log: logger, type: .debug)
     }
 
     func restorePurchases() async throws {
