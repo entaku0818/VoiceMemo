@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Vylepšili sme zoznam nahrávok a časovú os a obnovili vzhľad obrazovky Premium.
+Spresnili sme zobrazenie cien programov Premium a dĺžky bezplatného skúšobného obdobia.

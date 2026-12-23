@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Wir haben die Aufnahmeliste und die Zeitleiste verbessert und die Premium-Ansicht überarbeitet.
+Die Preise und kostenlosen Testzeiträume der Premium-Abos sind jetzt übersichtlicher.

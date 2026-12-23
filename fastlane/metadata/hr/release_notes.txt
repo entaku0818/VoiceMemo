@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Poboljšali smo popis snimki i vremensku crtu te osvježili zaslon Premium.
+Poboljšali smo prikaz cijena i besplatnih probnih razdoblja za Premium pretplate.

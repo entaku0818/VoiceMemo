@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Ulepszyliśmy listę nagrań i oś czasu oraz odświeżyliśmy ekran Premium.
+Poprawiliśmy wyświetlanie cen planów Premium i długości bezpłatnych okresów próbnych.

@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Am îmbunătățit lista înregistrărilor și cronologia și am actualizat ecranul Premium.
+Am îmbunătățit afișarea prețurilor și a perioadelor de probă gratuite pentru planurile Premium.

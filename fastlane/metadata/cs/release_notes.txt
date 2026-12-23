@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Vylepšili jsme seznam nahrávek, časovou osu a obrazovku Premium.
+Zpřehlednili jsme zobrazení cen tarifů Premium a délky bezplatného zkušebního období.

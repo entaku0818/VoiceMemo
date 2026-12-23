@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Paransimme tallenneluetteloa ja aikajanaa sekä uudistimme Premium-näkymän.
+Premium-tilausten hinnat ja maksuttomat kokeilujaksot näkyvät nyt selkeämmin.

@@ -1,3 +1,3 @@
-1.18.1
+1.18.2
 
-Javítottuk a felvételek listáját és az idővonalat, és megújítottuk a Premium képernyőt.
+Áttekinthetőbbé tettük a Premium csomagok árainak és ingyenes próbaidőszakainak megjelenítését.
