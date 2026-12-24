@@ -378,7 +378,13 @@ struct VoiceAppFeature {
         AppLogger.sync.debug("PlaybackView onAppear - checking sync status")
         return .send(.view(.checkSyncStatus))
 
+      case let .playbackFeature(.delegate(.showTranscriptionPaywall(reason))):
+        state.paywallSource = reason == .freeLimitReached ? .transcriptionLimit : .transcriptionAdSkipped
+        state.showPaywall = true
+        return .none
+
       case .playbackFeature(.delegate(.showPaywall)):
+        state.paywallSource = .featureGate
         state.showPaywall = true
         return .none
 

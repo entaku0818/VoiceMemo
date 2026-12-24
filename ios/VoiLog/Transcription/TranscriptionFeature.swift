@@ -259,6 +259,13 @@ struct TranscriptionFeature {
     @Dependency(\.firebaseAuthClient) var firebaseAuth
     @Dependency(\.userDefaults) var userDefaults
 
+    @Dependency(\.firebaseAnalytics) var analytics
+    let entry: AIUsage.Entry
+
+    init(entry: AIUsage.Entry = .standalone) {
+        self.entry = entry
+    }
+
     var body: some Reducer<State, Action> {
         Reduce { state, action in
             switch action {
@@ -310,6 +317,7 @@ struct TranscriptionFeature {
     }
 
     private func startTranscription(_ state: inout State) -> Effect<Action> {
+        guard state.status != .uploading, state.status != .transcribing else { return .none }
         state.status = .uploading
         let audioURL = state.audioURL
         let ext = audioURL.pathExtension.isEmpty ? "m4a" : audioURL.pathExtension
@@ -317,20 +325,23 @@ struct TranscriptionFeature {
         let lang = state.selectedLanguage
         return .run { send in
             do {
-                let idToken = try await firebaseAuth.currentUserIDToken(false)
-                let (uploadResp, tokenAfterUpload) = try await withAuthRetry(
-                    firebaseAuth: firebaseAuth,
-                    currentToken: idToken
-                ) { token in
-                    try await client.uploadURL(token, ext)
-                }
-                await send(._uploadCompleted(blobName: uploadResp.blobName, uploadURL: uploadResp.uploadUrl))
-                try await client.uploadAudio(audioURL, uploadResp.uploadUrl, mimeType)
-                let (resp, _) = try await withAuthRetry(
-                    firebaseAuth: firebaseAuth,
-                    currentToken: tokenAfterUpload
-                ) { token in
-                    try await client.transcribe(token, uploadResp.blobName, lang)
+                let resp = try await analytics.measureAI(.transcription, entry: entry) {
+                    let idToken = try await firebaseAuth.currentUserIDToken(false)
+                    let (uploadResp, tokenAfterUpload) = try await withAuthRetry(
+                        firebaseAuth: firebaseAuth,
+                        currentToken: idToken
+                    ) { token in
+                        try await client.uploadURL(token, ext)
+                    }
+                    await send(._uploadCompleted(blobName: uploadResp.blobName, uploadURL: uploadResp.uploadUrl))
+                    try await client.uploadAudio(audioURL, uploadResp.uploadUrl, mimeType)
+                    let (resp, _) = try await withAuthRetry(
+                        firebaseAuth: firebaseAuth,
+                        currentToken: tokenAfterUpload
+                    ) { token in
+                        try await client.transcribe(token, uploadResp.blobName, lang)
+                    }
+                    return resp
                 }
                 await send(._transcriptionCompleted(.init(
                     transcription: resp.transcription,

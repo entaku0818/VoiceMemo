@@ -39,7 +39,7 @@ struct VoiceMemoDetailView: View {
 
         TabView(selection: $selectedTab) {
           detailTab.tag(0)
-          TranscriptionTabsView(memo: memo, onAISaved: onAISaved).tag(1)
+          TranscriptionTabsView(memo: memo, entry: .detail, onAISaved: onAISaved).tag(1)
         }
         .tabViewStyle(.page(indexDisplayMode: .never))
         .animation(.easeInOut(duration: 0.2), value: selectedTab)

@@ -111,6 +111,7 @@ struct MeetingMinutesCloudFallback {
             }
             return MeetingMinutesResult(summary: response.summary, todos: response.todos)
         } catch {
+            if AIUsage.isCancellation(error) { throw error }
             throw MeetingMinutesError.generationFailed(error.localizedDescription)
         }
     }
@@ -150,6 +151,7 @@ private func generateWithFoundationModels(_ text: String) async throws -> Meetin
         let minutes = response.content
         return MeetingMinutesResult(summary: minutes.summary, todos: minutes.todos)
     } catch {
+        if AIUsage.isCancellation(error) { throw error }
         throw MeetingMinutesError.generationFailed(error.localizedDescription)
     }
 }
@@ -204,6 +206,13 @@ struct MeetingMinutesFeature {
     @Dependency(\.meetingMinutesClient) var meetingMinutesClient
     @Dependency(\.userDefaults) var userDefaults
 
+    @Dependency(\.firebaseAnalytics) var analytics
+    let entry: AIUsage.Entry
+
+    init(entry: AIUsage.Entry = .standalone) {
+        self.entry = entry
+    }
+
     var body: some ReducerOf<Self> {
         Reduce { state, action in
             switch action {
@@ -257,11 +266,14 @@ struct MeetingMinutesFeature {
     }
 
     private func generate(_ state: inout State) -> Effect<Action> {
+        guard state.status != .generating else { return .none }
         state.status = .generating
         let text = state.transcriptionText
         return .run { send in
             do {
-                let result = try await meetingMinutesClient.generate(text)
+                let result = try await analytics.measureAI(.minutes, entry: entry) {
+                    try await meetingMinutesClient.generate(text)
+                }
                 await send(._generationCompleted(result))
             } catch {
                 let message = (error as? MeetingMinutesError)?.errorDescription

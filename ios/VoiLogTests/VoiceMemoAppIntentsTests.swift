@@ -232,6 +232,22 @@ final class LatestRecordingTranscriptionRunnerTests: XCTestCase {
         XCTAssertEqual(progressUpdates.value, [1, 2, 3])
     }
 
+    func testShortcutCountsTranscriptionOnlyEvenWithSummary() async throws {
+        let recording = makeRecording()
+        let events = LockIsolated<[String]>([])
+        try await withDependencies {
+            $0.firebaseAnalytics.logEvent = { name, fields in
+                XCTAssertEqual(fields as? [String: String], ["source": "shortcut"])
+                events.withValue { $0.append(name) }
+            }
+        } operation: {
+            try await withRunner { runner in
+                _ = try await runner.transcribe(recording) { _ in }
+            }
+        }
+        XCTAssertEqual(events.value, ["ai_transcription_started", "ai_transcription_completed"])
+    }
+
     func testTranscribe_savesResultIntoRepository() async throws {
         let saved = LockIsolated<VoiceMemoRepositoryClient.VoiceMemoVoice?>(nil)
         let recording = makeRecording()

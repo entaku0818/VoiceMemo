@@ -40,6 +40,7 @@ struct PremiumMark: View {
 }
 
 struct PaywallView: View {
+    @State private var aiExposure = AIPaywallExposure()
     @State private var catalog: PaywallCatalog?
     private var monthlyPlan: PaywallPlan? { catalog?.monthly?.plan }
     private var annualPlan: PaywallPlan? { catalog?.annual?.plan }
@@ -77,6 +78,13 @@ struct PaywallView: View {
         self.purchaseManager = purchaseManager
         self.showsCloseButton = showsCloseButton
         self.source = source.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? "unknown" : source
+    }
+
+    private func recordAIExposure() {
+        #if DEBUG
+        if GrowthReviewUITestFixture.isEnabled { return }
+        #endif
+        aiExposure.appeared(source: source, analytics: analytics)
     }
 
     private func track(_ name: String, _ parameters: [String: Any]) {
@@ -288,8 +296,9 @@ struct PaywallView: View {
                     buy: { Task { await purchaseProduct() } },
                     restore: { Task { await restorePurchases() } }
                 )
+                .onAppear(perform: recordAIExposure)
             } else {
-                original
+                original.onAppear(perform: recordAIExposure)
             }
         }
         .task { await fetchProductInfo() }

@@ -251,6 +251,7 @@ struct PlaybackFeature {
     enum DelegateAction: Equatable {
       case memoDeleted(VoiceMemo.ID)
       case showPaywall
+      case showTranscriptionPaywall(TranscriptionPromptReason)
     }
   }
 
@@ -625,7 +626,7 @@ struct PlaybackFeature {
 
         case .upgradeFromTranscriptionPrompt:
           state.showTranscriptionPremiumPrompt = false
-          return .send(.delegate(.showPaywall))
+          return .send(.delegate(.showTranscriptionPaywall(state.transcriptionPromptReason)))
 
         case .hideTranscription:
           state.showTranscriptionSheet = false

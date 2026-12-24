@@ -775,7 +775,7 @@ final class PlaybackFeatureTests: XCTestCase {
             await store.send(.view(.upgradeFromTranscriptionPrompt)) {
                 $0.showTranscriptionPremiumPrompt = false
             }
-            // delegate(.showPaywall) はここで dispatch されるが Action が Equatable 非準拠のため
+            // delegate(.showTranscriptionPaywall) はここで dispatch されるが Action が Equatable 非準拠のため
             // exhaustivity = .off で skip（VoiceAppFeature 側でペイウォール制御をテスト済み）
         }
     }

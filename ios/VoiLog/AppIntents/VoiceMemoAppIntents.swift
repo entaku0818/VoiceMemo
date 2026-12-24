@@ -126,6 +126,7 @@ struct TranscribeLatestRecordingIntent: AppIntent, ProgressReportingIntent {
 /// 保存プロパティとして宣言するとApp Intentsのメタデータ抽出（コンパイル時の
 /// 定数評価）がクラッシュするため、AppIntentに準拠しない別型に切り出している。
 struct LatestRecordingTranscriptionRunner {
+    @Dependency(\.firebaseAnalytics) var analytics
     @Dependency(\.userDefaults) var userDefaults
     @Dependency(\.voiceMemoRepository) var repository
     @Dependency(\.transcriptionClient) var transcriptionClient
@@ -143,6 +144,15 @@ struct LatestRecordingTranscriptionRunner {
         guard userDefaults.bool(AIDataSharingConsent.transcriptionKey) else {
             throw TranscriptionError.consentRequired
         }
+        return try await analytics.measureAI(.transcription, entry: .shortcut) {
+            try await performTranscription(recording, onProgress: onProgress)
+        }
+    }
+
+    private func performTranscription(
+        _ recording: VoiceMemoRepositoryClient.VoiceMemoVoice,
+        onProgress: (Int64) -> Void
+    ) async throws -> String {
         let audioURL = recording.url
         let ext = audioURL.pathExtension.isEmpty ? "m4a" : audioURL.pathExtension
         let mimeType = ext == "m4a" ? "audio/mp4" : "audio/\(ext)"

@@ -15,6 +15,7 @@ struct TranscriptionTabsView: View {
 
     init(
         memo: PlaybackFeature.VoiceMemo,
+        entry: AIUsage.Entry = .combined,
         hasPurchasedPremium: Bool = false,
         onAISaved: ((String) -> Void)? = nil,
         onMeetingMinutesSaved: ((String) -> Void)? = nil
@@ -28,7 +29,7 @@ struct TranscriptionTabsView: View {
                 audioURL: memo.url,
                 savedText: memo.aiTranscriptionText.isEmpty ? nil : memo.aiTranscriptionText
             )
-        ) { TranscriptionFeature() })
+        ) { TranscriptionFeature(entry: entry) })
 
         // iOS 26 のみ議事録 Store を初期化
         if #available(iOS 26, *) {
@@ -39,7 +40,7 @@ struct TranscriptionTabsView: View {
                     transcriptionText: transcriptionText,
                     savedMinutes: savedMinutes
                 )
-            ) { MeetingMinutesFeature() })
+            ) { MeetingMinutesFeature(entry: entry) })
         }
     }
 
