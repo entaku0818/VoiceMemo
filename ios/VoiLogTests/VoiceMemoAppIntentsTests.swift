@@ -237,7 +237,9 @@ final class LatestRecordingTranscriptionRunnerTests: XCTestCase {
         let events = LockIsolated<[String]>([])
         try await withDependencies {
             $0.firebaseAnalytics.logEvent = { name, fields in
-                XCTAssertEqual(fields as? [String: String], ["source": "shortcut"])
+                XCTAssertEqual(fields as? [String: String], [
+                    "source": "shortcut", "entry_source": "shortcut", "subscription_state": "unknown"
+                ])
                 events.withValue { $0.append(name) }
             }
         } operation: {

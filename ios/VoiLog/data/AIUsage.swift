@@ -29,8 +29,11 @@ extension FirebaseAnalyticsClient {
         entry: AIUsage.Entry,
         work: () async throws -> Value
     ) async rethrows -> Value {
+        let state = await subscriptionSnapshot()
         func record(_ phase: AIUsage.Phase) {
-            logEvent(operation.rawValue + "_" + phase.rawValue, ["source": entry.rawValue])
+            logEvent(operation.rawValue + "_" + phase.rawValue, [
+                "source": entry.rawValue, "entry_source": entry.rawValue, "subscription_state": state.rawValue
+            ])
         }
         record(.started)
         do {
@@ -58,6 +61,6 @@ struct AIPaywallExposure {
         default: return
         }
         recorded = true
-        analytics.logEvent(event, ["source": entry.rawValue])
+        analytics.logEvent(event, ["source": entry.rawValue, "entry_source": entry.rawValue])
     }
 }

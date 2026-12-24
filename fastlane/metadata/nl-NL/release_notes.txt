@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-De prijzen en gratis proefperioden van Premium-abonnementen worden nu duidelijker weergegeven.
+We hebben de gebruiksanalyse voor AI-transcriptie en vergadernotulen verbeterd, zonder de tekstinhoud mee te nemen.

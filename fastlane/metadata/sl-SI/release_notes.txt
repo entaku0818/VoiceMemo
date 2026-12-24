@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-Izboljšali smo prikaz cen naročnin Premium in brezplačnih preizkusnih obdobij.
+Izboljšali smo merjenje uporabe prepisa z umetno inteligenco in zapisnikov sestankov brez vključevanja vsebine besedil.

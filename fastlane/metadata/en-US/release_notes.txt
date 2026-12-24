@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-Improved how Premium plan prices and free trial periods are displayed.
+Improved usage analytics for AI transcription and meeting minutes. These analytics exclude the text of your transcripts and minutes.

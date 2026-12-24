@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-Melhoramos a exibição dos preços e dos períodos de teste grátis dos planos Premium.
+Melhoramos a análise do uso da transcrição com IA e das atas de reuniões sem incluir o conteúdo dos textos.

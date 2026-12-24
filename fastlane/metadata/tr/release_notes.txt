@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-Premium plan fiyatları ve ücretsiz deneme süreleri artık daha net gösteriliyor.
+Metin içeriğini dahil etmeden yapay zekâ ile ses dökümü ve toplantı tutanaklarının kullanım ölçümünü iyileştirdik.

@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-Abbiamo migliorato la visualizzazione dei prezzi e dei periodi di prova gratuiti dei piani Premium.
+Abbiamo migliorato l’analisi dell’uso della trascrizione con IA e dei verbali delle riunioni senza includere il contenuto dei testi.

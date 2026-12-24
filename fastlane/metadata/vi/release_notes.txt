@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-Cải thiện cách hiển thị giá các gói Premium và thời gian dùng thử miễn phí.
+Cải thiện việc đo lường mức sử dụng tính năng phiên âm bằng AI và biên bản cuộc họp mà không bao gồm nội dung văn bản.

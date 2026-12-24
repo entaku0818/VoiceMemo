@@ -14,6 +14,7 @@ final class PaywallExperimentTests: XCTestCase {
                 XCTAssertEqual(fields["variant"] as? String, variant)
                 XCTAssertEqual(fields["experiment_id"] as? String, "expe1c6dd3d7e")
                 XCTAssertEqual(fields["source"] as? String, "settings")
+                XCTAssertEqual(fields["entry_source"] as? String, "settings")
                 XCTAssertEqual(fields["paywall_language"] as? String, language)
                 XCTAssertEqual(fields["has_trial"] as? Bool, true)
             }

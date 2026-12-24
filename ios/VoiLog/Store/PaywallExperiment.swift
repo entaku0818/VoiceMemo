@@ -46,7 +46,7 @@ struct PaywallExperiment: Equatable {
 
     func parameters(_ fields: [String: Any], source: String) -> [String: Any] {
         fields.merging(["experiment_id": Self.key, "variant": variant.rawValue, "offering_id": offering,
-                        "experiment_mode": mode.rawValue, "source": source,
+                        "experiment_mode": mode.rawValue, "source": source, "entry_source": source,
                         "paywall_language": language]) { _, new in new }
     }
 }

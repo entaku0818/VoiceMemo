@@ -8,6 +8,7 @@ struct FirebaseAnalyticsClient {
     var logEvent: (String, [String: Any]?) -> Void
     var setUserProperty: (String?, String) -> Void
     var setUserId: (String?) -> Void
+    var subscriptionSnapshot: @Sendable () async -> AISubscription = { .unknown }
 }
 
 // MARK: - Dependency Key
@@ -21,7 +22,8 @@ private enum FirebaseAnalyticsClientKey: DependencyKey {
         },
         setUserId: { userId in
             Analytics.setUserID(userId)
-        }
+        },
+        subscriptionSnapshot: { await AISubscription.current() }
     )
 
     static let previewValue = FirebaseAnalyticsClient(

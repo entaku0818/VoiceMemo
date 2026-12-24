@@ -9,7 +9,10 @@ final class AIUsageAnalyticsTests: XCTestCase {
     private var client: FirebaseAnalyticsClient {
         let events = events
         return FirebaseAnalyticsClient(logEvent: { name, fields in
-            XCTAssertEqual(fields?.count, 1)
+            let exposure = name.hasSuffix("_paywall_viewed")
+            XCTAssertEqual(fields?.count, exposure ? 2 : 3)
+            XCTAssertEqual(fields?["entry_source"] as? String, fields?["source"] as? String)
+            if !exposure { XCTAssertEqual(fields?["subscription_state"] as? String, "unknown") }
             let entry = fields?["source"] as? String ?? "missing"
             events.withValue { $0.append(name + "/" + entry) }
         }, setUserProperty: { _, _ in }, setUserId: { _ in })
@@ -99,6 +102,44 @@ final class AIUsageAnalyticsTests: XCTestCase {
         await task.cancel()
         await store.finish()
         XCTAssertEqual(events.value, ["ai_minutes_started/combined", "ai_minutes_cancelled/combined"])
+    }
+
+    func testSnapshotAcrossFailure() async {
+        let calls = LockIsolated(0)
+        let states = LockIsolated<[String]>([])
+        var analytics = client
+        analytics.subscriptionSnapshot = {
+            calls.withValue { $0 += 1; return $0 == 1 ? .trial : .paid }
+        }
+        analytics.logEvent = { _, fields in
+            states.withValue { $0.append(fields?["subscription_state"] as? String ?? "") }
+        }
+        do {
+            try await analytics.measureAI(.minutes, entry: .detail) { throw URLError(.badURL) }
+        } catch {
+            XCTAssertEqual(states.value, ["trial", "trial"])
+        }
+        await analytics.measureAI(.transcription, entry: .combined) {}
+        XCTAssertEqual(states.value, ["trial", "trial", "paid", "paid"])
+        XCTAssertEqual(calls.value, 2)
+    }
+
+    func testSubscriptionClassificationAndUnavailableData() async {
+        let classify = AISubscription.classify
+        XCTAssertEqual(classify(false, nil, false, true), .free)
+        XCTAssertEqual(classify(true, .trial, true, true), .trial)
+        XCTAssertEqual(classify(true, .normal, true, true), .paid)
+        XCTAssertEqual(classify(true, .intro, true, true), .unknown)
+        XCTAssertEqual(classify(true, .prepaid, true, true), .unknown)
+        XCTAssertEqual(classify(true, .normal, false, true), .unknown)
+        XCTAssertEqual(classify(false, nil, false, false), .unknown)
+        let failed = await AISubscription.snapshot { throw URLError(.notConnectedToInternet) }
+        XCTAssertEqual(failed, .unknown)
+        let late = await AISubscription.snapshot(timeout: .milliseconds(10)) {
+            try await Task.sleep(for: .seconds(60))
+            return .paid
+        }
+        XCTAssertEqual(late, .unknown)
     }
 
     func testExposureOncePerPresentationOnlyForAI() {

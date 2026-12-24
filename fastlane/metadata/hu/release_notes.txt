@@ -1,3 +1,3 @@
-1.18.2
+1.18.3
 
-Áttekinthetőbbé tettük a Premium csomagok árainak és ingyenes próbaidőszakainak megjelenítését.
+Javítottuk az AI-alapú átírás és az értekezleti jegyzőkönyvek használatának mérését a szövegek tartalma nélkül.
