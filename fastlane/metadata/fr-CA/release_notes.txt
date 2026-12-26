@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Nous avons amélioré l’analyse de l’utilisation de la transcription par IA et des comptes rendus de réunion, sans inclure le contenu des textes.
+Les statistiques distinguent désormais les affichages de l’écran Premium, les débuts d’essai gratuit et les achats payants.

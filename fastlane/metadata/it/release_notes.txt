@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Abbiamo migliorato l’analisi dell’uso della trascrizione con IA e dei verbali delle riunioni senza includere il contenuto dei testi.
+Le statistiche ora distinguono le visualizzazioni della schermata Premium, gli avvii delle prove gratuite e gli acquisti a pagamento.

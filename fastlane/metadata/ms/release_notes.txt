@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Kami menambah baik pengukuran penggunaan transkripsi AI dan minit mesyuarat tanpa menyertakan kandungan teks.
+Statistik kini membezakan paparan skrin Premium, permulaan percubaan percuma dan pembelian berbayar.

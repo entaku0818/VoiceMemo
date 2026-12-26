@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Poboljšali smo mjerenje upotrebe AI transkripcije i zapisnika sastanaka bez uključivanja sadržaja teksta.
+Statistika sada razlikuje prikaze zaslona Premium, početke besplatnih proba i plaćene kupnje.

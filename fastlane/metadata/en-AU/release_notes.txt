@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Improved usage analytics for AI transcription and meeting minutes. These analytics exclude the text of your transcripts and minutes.
+Improved analytics to distinguish Premium screen views, free trial starts, and paid purchases.

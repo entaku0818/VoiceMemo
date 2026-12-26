@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Vi har forbedret målingen af brugen af AI-transskription og mødereferater uden at medtage tekstindhold.
+Statistikken skelner nu mellem visninger af Premium-skærmen, start på gratis prøveperioder og betalte køb.

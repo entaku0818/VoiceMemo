@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Kami meningkatkan analisis penggunaan transkripsi AI dan notulen rapat tanpa menyertakan isi teks.
+Statistik kini membedakan tampilan layar Premium, awal uji coba gratis, dan pembelian berbayar.

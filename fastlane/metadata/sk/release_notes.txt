@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Vylepšili sme meranie používania prepisu pomocou AI a zápisníc zo stretnutí bez zahrnutia obsahu textov.
+Štatistiky teraz rozlišujú zobrazenia obrazovky Premium, začiatky bezplatných skúšobných období a platené nákupy.

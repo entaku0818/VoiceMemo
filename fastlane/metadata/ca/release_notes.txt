@@ -1,3 +1,3 @@
-1.18.3
+1.18.4
 
-Hem millorat el mesurament de l’ús de la transcripció amb IA i les actes de reunió sense incloure el contingut dels textos.
+Hem millorat les estadístiques per distingir les visites a la pantalla Premium, els inicis de prova gratuïta i les compres de pagament.
