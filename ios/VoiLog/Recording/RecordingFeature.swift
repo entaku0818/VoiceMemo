@@ -158,6 +158,7 @@ struct RecordingFeature {
             url: recordingUrl
           )
           let didSaveRecording = MainActor.assumeIsolated { voiceMemoRepository.insert(recordingVoice) }
+          if didSaveRecording { PaywallTiming.saved(state.duration) }
 
           let result = RecordingResult(
             url: recordingUrl,
@@ -218,6 +219,7 @@ struct RecordingFeature {
             url: recordingUrl
           )
           let didSaveRecording = MainActor.assumeIsolated { voiceMemoRepository.insert(recordingVoice) }
+          if didSaveRecording { PaywallTiming.saved(state.duration) }
 
           let result = RecordingResult(
             url: recordingUrl,

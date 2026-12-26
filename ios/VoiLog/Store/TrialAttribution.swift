@@ -18,6 +18,9 @@ struct TrialOrigin: Codable, Equatable {
     let expiry: Date
     let original: UInt64
     var resolved = false
+    // Older records predate the paywall snapshot.
+    // swiftlint:disable:next discouraged_optional_collection
+    var timing: [String: String]?
 
     func matches(_ payment: Payment) -> Bool {
         !resolved && payment.original == original && payment.product == product &&
@@ -40,7 +43,22 @@ struct TrialOrigin: Codable, Equatable {
 
     var fields: [String: Any] {
         ["source": source, "entry_source": source, "store_product_id": product,
-         "trial_start_day": Int(started.timeIntervalSince1970 / 86400)]
+         "trial_start_day": Int(started.timeIntervalSince1970 / 86400)].merging(timing ?? [:]) { current, _ in current }
+    }
+}
+
+enum VerifiedPaywallPurchase: Equatable {
+    case trial, paid
+
+    init?(price: Decimal?, freeTrial: Bool, isPurchase: Bool) {
+        guard isPurchase, let price else { return nil }
+        if freeTrial && price == 0 {
+            self = .trial
+        } else if !freeTrial && price > 0 {
+            self = .paid
+        } else {
+            return nil
+        }
     }
 }
 
@@ -62,15 +80,24 @@ enum TrialAttribution {
             guard case let .verified(transaction) = result, transaction.id == identifier,
                   transaction.productID == product, transaction.environment == .production,
                   transaction.ownershipType == .purchased, transaction.revocationDate == nil,
-                  transaction.offer?.paymentMode == .freeTrial, transaction.price == 0,
+                  let kind = VerifiedPaywallPurchase(price: transaction.price,
+                                                     freeTrial: transaction.offer?.paymentMode == .freeTrial,
+                                                     isPurchase: transaction.reason == .purchase),
                   let expiry = transaction.expirationDate else { continue }
-            let origin = TrialOrigin(source: source, product: product, started: transaction.purchaseDate,
+            var origin = TrialOrigin(source: source, product: product, started: transaction.purchaseDate,
                                      expiry: expiry, original: transaction.originalID)
+            origin.timing = PaywallTiming.purchaseFields
+            @Dependency(\.firebaseAnalytics)
+            var analytics
+            if kind == .paid {
+                var fields = origin.fields
+                fields.removeValue(forKey: "trial_start_day")
+                analytics.logEvent("paywall_paid_purchase", fields)
+                return
+            }
             guard !origins.contains(where: { $0.original == origin.original && $0.started == origin.started })
             else { return }
             origins.append(origin)
-            @Dependency(\.firebaseAnalytics)
-            var analytics
             analytics.logEvent("paywall_trial_started", origin.fields)
             return
         }

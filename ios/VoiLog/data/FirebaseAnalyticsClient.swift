@@ -15,6 +15,7 @@ struct FirebaseAnalyticsClient {
 private enum FirebaseAnalyticsClientKey: DependencyKey {
     static let liveValue = FirebaseAnalyticsClient(
         logEvent: { eventName, parameters in
+            if eventName == "ai_transcription_completed" { PaywallTiming.transcribed() }
             Analytics.logEvent(eventName, parameters: parameters)
         },
         setUserProperty: { value, property in

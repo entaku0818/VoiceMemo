@@ -175,7 +175,7 @@ extension UserDefaultsClient: DependencyKey {
             UserDefaults.standard.integer(forKey: "AdBasedTranscriptionUnlockCount")
         },
         setAdBasedTranscriptionUnlockCount: { newValue in
-            UserDefaults.standard.set(newValue, forKey: "AdBasedTranscriptionUnlockCount")
+            PaywallTiming.setUnlocks(newValue)
         },
         bool: { key in
             UserDefaults.standard.bool(forKey: key)

@@ -32,6 +32,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate, UNUserNotificationCenterD
         }
         if AIConsentUITestFixture.isEnabled || AppIconUITestFixture.isEnabled { return true }
         #endif
+        PaywallTiming.launch()
         // アプリ起動回数をインクリメント
         let appUsageCount = UserDefaults.standard.integer(forKey: "appUsageCount") + 1
         UserDefaults.standard.set(appUsageCount, forKey: "appUsageCount")

@@ -41,6 +41,7 @@ struct PremiumMark: View {
 
 struct PaywallView: View {
     @State private var aiExposure = AIPaywallExposure()
+    @State private var timing: [String: String] = [:]
     @State private var catalog: PaywallCatalog?
     private var monthlyPlan: PaywallPlan? { catalog?.monthly?.plan }
     private var annualPlan: PaywallPlan? { catalog?.annual?.plan }
@@ -97,6 +98,7 @@ struct PaywallView: View {
             fields["package_id"] = selected.packageID
             fields["store_product_id"] = selected.productID
         }
+        fields.merge(timing) { current, _ in current }
         analytics.logEvent(name, fields)
     }
 
@@ -363,6 +365,7 @@ struct PaywallView: View {
     @MainActor
     func fetchProductInfo() async {
         guard catalog == nil else { return }
+        let context = PaywallTiming.snapshot()
         let language = PaywallExperiment.normalized(Bundle.main.preferredLocalizations.first)
         let snapshot: PaywallCatalog
         let failure: Error
@@ -375,6 +378,7 @@ struct PaywallView: View {
             failure = error
         }
         guard !Task.isCancelled, catalog == nil else { return }
+        timing = context
         catalog = snapshot
         isAnnualSelected = snapshot.annual != nil
         track(FirebaseAnalyticsClient.PaywallEvent.paywallViewed, ["timestamp": Date().timeIntervalSince1970])
@@ -421,7 +425,9 @@ struct PaywallView: View {
         }
 
         do {
-            try await item.purchase()
+            try await PaywallTiming.$purchaseFields.withValue(timing) {
+                try await item.purchase()
+            }
 
             await MainActor.run {
                 track(FirebaseAnalyticsClient.PaywallEvent.paywallPurchaseCompleted, [
