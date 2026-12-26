@@ -47,6 +47,8 @@ enum MonthlyPaywallPolicy {
 enum PaywallSource: String, Equatable {
   /// 有料機能（同期・編集・文字起こし）に触れて出たもの
   case featureGate = "feature_gate"
+  case cloudSync = "cloud_sync"
+  case audioEditor = "audio_editor"
   case transcriptionLimit = "transcription_limit"
   case transcriptionAdSkipped = "transcription_ad_skipped"
   case trialPromotion = "trial_promotion"

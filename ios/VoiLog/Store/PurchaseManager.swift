@@ -4,7 +4,7 @@ import os.log
 import Dependencies
 
 protocol PurchaseManagerProtocol {
-    func paywallCatalog(language: String) async throws -> PaywallCatalog
+    func paywallCatalog(language: String, source: String) async throws -> PaywallCatalog
     func restorePurchases() async throws
     func startOneTimePurchase() async throws
     /// 最新の権利を保存する。取得失敗時は保存済みの権利を変更せず nil を返す。
@@ -99,7 +99,7 @@ class PurchaseManager: PurchaseManagerProtocol {
         return "unknown"
     }
 
-    func paywallCatalog(language: String) async throws -> PaywallCatalog {
+    func paywallCatalog(language: String, source: String) async throws -> PaywallCatalog {
         let sdk = Purchases.shared
         let offerings: Offerings
         let current: Offering?
@@ -126,8 +126,8 @@ class PurchaseManager: PurchaseManagerProtocol {
         )
         let selected = experiment.mode == .live ? current : offerings.all[PaywallExperiment.baseline]
         guard let selected, selected.identifier == experiment.offering else { throw PurchaseError.productNotFound }
-        async let month = item(verifiedPackage(selected, annual: false))
-        async let year = item(verifiedPackage(selected, annual: true))
+        async let month = item(verifiedPackage(selected, annual: false), source: source)
+        async let year = item(verifiedPackage(selected, annual: true), source: source)
         return await PaywallCatalog(experiment: experiment, monthly: month, annual: year)
     }
 
@@ -144,14 +144,14 @@ class PurchaseManager: PurchaseManagerProtocol {
         return package
     }
 
-    private func item(_ package: RevenueCat.Package?) async -> PaywallCatalog.Item? {
+    private func item(_ package: RevenueCat.Package?, source: String) async -> PaywallCatalog.Item? {
         guard let package else { return nil }
         let product = package.storeProduct
         let plan = PaywallPlan(name: product.localizedTitle, price: package.localizedPriceString,
                                amount: product.price, currency: product.currencyCode)
         return PaywallCatalog.Item(plan: plan, trial: await trial(for: product),
                                    packageID: package.identifier, productID: product.productIdentifier) {
-            try await self.purchase(package)
+            try await self.purchase(package, source: source)
         }
     }
 
@@ -176,12 +176,21 @@ class PurchaseManager: PurchaseManagerProtocol {
         )
     }
 
-    private func purchase(_ package: RevenueCat.Package) async throws {
+    private func purchase(_ displayed: RevenueCat.Package, source: String) async throws {
+        let package = RevenueCat.Package(
+            identifier: displayed.identifier, packageType: displayed.packageType, storeProduct: displayed.storeProduct,
+            presentedOfferingContext: displayed.presentedOfferingContext.recordingEntry(source),
+            webCheckoutUrl: displayed.webCheckoutUrl
+        )
         do {
-            let (_, customerInfo, userCancelled) = try await Purchases.shared.purchase(package: package)
+            let (transaction, customerInfo, userCancelled) = try await Purchases.shared.purchase(package: package)
             if userCancelled { throw PurchaseError.cancelled }
             if customerInfo.entitlements["premium"]?.isActive == true {
                 await recordActivePremiumEntitlement()
+                if let id = transaction?.transactionIdentifier {
+                    let product = package.storeProduct.productIdentifier
+                    Task { await TrialAttribution.purchased(id: id, product: product, source: source) }
+                }
             } else {
                 throw PurchaseError.purchaseFailed
             }

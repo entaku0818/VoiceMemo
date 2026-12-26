@@ -367,7 +367,7 @@ struct PaywallView: View {
         let snapshot: PaywallCatalog
         let failure: Error
         do {
-            snapshot = try await purchaseManager.paywallCatalog(language: language)
+            snapshot = try await purchaseManager.paywallCatalog(language: language, source: source)
             failure = PurchaseManager.PurchaseError.productNotFound
         } catch {
             let fallback = PaywallExperiment(variant: .a, mode: .fallback, offering: "unavailable", language: language)

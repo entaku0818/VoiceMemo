@@ -41,7 +41,7 @@ class MockPurchaseManager: PurchaseManagerProtocol {
 
     var currentOffering: String? = PaywallExperiment.baseline
 
-    func paywallCatalog(language: String) async throws -> PaywallCatalog {
+    func paywallCatalog(language: String, source: String = "settings") async throws -> PaywallCatalog {
         let experiment = PaywallExperiment.resolve(current: currentOffering, language: language,
                                                    validPair: true, override: PaywallExperiment.forced)
         let month = PaywallCatalog.Item(plan: try await fetchProPlan(), trial: introTrial,

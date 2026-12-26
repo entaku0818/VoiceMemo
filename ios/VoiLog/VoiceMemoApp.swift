@@ -203,12 +203,14 @@ struct VoiceMemoApp: App {
                     playListAdmobUnitId: playListAdmobUnitId,
                     admobUnitId: admobUnitId
                 )
+                .task { await TrialAttribution.reconcile() }
                 .onReceive(NotificationCenter.default.publisher(for: UIApplication.didEnterBackgroundNotification)) { _ in
                     AppLogger.general.debug("Application did enter background")
                     backgroundTaskManager.registerBackgroundTask()
                 }
                 .onReceive(NotificationCenter.default.publisher(for: UIApplication.willEnterForegroundNotification)) { _ in
                     AppLogger.general.debug("Application will enter foreground")
+                    Task { await TrialAttribution.reconcile() }
                     backgroundTaskManager.endBackgroundTask()
                 }
                 .onReceive(NotificationCenter.default.publisher(for: UIApplication.willTerminateNotification)) { _ in

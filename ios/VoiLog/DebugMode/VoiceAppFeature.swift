@@ -222,6 +222,7 @@ struct VoiceAppFeature {
         case .syncToCloud:
           // 課金チェック
           guard state.settingFeature.hasPurchasedPremium else {
+            state.paywallSource = .cloudSync
             state.showPaywall = true
             return .none
           }
@@ -384,7 +385,7 @@ struct VoiceAppFeature {
         return .none
 
       case .playbackFeature(.delegate(.showPaywall)):
-        state.paywallSource = .featureGate
+        state.paywallSource = .audioEditor
         state.showPaywall = true
         return .none
 
