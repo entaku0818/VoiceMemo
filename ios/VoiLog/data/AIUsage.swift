@@ -1,6 +1,13 @@
 import Foundation
 
 enum AIUsage {
+    // Analytics only. Propagate the same snapshot through retries without a user or request ID.
+    @TaskLocal static var tier: AISubscription = .unknown
+
+    static func annotate(_ request: inout URLRequest) {
+        request.setValue("ios-" + tier.rawValue, forHTTPHeaderField: "X-AI-Usage")
+    }
+
     enum Operation: String {
         case transcription = "ai_transcription"
         case minutes = "ai_minutes"
@@ -37,7 +44,7 @@ extension FirebaseAnalyticsClient {
         }
         record(.started)
         do {
-            let value = try await work()
+            let value = try await AIUsage.$tier.withValue(state) { try await work() }
             record(Task.isCancelled ? .cancelled : .completed)
             return value
         } catch {

@@ -142,18 +142,45 @@ const (
 	defaultMinutesMaxOutputTokens    = 2048
 )
 
+// Advisory cost allocation only. Never use client labels for entitlement or quota checks.
+func usageGroup(r *http.Request) string {
+	switch v := r.Header.Get("X-AI-Usage"); v {
+	case "ios-free", "ios-trial", "ios-paid", "ios-unknown":
+		return v
+	default:
+		return "unknown"
+	}
+}
+
+func promptBreakdown(details []*genai.ModalityTokenCount) (audio, text int32) {
+	for _, d := range details {
+		if d == nil {
+			continue
+		}
+		switch d.Modality {
+		case genai.MediaModalityAudio:
+			audio += d.TokenCount
+		case genai.MediaModalityText:
+			text += d.TokenCount
+		}
+	}
+	return
+}
+
 // logGeminiUsage は1リクエストあたりのトークン内訳を構造化ログに出す。
 // thoughts が 0 でない場合は thinking 無効化が効いていない（モデルが thinkingBudget を
 // 無視した等）ことを意味するので、コスト回帰にすぐ気づけるようにしている。
 // finishReason が MAX_TOKENS の場合は出力が途中で打ち切られており、
 // 成功扱いせず、小さい音声区間での復旧が必要。
-func logGeminiUsage(endpoint, model string, resp *genai.GenerateContentResponse) {
+func logGeminiUsage(r *http.Request, endpoint, model string, resp *genai.GenerateContentResponse) {
 	if resp == nil {
 		return
 	}
 	if u := resp.UsageMetadata; u != nil {
-		log.Printf("gemini usage endpoint=%s model=%s prompt=%d thoughts=%d candidates=%d total=%d",
-			endpoint, model, u.PromptTokenCount, u.ThoughtsTokenCount, u.CandidatesTokenCount, u.TotalTokenCount)
+		audio, text := promptBreakdown(u.PromptTokensDetails)
+		log.Printf("gemini usage endpoint=%s model=%s prompt=%d thoughts=%d candidates=%d total=%d group=%s audio=%d text=%d cached=%d",
+			endpoint, model, u.PromptTokenCount, u.ThoughtsTokenCount, u.CandidatesTokenCount, u.TotalTokenCount,
+			usageGroup(r), audio, text, u.CachedContentTokenCount)
 	}
 	if len(resp.Candidates) > 0 && resp.Candidates[0] != nil && resp.Candidates[0].FinishReason == genai.FinishReasonMaxTokens {
 		log.Printf("gemini output truncated by maxOutputTokens endpoint=%s model=%s", endpoint, model)
@@ -423,7 +450,7 @@ func handleTranscribe(w http.ResponseWriter, r *http.Request) {
 			if err != nil {
 				return "", err
 			}
-			logGeminiUsage("transcribe", modelName, resp)
+			logGeminiUsage(r, "transcribe", modelName, resp)
 			if err := requireCompleteGeneration(resp); err != nil {
 				return "", err
 			}
@@ -661,7 +688,7 @@ TODOがない場合は todos を空配列にしてください。
 		http.Error(w, `{"error":"Minutes generation failed"}`, http.StatusInternalServerError)
 		return
 	}
-	logGeminiUsage("minutes", modelName, resp)
+	logGeminiUsage(r, "minutes", modelName, resp)
 
 	result := parseMinutes(resp.Text())
 	w.Header().Set("Content-Type", "application/json")

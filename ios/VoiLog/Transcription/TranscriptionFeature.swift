@@ -119,6 +119,7 @@ extension TranscriptionClient: DependencyKey {
             req.setValue("Bearer \(idToken)", forHTTPHeaderField: "Authorization")
             req.setValue("application/json", forHTTPHeaderField: "Content-Type")
             req.httpBody = try JSONEncoder().encode(["blobName": blobName, "language": language])
+            AIUsage.annotate(&req)
             req.timeoutInterval = 600
             let (data, response) = try await URLSession.shared.data(for: req)
             let status = (response as? HTTPURLResponse)?.statusCode ?? 0
@@ -154,6 +155,7 @@ extension TranscriptionClient: DependencyKey {
             req.setValue("Bearer \(idToken)", forHTTPHeaderField: "Authorization")
             req.setValue("application/json", forHTTPHeaderField: "Content-Type")
             req.httpBody = try JSONEncoder().encode(["text": text, "language": language])
+            AIUsage.annotate(&req)
             req.timeoutInterval = 120
             let (data, response) = try await URLSession.shared.data(for: req)
             let status = (response as? HTTPURLResponse)?.statusCode ?? 0

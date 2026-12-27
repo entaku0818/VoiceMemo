@@ -115,11 +115,20 @@ final class AIUsageAnalyticsTests: XCTestCase {
             states.withValue { $0.append(fields?["subscription_state"] as? String ?? "") }
         }
         do {
-            try await analytics.measureAI(.minutes, entry: .detail) { throw URLError(.badURL) }
+            try await analytics.measureAI(.minutes, entry: .detail) {
+                var request = URLRequest(url: URL(fileURLWithPath: "/"))
+                AIUsage.annotate(&request)
+                XCTAssertEqual(request.value(forHTTPHeaderField: "X-AI-Usage"), "ios-trial")
+                throw URLError(.badURL)
+            }
         } catch {
             XCTAssertEqual(states.value, ["trial", "trial"])
         }
-        await analytics.measureAI(.transcription, entry: .combined) {}
+        XCTAssertEqual(AIUsage.tier, .unknown)
+        await analytics.measureAI(.transcription, entry: .combined) {
+            XCTAssertEqual(AIUsage.tier, .paid)
+        }
+        XCTAssertEqual(AIUsage.tier, .unknown)
         XCTAssertEqual(states.value, ["trial", "trial", "paid", "paid"])
         XCTAssertEqual(calls.value, 2)
     }
