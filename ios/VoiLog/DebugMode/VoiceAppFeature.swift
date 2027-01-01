@@ -286,6 +286,7 @@ struct VoiceAppFeature {
         }
 
       case .recordingFeature(.delegate(.recordingWillStart)):
+        state.playbackFeature.justSavedMemoID = nil
         // 録音開始時に再生中の音声を停止
         if state.playbackFeature.playbackState == .playing {
           return .send(.playbackFeature(.view(.stopButtonTapped)))
@@ -296,7 +297,8 @@ struct VoiceAppFeature {
         }
         return .none
 
-      case .recordingFeature(.delegate(.recordingCompleted)):
+      case let .recordingFeature(.delegate(.recordingCompleted(result))):
+        state.playbackFeature.justSavedMemoID = result.savedMemoID
         let pendingReview = state.queuedReviewMemoID
         state.queuedReviewMemoID = nil
         let pendingReviewEffect: Effect<Action> = pendingReview.map { .send(.view(.openReviewReminder($0))) } ?? .none

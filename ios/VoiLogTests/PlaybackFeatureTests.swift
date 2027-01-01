@@ -65,6 +65,29 @@ final class PlaybackFeatureTests: XCTestCase {
         )
     }
 
+    func testSavedRecordingSuggestionUsesSavedIDAndRespectsEligibility() async {
+        var state = PlaybackFeature.State()
+        state.hasPurchasedPremium = false
+        state.adBasedTranscriptionUnlockCount = 0
+        state.justSavedMemoID = testID
+        state.voiceMemos = [makeMemo(id: UUID())]
+        XCTAssertNil(state.transcriptionSuggestion)
+        state.voiceMemos.append(makeMemo())
+        XCTAssertEqual(state.transcriptionSuggestion?.id, testID)
+        state.adBasedTranscriptionUnlockCount = UserDefaultsClient.freeAdBasedTranscriptionLimit
+        XCTAssertNil(state.transcriptionSuggestion)
+        state.hasPurchasedPremium = true
+        XCTAssertEqual(state.transcriptionSuggestion?.id, testID)
+        state.voiceMemos[1].aiTranscriptionText = "Done"
+        XCTAssertNil(state.transcriptionSuggestion)
+        state.voiceMemos[1].aiTranscriptionText = ""
+        let store = TestStore(initialState: state) { PlaybackFeature() }
+        await store.send(.view(.dismissTranscriptionSuggestion)) {
+            $0.justSavedMemoID = nil
+        }
+        XCTAssertNil(store.state.transcriptionSuggestion)
+    }
+
     private func mockRepository() -> VoiceMemoRepositoryClient {
         .init(
             insert: { _ in true },

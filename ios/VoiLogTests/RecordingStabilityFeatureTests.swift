@@ -146,6 +146,10 @@ final class RecordingStabilityFeatureTests: XCTestCase {
             store.exhaustivity = .off
 
             await store.send(.view(.saveWithTitle))
+            await store.receive { action in
+                guard case let .delegate(.recordingCompleted(result)) = action else { return false }
+                return result.savedMemoID == UUID(1)
+            }
             await store.finish()
 
             XCTAssertEqual(inserted.value.map(\.uuid), [UUID(1)])
@@ -167,6 +171,10 @@ final class RecordingStabilityFeatureTests: XCTestCase {
             store.exhaustivity = .off
 
             await store.send(.view(.skipTitle))
+            await store.receive { action in
+                guard case let .delegate(.recordingCompleted(result)) = action else { return false }
+                return result.savedMemoID == UUID(2)
+            }
             await store.finish()
 
             XCTAssertEqual(inserted.value.map(\.uuid), [UUID(2)])
@@ -195,6 +203,10 @@ final class RecordingStabilityFeatureTests: XCTestCase {
                 store.exhaustivity = .off
 
                 await store.send(.view(action))
+                await store.receive { action in
+                    guard case let .delegate(.recordingCompleted(result)) = action else { return false }
+                    return result.savedMemoID == nil
+                }
                 await store.finish()
 
                 XCTAssertEqual(inserted.value.map(\.uuid), [UUID(4)])

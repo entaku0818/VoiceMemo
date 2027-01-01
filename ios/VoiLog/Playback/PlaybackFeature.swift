@@ -41,6 +41,12 @@ struct PlaybackFeature {
     var audioEditorState: AudioEditorReducer.State?
     var showAudioEditor = false
 
+    var justSavedMemoID: VoiceMemo.ID?
+    var transcriptionSuggestion: VoiceMemo? {
+      guard let justSavedMemoID, hasPurchasedPremium || hasFreeTranscriptionUnlockRemaining else { return nil }
+      return voiceMemos.first { $0.id == justSavedMemoID && $0.aiTranscriptionText.isEmpty }
+    }
+
     // Transcription (Gemini)
     var selectedMemoForTranscription: VoiceMemo.ID?
     var showTranscriptionSheet = false
@@ -170,6 +176,7 @@ struct PlaybackFeature {
     @CasePathable
     enum View {
       case onAppear
+      case dismissTranscriptionSuggestion
       case refreshRequested
       case memoSelected(VoiceMemo.ID)
       case playPauseButtonTapped(VoiceMemo.ID)
@@ -302,6 +309,10 @@ struct PlaybackFeature {
             .run { _ in preload() },
             loadMemos()
           )
+
+        case .dismissTranscriptionSuggestion:
+          state.justSavedMemoID = nil
+          return .none
 
         case .refreshRequested:
           state.isLoading = true
@@ -634,6 +645,7 @@ struct PlaybackFeature {
           return .none
 
         case let .geminiTranscriptionSaved(memoID, text):
+          if state.justSavedMemoID == memoID { state.justSavedMemoID = nil }
           state.showTranscriptionSheet = false
           state.selectedMemoForTranscription = nil
           guard let idx = state.voiceMemos.firstIndex(where: { $0.id == memoID }) else {
@@ -1012,6 +1024,7 @@ struct PlaybackView: View {
 
         // Voice Memos List
         voiceMemosListView
+          .id(store.justSavedMemoID) // Show the new recording even if the list was scrolled.
 
         // Playback Controls (if playing)
         if store.currentPlayingMemo != nil {
@@ -1343,8 +1356,53 @@ struct PlaybackView: View {
         }
     }
 
+  private func transcriptionSuggestion(for memo: PlaybackFeature.VoiceMemo) -> some View {
+    HStack(alignment: .top, spacing: 8) {
+      VStack(alignment: .leading, spacing: 4) {
+        Text(String(localized: "録音を保存しました。"))
+          .font(.headline)
+        Text(memo.title)
+          .font(.subheadline)
+          .foregroundStyle(.secondary)
+          .lineLimit(1)
+        Button {
+          send(.showTranscription(memo.id))
+        } label: {
+          Label(
+            store.hasPurchasedPremium
+              ? String(localized: "Gemini AIで文字起こし")
+              : String(localized: "広告を視聴して文字起こし", table: "Playback"),
+            systemImage: "waveform.badge.mic"
+          )
+          .font(.subheadline.bold())
+          .multilineTextAlignment(.leading)
+          .fixedSize(horizontal: false, vertical: true)
+          .frame(minHeight: 44)
+        }
+        .disabled(store.isRewardedAdInFlight)
+        .accessibilityIdentifier("recording.saved.transcribe")
+      }
+      Spacer(minLength: 0)
+      Button {
+        send(.dismissTranscriptionSuggestion)
+      } label: {
+        Image(systemName: "xmark").frame(width: 44, height: 44)
+      }
+      .foregroundStyle(.secondary)
+      .accessibilityLabel(String(localized: "閉じる"))
+    }
+    .padding(.leading, 16)
+    .padding(.vertical, 8)
+    .background(Color.accentColor.opacity(0.08), in: RoundedRectangle(cornerRadius: 16))
+  }
+
   private var voiceMemosListView: some View {
     List {
+      if let memo = store.transcriptionSuggestion {
+        transcriptionSuggestion(for: memo)
+          .buttonStyle(.borderless)
+          .listRowSeparator(.hidden)
+      }
       ForEach(filteredMemos) { memo in
         VStack(alignment: .leading, spacing: 8) {
         VoiceMemoRow(

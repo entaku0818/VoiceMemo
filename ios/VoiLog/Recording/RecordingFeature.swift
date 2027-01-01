@@ -81,6 +81,7 @@ struct RecordingFeature {
   }
 
   struct RecordingResult: Equatable {
+    var savedMemoID: UUID? = nil
     let url: URL
     let duration: TimeInterval
     let title: String
@@ -161,6 +162,7 @@ struct RecordingFeature {
           if didSaveRecording { PaywallTiming.saved(state.duration) }
 
           let result = RecordingResult(
+            savedMemoID: didSaveRecording ? recordingId : nil,
             url: recordingUrl,
             duration: state.duration,
             title: title,
@@ -222,6 +224,7 @@ struct RecordingFeature {
           if didSaveRecording { PaywallTiming.saved(state.duration) }
 
           let result = RecordingResult(
+            savedMemoID: didSaveRecording ? recordingId : nil,
             url: recordingUrl,
             duration: state.duration,
             title: title,

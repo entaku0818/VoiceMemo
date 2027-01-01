@@ -203,7 +203,9 @@ final class VoiceAppFeatureTests: XCTestCase {
             }
             store.exhaustivity = .off
 
+            let savedID = UUID()
             let result = RecordingFeature.RecordingResult(
+                savedMemoID: savedID,
                 url: URL(fileURLWithPath: "/test.m4a"),
                 duration: 10.0,
                 title: "Test Recording",
@@ -212,6 +214,7 @@ final class VoiceAppFeatureTests: XCTestCase {
 
             // When: 録音完了のdelegateアクションを受け取る
             await store.send(.recordingFeature(.delegate(.recordingCompleted(result)))) {
+                $0.playbackFeature.justSavedMemoID = savedID
                 $0.selectedTab = 1  // 再生タブに切り替え
             }
 
